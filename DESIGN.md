@@ -27,3 +27,5 @@ The landing page pairs a bold introduction and central illustration with a sampl
 ## Components
 
 Use high-contrast buttons, visible keyboard focus and labeled answer controls. Sample questions must have accurate, accessible descriptions and explanations. Communicate when features are still in development.
+
+Use the shared choice select for styled single-choice form fields. Keep the caret inset, options easy to tap, and selected and keyboard-focused options clear. Preserve native form submission and keyboard interaction.

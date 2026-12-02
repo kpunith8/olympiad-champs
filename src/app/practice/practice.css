@@ -2,6 +2,7 @@
   min-height: 100vh;
   padding: 0 clamp(20px, 5vw, 72px) 60px;
   background: var(--paper) url("/images/landing-paper.webp") repeat;
+  color: #3c342d;
 }
 .practice-header {
   max-width: 1200px;
@@ -43,6 +44,10 @@
   font-size: clamp(45px, 7vw, 76px);
   line-height: 1;
   margin: 18px 0 24px;
+  text-transform: none;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 }
 .practice-intro > p:not(.practice-kicker) {
   font-size: 21px;
@@ -102,26 +107,108 @@
   justify-content: space-between;
   gap: 12px;
   font-size: 14px;
-  font-weight: 900;
-  letter-spacing: 0.04em;
+  font-weight: 600;
 }
 .practice-card {
   display: grid;
   grid-template-columns: 1fr 1fr;
   margin-top: 14px;
-  border: 3px solid var(--ink);
+  border: 1px solid #c9bdaa;
   border-radius: 14px;
   overflow: hidden;
   background: #fffaf2;
-  box-shadow: 7px 7px 0 var(--pink);
 }
 .practice-question,
 .practice-board {
   padding: clamp(24px, 4vw, 44px);
 }
+.practice-question {
+  position: relative;
+}
+.practice-confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.practice-confetti span {
+  position: absolute;
+  top: 18%;
+  left: calc(12% + var(--piece) * 7%);
+  width: 7px;
+  height: 12px;
+  background: var(--pink);
+  opacity: 0;
+  animation: practice-confetti-fall 1.2s ease-out both;
+  animation-delay: calc(var(--piece) * 35ms);
+}
+.practice-confetti span:nth-child(3n + 2) {
+  background: var(--yellow);
+}
+.practice-confetti span:nth-child(3n) {
+  background: var(--ink);
+}
+.practice-confetti span:nth-child(1) {
+  --piece: 0;
+}
+.practice-confetti span:nth-child(2) {
+  --piece: 1;
+}
+.practice-confetti span:nth-child(3) {
+  --piece: 2;
+}
+.practice-confetti span:nth-child(4) {
+  --piece: 3;
+}
+.practice-confetti span:nth-child(5) {
+  --piece: 4;
+}
+.practice-confetti span:nth-child(6) {
+  --piece: 5;
+}
+.practice-confetti span:nth-child(7) {
+  --piece: 6;
+}
+.practice-confetti span:nth-child(8) {
+  --piece: 7;
+}
+.practice-confetti span:nth-child(9) {
+  --piece: 8;
+}
+.practice-confetti span:nth-child(10) {
+  --piece: 9;
+}
+.practice-confetti span:nth-child(11) {
+  --piece: 10;
+}
+.practice-confetti span:nth-child(12) {
+  --piece: 11;
+}
+@keyframes practice-confetti-fall {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px) rotate(0deg);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(100px) rotate(180deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .practice-confetti {
+    display: none;
+  }
+}
 .practice-question h1 {
-  font-size: clamp(25px, 3vw, 36px);
-  line-height: 1.18;
+  font-size: clamp(24px, 2.4vw, 30px);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  text-wrap: balance;
   margin: 16px 0 28px;
 }
 .practice-topic {
@@ -129,6 +216,11 @@
   padding: 5px 10px;
   background: var(--yellow);
   margin: 0;
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  border-radius: 4px;
 }
 .practice-options {
   border: 0;
@@ -139,7 +231,9 @@
   flex-wrap: wrap;
 }
 .practice-options legend {
-  font-weight: 800;
+  font-size: 16px;
+  font-weight: 600;
+  max-width: none;
   margin-bottom: 12px;
 }
 .practice-options label {
@@ -154,7 +248,7 @@
   padding: 10px 14px;
   cursor: pointer;
   font-size: 20px;
-  font-weight: 800;
+  font-weight: 600;
 }
 .practice-options label.selected {
   background: var(--yellow);
@@ -184,15 +278,19 @@
   font-weight: 800;
 }
 .practice-board {
-  background: #ffebae;
-  border-left: 3px solid var(--ink);
+  background: #fff3d5;
+  border-left: 1px solid #e2d5bb;
 }
 .practice-board-label {
   margin: 0 0 24px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
 }
 .practice-board h2 {
-  font-size: 28px;
-  line-height: 1.15;
+  font-size: 24px;
+  font-weight: 650;
+  line-height: 1.25;
   margin: 0 0 18px;
 }
 .practice-board p,
@@ -224,7 +322,7 @@
   margin-bottom: 10px;
 }
 .practice-answer {
-  font-weight: 900;
+  font-weight: 700;
 }
 .practice-scribble {
   font-size: clamp(30px, 5vw, 52px);
@@ -254,7 +352,7 @@
   }
   .practice-board {
     border-left: 0;
-    border-top: 3px solid var(--ink);
+    border-top: 1px solid #e2d5bb;
   }
   .practice-navigation {
     flex-wrap: wrap;

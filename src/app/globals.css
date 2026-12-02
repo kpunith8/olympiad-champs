@@ -97,6 +97,10 @@ input:focus-visible + span {
 .nav-menu summary::-webkit-details-marker {
   display: none;
 }
+.nav-menu summary svg {
+  flex: none;
+  margin-left: 2px;
+}
 .dropdown {
   position: absolute;
   top: 100%;

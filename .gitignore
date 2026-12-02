@@ -18,3 +18,5 @@ test-results/
 
 # Design exploration artifacts
 .impeccable/mocks/
+.impeccable/snapshots/
+.impeccable/critique/

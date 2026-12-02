@@ -12,10 +12,21 @@ import {
   Trophy,
 } from "lucide-react";
 import { PatternDemo } from "@/components/pattern-demo";
+import { AuthActions } from "@/components/auth-actions";
+import { getKindeServerSession } from "@kinde-oss/kinde-auth-nextjs/server";
+import { redirect } from "next/navigation";
 
 const classes = Array.from({ length: 10 }, (_, index) => index + 1);
 
-export default function Home() {
+export default async function Home() {
+  const configured =
+    process.env.KINDE_CLIENT_ID &&
+    process.env.KINDE_CLIENT_SECRET &&
+    process.env.KINDE_ISSUER_URL;
+  const signedIn = configured
+    ? await getKindeServerSession().isAuthenticated()
+    : false;
+  if (signedIn) redirect("/dashboard");
   return (
     <>
       <header className="site-header">
@@ -68,12 +79,7 @@ export default function Home() {
           <a href="#for-families">For Parents</a>
         </nav>
         <div className="header-actions">
-          <a className="login-button" href="#availability">
-            Log In
-          </a>
-          <a className="start-button" href="#availability">
-            Get Started
-          </a>
+          <AuthActions />
         </div>
       </header>
       <main id="top" className="landing-page">
@@ -210,7 +216,7 @@ export default function Home() {
           <h2>More to explore, coming soon.</h2>
           <p>
             Class 1 and 2 practice is available as a preview. Learning, tests
-            and sign-in are being built.
+            and saved progress are being built.
           </p>
         </section>
       </main>

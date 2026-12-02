@@ -12,7 +12,9 @@ test("class 1 practice offers feedback and a worked example", async ({
   await page.goto("/");
   await page.getByText("Practice", { exact: true }).click();
   await page.getByRole("link", { name: "Class 1 Maths" }).click();
-  await expect(page.getByText(/sign-in and saved progress/i)).toBeVisible();
+  await expect(
+    page.getByText(/guest answers are not saved to an account/i),
+  ).toBeVisible();
   await page.getByRole("button", { name: "Start practice" }).click();
   await expect(page.getByText(/8 red counters/i)).toBeVisible();
   await expect(
@@ -27,13 +29,19 @@ test("class 1 practice offers feedback and a worked example", async ({
   await expect(
     page.getByRole("button", { name: "Next question" }),
   ).toBeEnabled();
-  await expect(page.getByText("8 + 2 = 10")).toBeVisible();
+  await expect(page.getByText("8 + 2 = 10")).not.toBeVisible();
+  await expect(page.locator(".practice-confetti")).toHaveCount(0);
   await page.getByRole("radio", { name: "13", exact: true }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("status")).toContainText("That’s right");
   await expect(
     page.getByRole("radio", { name: "13", exact: true }).locator(".."),
   ).toHaveClass(/correct/);
+  await expect(page.getByText("8 + 2 = 10")).toBeVisible();
+  await expect(page.locator(".practice-confetti")).toHaveAttribute(
+    "aria-hidden",
+    "true",
+  );
   await page.getByRole("button", { name: "Next question" }).click();
   await expect(page.getByText(/4, 6, 8, 10/)).toBeVisible();
 });
@@ -117,6 +125,11 @@ test("solution unlocks navigation and the last question must be opened before fi
     await expect(next).toBeEnabled();
     if (i < 20) await next.click();
   }
+  await page.getByRole("button", { name: "Finish practice" }).click();
+  await expect(
+    page.getByRole("heading", { name: "Practice complete!" }),
+  ).toBeVisible();
+  await expect(page.getByText(/20 solutions opened/)).toBeVisible();
 });
 
 test("Class 2 visual analogy has accessible choices and a worked solution", async ({
@@ -156,6 +169,7 @@ test("each session shuffles its order while keeping the visual example near the 
   for (const random of [0, 0.999999]) {
     await page.goto("/practice/2");
     await page.evaluate((value) => {
+      sessionStorage.clear();
       Math.random = () => value;
     }, random);
     await page.getByRole("button", { name: "Start practice" }).click();
@@ -175,4 +189,22 @@ test("each session shuffles its order while keeping the visual example near the 
     ).toBeVisible();
   }
   expect(firstQuestions[0]).not.toEqual(firstQuestions[1]);
+});
+
+test("an interrupted preview resumes its question and checked answer in the same tab", async ({
+  page,
+}) => {
+  await page.goto("/practice/1");
+  await page.getByRole("button", { name: "Start practice" }).click();
+  await page.getByRole("button", { name: "Show solution" }).click();
+  await page.getByRole("button", { name: "Next question" }).click();
+  const prompt = await page.locator("#question-title").innerText();
+  await page.getByRole("radio").first().check();
+  await page.getByRole("button", { name: "Check answer" }).click();
+  const feedback = await page.getByRole("status").innerText();
+  await page.reload();
+  await page.getByRole("button", { name: "Start practice" }).click();
+  await expect(page.locator("#question-title")).toHaveText(prompt);
+  await expect(page.getByRole("status")).toHaveText(feedback);
+  await expect(page.getByRole("radio").first()).toBeChecked();
 });
