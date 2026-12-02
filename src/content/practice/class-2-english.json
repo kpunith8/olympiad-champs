@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "class": 2,
+  "subject": "english",
+  "questions": [
+    {
+      "id": "c2-english-01",
+      "version": 1,
+      "topic": "Pronouns",
+      "type": "single-choice",
+      "prompt": "Asha is a girl. Asha has a book. ___ reads it.",
+      "options": [
+        "She",
+        "He",
+        "They"
+      ],
+      "answer": "She",
+      "steps": [
+        "Asha is one girl.",
+        "“She” can replace Asha in the next sentence."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A reader and a book",
+            "icon": "📖",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-02",
+      "version": 1,
+      "topic": "Prepositions",
+      "type": "single-choice",
+      "prompt": "The cat is inside the box. Choose the missing word: “The cat is ___ the box.”",
+      "options": [
+        "in",
+        "under",
+        "behind"
+      ],
+      "answer": "in",
+      "steps": [
+        "Inside tells us where the cat is.",
+        "Use “in” to mean inside the box."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A cat and a box",
+            "icon": "🐈",
+            "count": 1
+          },
+          {
+            "label": "A box",
+            "icon": "📦",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-03",
+      "version": 1,
+      "topic": "Adjectives",
+      "type": "single-choice",
+      "prompt": "Which word describes the flower in “a yellow flower”?",
+      "options": [
+        "yellow",
+        "flower",
+        "a"
+      ],
+      "answer": "yellow",
+      "steps": [
+        "Look for a word that tells us more about the flower.",
+        "“Yellow” tells us its colour."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A yellow flower",
+            "icon": "🌼",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-04",
+      "version": 1,
+      "topic": "Punctuation",
+      "type": "single-choice",
+      "prompt": "Which sentence ends with the right mark for a question?",
+      "options": [
+        "Where is my hat?",
+        "Where is my hat.",
+        "Where is my hat!"
+      ],
+      "answer": "Where is my hat?",
+      "steps": [
+        "The sentence asks something.",
+        "A question ends with a question mark: ?"
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A question",
+            "icon": "❓",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-05",
+      "version": 1,
+      "topic": "Conjunctions",
+      "type": "single-choice",
+      "prompt": "Choose the word that joins the ideas: “I have a pencil ___ an eraser.”",
+      "options": [
+        "and",
+        "but",
+        "because"
+      ],
+      "answer": "and",
+      "steps": [
+        "The sentence names two things together.",
+        "“And” joins them."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A pencil",
+            "icon": "✏️",
+            "count": 1
+          },
+          {
+            "label": "An eraser",
+            "icon": "🧽",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-06",
+      "version": 1,
+      "topic": "Tenses",
+      "type": "single-choice",
+      "prompt": "Choose the missing word: “Yesterday, I ___ to the park.”",
+      "options": [
+        "went",
+        "go",
+        "going"
+      ],
+      "answer": "went",
+      "steps": [
+        "Yesterday tells us the action happened in the past.",
+        "The past tense of “go” is “went”."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A visit to the park",
+            "icon": "🌳",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-07",
+      "version": 1,
+      "topic": "Articles",
+      "type": "single-choice",
+      "prompt": "Choose the missing word: “She has ___ umbrella.”",
+      "options": [
+        "an",
+        "a",
+        "some"
+      ],
+      "answer": "an",
+      "steps": [
+        "Umbrella begins with a vowel sound.",
+        "Use “an” before that sound: an umbrella."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "An umbrella",
+            "icon": "☂️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-08",
+      "version": 1,
+      "topic": "Reading",
+      "type": "single-choice",
+      "prompt": "Tara puts a seed in soil. She waters it every day. What does Tara water?",
+      "options": [
+        "The seed",
+        "The pot only",
+        "A rock"
+      ],
+      "answer": "The seed",
+      "steps": [
+        "The second sentence says Tara waters “it”.",
+        "“It” refers to the seed she put in soil."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A seedling",
+            "icon": "🌱",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-09",
+      "version": 1,
+      "topic": "Spelling",
+      "type": "single-choice",
+      "prompt": "Which is the correct spelling of the opposite of night?",
+      "options": [
+        "day",
+        "dai",
+        "dae"
+      ],
+      "answer": "day",
+      "steps": [
+        "The opposite of night is day.",
+        "Spell day with d, a and y."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Daytime",
+            "icon": "☀️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-10",
+      "version": 1,
+      "topic": "Verbs",
+      "type": "single-choice",
+      "prompt": "Choose the correct word: “The birds ___ in the sky.”",
+      "options": [
+        "fly",
+        "flies",
+        "flying"
+      ],
+      "answer": "fly",
+      "steps": [
+        "“Birds” means more than one bird.",
+        "Use “fly”: The birds fly."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Birds flying",
+            "icon": "🐦",
+            "count": 2
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    }
+  ]
+}

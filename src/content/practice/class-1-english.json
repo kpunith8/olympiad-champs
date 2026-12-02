@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "class": 1,
+  "subject": "english",
+  "questions": [
+    {
+      "id": "c1-english-01",
+      "version": 1,
+      "topic": "Opposites",
+      "type": "single-choice",
+      "prompt": "Choose the opposite of “big”.",
+      "options": [
+        "small",
+        "tall",
+        "wide"
+      ],
+      "answer": "small",
+      "steps": [
+        "Big means large.",
+        "Small means not big."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Big and small",
+            "icon": "🐘",
+            "count": 1
+          },
+          {
+            "label": "A small mouse",
+            "icon": "🐁",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-02",
+      "version": 1,
+      "topic": "One and many",
+      "type": "single-choice",
+      "prompt": "One cat, two ___.",
+      "options": [
+        "cats",
+        "cat",
+        "cates"
+      ],
+      "answer": "cats",
+      "steps": [
+        "We are talking about more than one cat.",
+        "Add s to cat: cats."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Two cats",
+            "icon": "🐈",
+            "count": 2
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-03",
+      "version": 1,
+      "topic": "Articles",
+      "type": "single-choice",
+      "prompt": "Choose the missing word: “___ apple is red.”",
+      "options": [
+        "An",
+        "A",
+        "Thee"
+      ],
+      "answer": "An",
+      "steps": [
+        "Apple begins with a vowel sound.",
+        "Use “an” before that sound: An apple."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "An apple",
+            "icon": "🍎",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-04",
+      "version": 1,
+      "topic": "Verbs",
+      "type": "single-choice",
+      "prompt": "Which word is an action in “Birds fly”?",
+      "options": [
+        "Birds",
+        "fly",
+        "the"
+      ],
+      "answer": "fly",
+      "steps": [
+        "An action tells us what someone or something does.",
+        "The birds do the action “fly”."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A bird flying",
+            "icon": "🐦",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-05",
+      "version": 1,
+      "topic": "Animal words",
+      "type": "single-choice",
+      "prompt": "A baby dog is called a ___.",
+      "options": [
+        "puppy",
+        "kitten",
+        "calf"
+      ],
+      "answer": "puppy",
+      "steps": [
+        "A baby cat is a kitten.",
+        "A baby dog is a puppy."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A dog",
+            "icon": "🐕",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-06",
+      "version": 1,
+      "topic": "Spelling",
+      "type": "single-choice",
+      "prompt": "Which word names the fruit?",
+      "options": [
+        "apple",
+        "appl",
+        "appel"
+      ],
+      "answer": "apple",
+      "steps": [
+        "Say the word apple.",
+        "Its letters are a, p, p, l, e."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "An apple",
+            "icon": "🍎",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-07",
+      "version": 1,
+      "topic": "Nouns",
+      "type": "single-choice",
+      "prompt": "Which word names an animal?",
+      "options": [
+        "rabbit",
+        "jump",
+        "quickly"
+      ],
+      "answer": "rabbit",
+      "steps": [
+        "A noun can name an animal.",
+        "Rabbit names an animal; jump is an action."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A rabbit",
+            "icon": "🐇",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-08",
+      "version": 1,
+      "topic": "Word meaning",
+      "type": "single-choice",
+      "prompt": "Which word means “happy”?",
+      "options": [
+        "glad",
+        "sad",
+        "angry"
+      ],
+      "answer": "glad",
+      "steps": [
+        "Glad means feeling happy.",
+        "Sad and angry describe different feelings."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A happy face",
+            "icon": "😊",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-09",
+      "version": 1,
+      "topic": "Reading",
+      "type": "single-choice",
+      "prompt": "Ria has a red kite. What colour is Ria’s kite?",
+      "options": [
+        "red",
+        "blue",
+        "green"
+      ],
+      "answer": "red",
+      "steps": [
+        "Find the colour word next to kite.",
+        "The sentence says “red kite”."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A kite",
+            "icon": "🪁",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-english-10",
+      "version": 1,
+      "topic": "Word order",
+      "type": "single-choice",
+      "prompt": "Which sentence is in the right order?",
+      "options": [
+        "The dog runs.",
+        "Runs dog the.",
+        "Dog the runs."
+      ],
+      "answer": "The dog runs.",
+      "steps": [
+        "Start with who: “The dog”.",
+        "Then say what it does: “runs”."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A dog",
+            "icon": "🐕",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    }
+  ]
+}

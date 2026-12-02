@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "class": 2,
+  "subject": "maths",
+  "questions": [
+    {
+      "id": "c2-maths-01",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "You have 47 stickers and get 25 more. How many stickers do you have altogether?",
+      "options": [
+        "62",
+        "72",
+        "73"
+      ],
+      "answer": "72",
+      "steps": [
+        "Add the tens: 40 + 20 = 60.",
+        "Add the ones: 7 + 5 = 12.",
+        "Put them together: 60 + 12 = 72."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "47 has 4 tens",
+            "icon": "🟨",
+            "count": 4
+          },
+          {
+            "label": "47 has 7 ones",
+            "icon": "🟩",
+            "count": 7
+          },
+          {
+            "label": "25 has 2 tens",
+            "icon": "🟨",
+            "count": 2
+          },
+          {
+            "label": "25 has 5 ones",
+            "icon": "🟩",
+            "count": 5
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-02",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "Which number has 3 hundreds, 4 tens and 6 ones?",
+      "options": [
+        "346",
+        "364",
+        "436"
+      ],
+      "answer": "346",
+      "steps": [
+        "3 hundreds is 300; 4 tens is 40.",
+        "6 ones is 6.",
+        "Put the values together: 300 + 40 + 6 = 346."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "3 hundreds",
+            "icon": "🟦",
+            "count": 3
+          },
+          {
+            "label": "4 tens",
+            "icon": "🟨",
+            "count": 4
+          },
+          {
+            "label": "6 ones",
+            "icon": "🟩",
+            "count": 6
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-03",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A shop has 64 pencils. It sells 27. How many are left?",
+      "options": [
+        "37",
+        "43",
+        "47"
+      ],
+      "answer": "37",
+      "steps": [
+        "First take away 20: 64 − 20 = 44.",
+        "Then take away 7: 44 − 7 = 37."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Take away 2 tens, then 7 ones",
+            "icon": "✏️",
+            "count": 2
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-04",
+      "version": 1,
+      "topic": "Multiplication",
+      "type": "single-choice",
+      "prompt": "There are 4 baskets with 3 mangoes in each. How many mangoes are there?",
+      "options": [
+        "7",
+        "12",
+        "16"
+      ],
+      "answer": "12",
+      "steps": [
+        "Each basket has 3 mangoes.",
+        "Add four groups: 3 + 3 + 3 + 3 = 12."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "4 baskets",
+            "icon": "🧺",
+            "count": 4
+          },
+          {
+            "label": "3 mangoes in each basket",
+            "icon": "🥭",
+            "count": 3
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-05",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Count by fives: 15, 20, 25, 30, ?",
+      "options": [
+        "32",
+        "35",
+        "40"
+      ],
+      "answer": "35",
+      "steps": [
+        "Each number is 5 more than the one before.",
+        "Add 5 to 30: 30 + 5 = 35."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Count on by five",
+            "icon": "👣",
+            "count": 5
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-06",
+      "version": 1,
+      "topic": "Time",
+      "type": "single-choice",
+      "prompt": "School starts at 9 o’clock. What time is it 2 hours later?",
+      "options": [
+        "10 o’clock",
+        "11 o’clock",
+        "12 o’clock"
+      ],
+      "answer": "11 o’clock",
+      "steps": [
+        "One hour after 9 o’clock is 10 o’clock.",
+        "One more hour later is 11 o’clock."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "9 o’clock",
+            "icon": "🕘",
+            "count": 1
+          },
+          {
+            "label": "11 o’clock",
+            "icon": "🕚",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-07",
+      "version": 1,
+      "topic": "Money",
+      "type": "single-choice",
+      "prompt": "A pencil costs ₹12 and an eraser costs ₹8. What is the total cost?",
+      "options": [
+        "₹18",
+        "₹20",
+        "₹22"
+      ],
+      "answer": "₹20",
+      "steps": [
+        "Add the costs: 12 + 8.",
+        "8 more than 12 makes 20, so the total is ₹20."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Pencil costs ₹12",
+            "icon": "✏️",
+            "count": 1
+          },
+          {
+            "label": "Eraser costs ₹8",
+            "icon": "🧽",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-08",
+      "version": 1,
+      "topic": "Shapes",
+      "type": "single-choice",
+      "prompt": "How many corners do 2 separate triangles have altogether?",
+      "options": [
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": "6",
+      "steps": [
+        "Each triangle has 3 corners.",
+        "Two triangles have 3 + 3 = 6 corners."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "2 triangles",
+            "icon": "🔺",
+            "count": 2
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-09",
+      "version": 1,
+      "topic": "Number sense",
+      "type": "single-choice",
+      "prompt": "Which is the smallest number: 208, 280 or 820?",
+      "options": [
+        "208",
+        "280",
+        "820"
+      ],
+      "answer": "208",
+      "steps": [
+        "208 and 280 have 2 hundreds, fewer than 820.",
+        "Compare their tens: 0 tens is less than 8 tens, so 208 is smallest."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Compare hundreds, then tens",
+            "icon": "🔎",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-10",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "12 biscuits are shared equally among 3 children. How many does each child get?",
+      "options": [
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": "4",
+      "steps": [
+        "Give the same number to each child.",
+        "Three groups of 4 make 12: 4 + 4 + 4 = 12."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Each child receives 4 biscuits",
+            "icon": "🍪",
+            "count": 4
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-11",
+      "version": 1,
+      "topic": "Logical reasoning: number pattern",
+      "type": "single-choice",
+      "prompt": "What number comes next if the pattern adds 10 each time: 125, 135, 145, __?",
+      "options": [
+        "150",
+        "155",
+        "156",
+        "165"
+      ],
+      "answer": "155",
+      "steps": [
+        "Each step increases by 10: 125, 135, 145.",
+        "Add 10 to 145: 145 + 10 = 155."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Add one group of ten",
+            "icon": "🟨",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-12",
+      "version": 1,
+      "topic": "Logical reasoning: coding",
+      "type": "single-choice",
+      "prompt": "In a code, each letter moves one step forward in the alphabet: A becomes B, and B becomes C. What does CAT become?",
+      "options": [
+        "DBU",
+        "CBU",
+        "DBT",
+        "EAV"
+      ],
+      "answer": "DBU",
+      "steps": [
+        "Move each letter one step forward: C → D, A → B, T → U.",
+        "Put the new letters together: DBU."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Move each letter forward once",
+            "icon": "🔤",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-13",
+      "version": 1,
+      "topic": "Logical reasoning: ranking",
+      "type": "single-choice",
+      "prompt": "Four children finish a race in this order: Ana, Ben, Chitra, Dev. Who finishes second from the end?",
+      "options": [
+        "Ana",
+        "Ben",
+        "Chitra",
+        "Dev"
+      ],
+      "answer": "Chitra",
+      "steps": [
+        "Count from the end: Dev is first from the end.",
+        "Chitra comes next, so she is second from the end."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "First from the end: Dev",
+            "icon": "🧒",
+            "count": 1
+          },
+          {
+            "label": "Second from the end: Chitra",
+            "icon": "👧",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-14",
+      "version": 1,
+      "topic": "Logical reasoning: odd one out",
+      "type": "single-choice",
+      "prompt": "Which number is different because it is odd?",
+      "options": [
+        "12",
+        "16",
+        "19",
+        "24"
+      ],
+      "answer": "19",
+      "steps": [
+        "Even numbers end in 0, 2, 4, 6 or 8.",
+        "19 ends in 9, so it is odd; the other numbers are even."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Look at the ones digit",
+            "icon": "🔎",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-15",
+      "version": 1,
+      "topic": "Measurement: length",
+      "type": "single-choice",
+      "prompt": "A rope is 75 cm long. A second rope is 48 cm long. How much longer is the first rope?",
+      "options": [
+        "17 cm",
+        "27 cm",
+        "33 cm",
+        "37 cm"
+      ],
+      "answer": "27 cm",
+      "steps": [
+        "Find the difference: 75 − 48.",
+        "Take away 40 to get 35, then 8 more to get 27 cm."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "First rope: 75 cm",
+            "icon": "🪢",
+            "count": 1
+          },
+          {
+            "label": "Second rope: 48 cm",
+            "icon": "🪢",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-16",
+      "version": 1,
+      "topic": "Measurement: capacity",
+      "type": "single-choice",
+      "prompt": "A jug contains 600 mL of water. You pour out 200 mL. How much water remains?",
+      "options": [
+        "200 mL",
+        "300 mL",
+        "400 mL",
+        "800 mL"
+      ],
+      "answer": "400 mL",
+      "steps": [
+        "Start with 600 mL.",
+        "Subtract the 200 mL poured out: 600 − 200 = 400 mL."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Start with 600 mL",
+            "icon": "💧",
+            "count": 1
+          },
+          {
+            "label": "Pour out 200 mL",
+            "icon": "🥛",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-17",
+      "version": 1,
+      "topic": "Money",
+      "type": "single-choice",
+      "prompt": "A notebook costs ₹35 and a pen costs ₹18. You pay ₹60. How much change should you get?",
+      "options": [
+        "₹7",
+        "₹8",
+        "₹13",
+        "₹17"
+      ],
+      "answer": "₹7",
+      "steps": [
+        "First find the cost: ₹35 + ₹18 = ₹53.",
+        "Subtract the cost from ₹60: ₹60 − ₹53 = ₹7."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Notebook costs ₹35",
+            "icon": "📓",
+            "count": 1
+          },
+          {
+            "label": "Pen costs ₹18",
+            "icon": "🖊️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-21",
+      "version": 1,
+      "topic": "Logical reasoning: shape analogy",
+      "type": "single-choice",
+      "prompt": "Look at how the square changes. Which option makes the same change to the triangle?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "diagram": {
+        "kind": "shape-analogy",
+        "first": {
+          "shape": "square",
+          "filled": true
+        },
+        "second": {
+          "shape": "square",
+          "filled": false
+        },
+        "third": {
+          "shape": "triangle",
+          "filled": true
+        },
+        "choices": {
+          "A": {
+            "shape": "square",
+            "filled": true
+          },
+          "B": {
+            "shape": "triangle",
+            "filled": true
+          },
+          "C": {
+            "shape": "triangle",
+            "filled": false
+          },
+          "D": {
+            "shape": "square",
+            "filled": false
+          }
+        }
+      },
+      "steps": [
+        "Look at the squares: the first square is filled, and the second square is an outline.",
+        "The square stays the same shape; only the fill disappears.",
+        "Apply the same change: the triangle stays a triangle, and its fill disappears.",
+        "Option C is the outline triangle."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-19",
+      "version": 1,
+      "topic": "Pictographs",
+      "type": "single-choice",
+      "prompt": "In a chart, each star means 2 books. If a child has 4 stars, how many books does the chart show?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer": "8",
+      "steps": [
+        "Each star stands for 2 books.",
+        "Four stars stand for 2 + 2 + 2 + 2 = 8 books."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "4 stars, 2 books each",
+            "icon": "⭐",
+            "count": 4
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-maths-20",
+      "version": 1,
+      "topic": "Everyday mathematics",
+      "type": "single-choice",
+      "prompt": "Meena reads 12 pages on Monday and 15 pages on Tuesday. Her book has 40 pages. How many pages are still unread?",
+      "options": [
+        "13",
+        "17",
+        "27",
+        "28"
+      ],
+      "answer": "13",
+      "steps": [
+        "First add the pages she read: 12 + 15 = 27.",
+        "Take them away from 40: 40 − 27 = 13 pages."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Pages read on Monday: 12",
+            "icon": "📖",
+            "count": 1
+          },
+          {
+            "label": "Pages read on Tuesday: 15",
+            "icon": "📖",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    }
+  ]
+}

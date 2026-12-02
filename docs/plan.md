@@ -5,10 +5,10 @@ Status: Next.js foundation bootstrapped; product features remain proposed. Deliv
 ## Stages
 
 1. **Foundation:** Next.js, TypeScript, lint, formatting, build, Playwright smoke test and CI workflow are in place. Add focused tests with features; establish isolated Kinde/Neon environments and explicit migrations. Prototype safe math/diagram rendering and accessibility.
-2. **Landing and sign-in:** Build the public landing page and Kinde flow; verify protected server access and account isolation.
+2. **Landing and sign-in:** The landing page and sample activity are implemented. Build the Kinde flow; verify protected server access and account isolation.
 3. **Selection:** Choose class 1–10, subject and Learn/Practice/Test; show availability and last saved activity.
 4. **Learning and content:** Validate versioned sample content; deliver lessons with text, formulas, diagrams, worked steps and resume.
-5. **Practice:** Answer, check, retry and reveal steps; save progress and first-try accuracy.
+5. **Practice:** Class 1 and 2 previews for Maths, Science and English support answer, check, retry and worked steps in memory. Add authenticated sessions, saved progress and first-try accuracy.
 6. **Test and results:** Freeze a question set and rules; support navigation, server-side grading, submission, history and post-submission explanations.
 7. **Recovery:** Add local drafts and cross-device sync, with conflict handling and safe retries.
 8. **Content and launch:** Review owner-supplied content, fill coverage gaps, test accessibility and provider integrations, complete privacy review and rehearse backup/restore. Deploy only when authorized.

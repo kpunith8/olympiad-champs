@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "class": 1,
+  "subject": "science",
+  "questions": [
+    {
+      "id": "c1-science-01",
+      "version": 1,
+      "topic": "Plants",
+      "type": "single-choice",
+      "prompt": "Which part of a plant usually grows under the soil?",
+      "options": [
+        "Flower",
+        "Root",
+        "Leaf"
+      ],
+      "answer": "Root",
+      "steps": [
+        "Look below the soil.",
+        "Roots usually grow underground and take in water."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A plant grows from the soil",
+            "icon": "🌱",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-02",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which of these animals is a bird?",
+      "options": [
+        "Sparrow",
+        "Fish",
+        "Frog"
+      ],
+      "answer": "Sparrow",
+      "steps": [
+        "A sparrow has feathers, wings and a beak.",
+        "Fish and frogs are not birds."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A bird",
+            "icon": "🐦",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-03",
+      "version": 1,
+      "topic": "Body",
+      "type": "single-choice",
+      "prompt": "Which body part helps you hear a bell?",
+      "options": [
+        "Ears",
+        "Eyes",
+        "Nose"
+      ],
+      "answer": "Ears",
+      "steps": [
+        "A bell makes a sound.",
+        "We use our ears to hear sounds."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Listen to the bell",
+            "icon": "🔔",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-04",
+      "version": 1,
+      "topic": "Living things",
+      "type": "single-choice",
+      "prompt": "Which of these is a living thing?",
+      "options": [
+        "Stone",
+        "Plant",
+        "Chair"
+      ],
+      "answer": "Plant",
+      "steps": [
+        "A plant grows and needs water.",
+        "A stone and a chair do not grow."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A growing plant",
+            "icon": "🌱",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-05",
+      "version": 1,
+      "topic": "Weather",
+      "type": "single-choice",
+      "prompt": "What can you use to stay dry in the rain?",
+      "options": [
+        "Umbrella",
+        "Sunglasses",
+        "Pillow"
+      ],
+      "answer": "Umbrella",
+      "steps": [
+        "Rain is water falling from clouds.",
+        "An umbrella can cover you from rain."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Rain and umbrella",
+            "icon": "☔",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-06",
+      "version": 1,
+      "topic": "Good habits",
+      "type": "single-choice",
+      "prompt": "When should you wash your hands with soap?",
+      "options": [
+        "Before eating",
+        "Only after sleeping",
+        "Never"
+      ],
+      "answer": "Before eating",
+      "steps": [
+        "Hands can pick up dirt and germs.",
+        "Washing before eating helps keep them away from food."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Wash hands with soap",
+            "icon": "🧼",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-07",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which animal lives in water and has fins?",
+      "options": [
+        "Fish",
+        "Cat",
+        "Cow"
+      ],
+      "answer": "Fish",
+      "steps": [
+        "Fins help a fish move in water.",
+        "A cat and a cow do not have fins."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A fish",
+            "icon": "🐟",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-08",
+      "version": 1,
+      "topic": "Needs",
+      "type": "single-choice",
+      "prompt": "Which of these do people need to drink?",
+      "options": [
+        "Water",
+        "Sand",
+        "Stones"
+      ],
+      "answer": "Water",
+      "steps": [
+        "Our bodies need water to work well.",
+        "Clean drinking water is safe to drink."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A glass of water",
+            "icon": "💧",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-09",
+      "version": 1,
+      "topic": "Sky",
+      "type": "single-choice",
+      "prompt": "What can we usually see in the sky during a clear day?",
+      "options": [
+        "Sun",
+        "Stars only",
+        "Moon only"
+      ],
+      "answer": "Sun",
+      "steps": [
+        "The Sun gives us daylight.",
+        "On a clear day we can see the Sun, but never look directly at it."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Daylight",
+            "icon": "☀️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-10",
+      "version": 1,
+      "topic": "Safety",
+      "type": "single-choice",
+      "prompt": "What should you do before crossing a road with an adult?",
+      "options": [
+        "Stop and look both ways",
+        "Run without looking",
+        "Play in the road"
+      ],
+      "answer": "Stop and look both ways",
+      "steps": [
+        "Stop at a safe place with an adult.",
+        "Look both ways for traffic before crossing."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Stop and look",
+            "icon": "🚸",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    }
+  ]
+}
