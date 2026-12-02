@@ -1,0 +1,29 @@
+---
+name: Olympiad Champs
+description: A bright, print-inspired learning experience.
+colors:
+  ink: "#09268d"
+  paper: "#fff4e4"
+  pink: "#ff4e80"
+  yellow: "#ffd72e"
+typography:
+  body:
+    fontFamily: "Outfit Variable, sans-serif"
+    fontWeight: 400
+    lineHeight: 1.5
+rounded:
+  control: "6px"
+  panel: "12px"
+---
+
+## Overview
+
+The Idea Press direction uses bold cobalt, coral and yellow with an illustrated print texture. Keep the working content and controls clear; use the expressive illustration as a supporting element.
+
+## Layout
+
+The landing page pairs a bold introduction and central illustration with a sample reasoning activity, followed by illustrated subject and learning-journey rows. On narrow screens, stack the content and keep choices easy to tap.
+
+## Components
+
+Use high-contrast buttons, visible keyboard focus and labeled answer controls. Sample questions must have accurate, accessible descriptions and explanations. Communicate when features are still in development.

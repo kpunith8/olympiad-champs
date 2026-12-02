@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-21T00:00:00+05:30",
+  "title": "Design System: Olympiad Champs",
+  "extensions": {
+    "breakpoints": [
+      { "name": "mobile", "value": "760px" },
+      { "name": "stacked", "value": "1100px" }
+    ],
+    "shadows": [
+      { "name": "puzzle", "value": "0 8px 20px #c6366e20", "purpose": "Separate the sample from the illustration." }
+    ]
+  },
+  "components": [],
+  "narrative": {
+    "northStar": "The Idea Press",
+    "overview": "A bright, print-inspired learning experience with clear working controls.",
+    "keyCharacteristics": ["Cobalt and warm paper", "Coral and yellow accents", "Accessible examples"],
+    "rules": [],
+    "dos": ["Keep diagrams and answer controls understandable."],
+    "donts": ["Do not present planned features as already available."]
+  }
+}

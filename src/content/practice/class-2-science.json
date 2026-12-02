@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "class": 2,
+  "subject": "science",
+  "questions": [
+    {
+      "id": "c2-science-01",
+      "version": 1,
+      "topic": "Plants",
+      "type": "single-choice",
+      "prompt": "Which part of a flowering plant can grow into a fruit?",
+      "options": [
+        "Flower",
+        "Root",
+        "Stem"
+      ],
+      "answer": "Flower",
+      "steps": [
+        "A fruit develops from a flower after pollination and fertilisation.",
+        "Roots and stems do not become fruit."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Flower and fruit",
+            "icon": "🌼",
+            "count": 1
+          },
+          {
+            "label": "Fruit",
+            "icon": "🍎",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-02",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which animal breathes using gills throughout its life?",
+      "options": [
+        "Fish",
+        "Dog",
+        "Butterfly"
+      ],
+      "answer": "Fish",
+      "steps": [
+        "A fish uses gills to take oxygen from water.",
+        "A dog uses lungs; a butterfly breathes through tiny openings."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Fish",
+            "icon": "🐟",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-03",
+      "version": 1,
+      "topic": "Materials",
+      "type": "single-choice",
+      "prompt": "Which material is attracted to a magnet?",
+      "options": [
+        "Iron nail",
+        "Wooden spoon",
+        "Paper"
+      ],
+      "answer": "Iron nail",
+      "steps": [
+        "Magnets attract iron.",
+        "Wood and paper are not attracted to a magnet."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Magnet and nail",
+            "icon": "🧲",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-04",
+      "version": 1,
+      "topic": "Water",
+      "type": "single-choice",
+      "prompt": "What happens to liquid water when it freezes?",
+      "options": [
+        "It becomes ice",
+        "It becomes steam",
+        "It disappears"
+      ],
+      "answer": "It becomes ice",
+      "steps": [
+        "Freezing changes liquid water into a solid.",
+        "Solid water is called ice."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Water",
+            "icon": "💧",
+            "count": 1
+          },
+          {
+            "label": "Ice",
+            "icon": "🧊",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-05",
+      "version": 1,
+      "topic": "Body",
+      "type": "single-choice",
+      "prompt": "Which organ pumps blood around your body?",
+      "options": [
+        "Heart",
+        "Stomach",
+        "Lungs"
+      ],
+      "answer": "Heart",
+      "steps": [
+        "Blood travels around the body.",
+        "The heart pumps it through blood vessels."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A heart",
+            "icon": "❤️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-06",
+      "version": 1,
+      "topic": "Habitats",
+      "type": "single-choice",
+      "prompt": "Which feature helps a duck move in water?",
+      "options": [
+        "Webbed feet",
+        "Sharp claws only",
+        "Fur"
+      ],
+      "answer": "Webbed feet",
+      "steps": [
+        "A duck spreads its webbed feet in water.",
+        "They help the duck push against water as it swims."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A duck",
+            "icon": "🦆",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-07",
+      "version": 1,
+      "topic": "Food",
+      "type": "single-choice",
+      "prompt": "Which food comes from a plant?",
+      "options": [
+        "Carrot",
+        "Egg",
+        "Milk"
+      ],
+      "answer": "Carrot",
+      "steps": [
+        "A carrot is the root of a carrot plant.",
+        "Eggs and milk come from animals."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A carrot",
+            "icon": "🥕",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-08",
+      "version": 1,
+      "topic": "Earth and sky",
+      "type": "single-choice",
+      "prompt": "What causes day and night on Earth?",
+      "options": [
+        "Earth spins",
+        "The Sun switches off",
+        "Clouds cover the Sun every night"
+      ],
+      "answer": "Earth spins",
+      "steps": [
+        "Earth spins on its axis.",
+        "The side facing the Sun has day; the side facing away has night."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Earth and Sun",
+            "icon": "🌍",
+            "count": 1
+          },
+          {
+            "label": "Sun",
+            "icon": "☀️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-09",
+      "version": 1,
+      "topic": "Weather",
+      "type": "single-choice",
+      "prompt": "Which instrument measures temperature?",
+      "options": [
+        "Thermometer",
+        "Ruler",
+        "Weighing scale"
+      ],
+      "answer": "Thermometer",
+      "steps": [
+        "Temperature tells us how hot or cold something is.",
+        "A thermometer measures temperature."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Thermometer",
+            "icon": "🌡️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-science-10",
+      "version": 1,
+      "topic": "Safety",
+      "type": "single-choice",
+      "prompt": "What is the safest way to deal with a broken electrical wire?",
+      "options": [
+        "Tell an adult and stay away",
+        "Touch it to check",
+        "Pour water on it"
+      ],
+      "answer": "Tell an adult and stay away",
+      "steps": [
+        "A broken wire may carry electricity.",
+        "Stay away and ask an adult for help."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Ask an adult for help",
+            "icon": "🧑",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    }
+  ]
+}

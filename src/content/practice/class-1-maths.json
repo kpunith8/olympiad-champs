@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "class": 1,
+  "subject": "maths",
+  "questions": [
+    {
+      "id": "c1-maths-01",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "There are 8 red counters. Add 5 blue counters. How many counters are there altogether?",
+      "options": [
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "13",
+      "steps": [
+        "Start with 8. Add 2 to make ten: 8 + 2 = 10.",
+        "There are 3 of the 5 counters left.",
+        "Add the 3 left: 10 + 3 = 13."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "8 red counters",
+            "icon": "🔴",
+            "count": 8
+          },
+          {
+            "label": "5 blue counters",
+            "icon": "🔵",
+            "count": 5
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-02",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "What number comes next when you count by twos: 4, 6, 8, 10, ?",
+      "options": [
+        "11",
+        "12",
+        "14"
+      ],
+      "answer": "12",
+      "steps": [
+        "Count on by 2 each time: 4, 6, 8, 10.",
+        "Two more than 10 is 12."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Count by twos",
+            "icon": "👣",
+            "count": 2
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-03",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "Mira has 9 apples. She gives 3 away. How many apples are left?",
+      "options": [
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": "6",
+      "steps": [
+        "Start with 9 apples.",
+        "Take away 3: 9 − 3 = 6."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "9 apples before giving 3 away",
+            "icon": "🍎",
+            "count": 9
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-04",
+      "version": 1,
+      "topic": "Comparison",
+      "type": "single-choice",
+      "prompt": "Which number is greater: 15 or 19?",
+      "options": [
+        "15",
+        "19",
+        "They are equal"
+      ],
+      "answer": "19",
+      "steps": [
+        "Both numbers have 1 ten.",
+        "19 has 9 ones and 15 has 5 ones. Nine is greater than five."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "One ten and nine ones",
+            "icon": "🧩",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-05",
+      "version": 1,
+      "topic": "Shapes",
+      "type": "single-choice",
+      "prompt": "Which shape has 3 straight sides?",
+      "options": [
+        "Circle",
+        "Triangle",
+        "Square"
+      ],
+      "answer": "Triangle",
+      "steps": [
+        "Count the straight sides.",
+        "A triangle has 3 sides. A square has 4; a circle has no straight sides."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Triangle",
+            "icon": "🔺",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-06",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "There are 4 birds on a tree. 3 more land. How many birds are there?",
+      "options": [
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": "7",
+      "steps": [
+        "Start at 4.",
+        "Count on 3: 5, 6, 7."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "4 birds",
+            "icon": "🐦",
+            "count": 4
+          },
+          {
+            "label": "3 more birds",
+            "icon": "🐦",
+            "count": 3
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-07",
+      "version": 1,
+      "topic": "Number sense",
+      "type": "single-choice",
+      "prompt": "Which number comes just before 20?",
+      "options": [
+        "18",
+        "19",
+        "21"
+      ],
+      "answer": "19",
+      "steps": [
+        "Counting forward goes 18, 19, 20, 21.",
+        "The number just before 20 is 19."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Step back one number",
+            "icon": "👣",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-08",
+      "version": 1,
+      "topic": "Time",
+      "type": "single-choice",
+      "prompt": "The long hand is on 12 and the short hand is on 3. What time is it?",
+      "options": [
+        "3 o’clock",
+        "12 o’clock",
+        "6 o’clock"
+      ],
+      "answer": "3 o’clock",
+      "steps": [
+        "The long hand on 12 tells us it is an o’clock time.",
+        "The short hand points to 3, so it is 3 o’clock."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Three o’clock",
+            "icon": "🕒",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-09",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "How many tens are in 30?",
+      "options": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "3",
+      "steps": [
+        "Count in tens: 10, 20, 30.",
+        "That is 3 groups of ten."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "3 groups of ten",
+            "icon": "📦",
+            "count": 3
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-10",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "There are 7 balloons. 2 fly away. How many remain?",
+      "options": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "5",
+      "steps": [
+        "Start with 7 balloons.",
+        "Count back 2: 6, then 5."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "7 balloons before 2 fly away",
+            "icon": "🎈",
+            "count": 7
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-11",
+      "version": 1,
+      "topic": "Logical reasoning: shape pattern",
+      "type": "single-choice",
+      "prompt": "A pattern repeats a circle, then a square: circle, square, circle, square, ___. What comes next?",
+      "options": [
+        "Circle",
+        "Square",
+        "Triangle",
+        "Rectangle"
+      ],
+      "answer": "Circle",
+      "steps": [
+        "The same two shapes repeat: circle, then square.",
+        "After the last square, the pattern starts again with a circle."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Circle then square repeats",
+            "icon": "🔵",
+            "count": 1
+          },
+          {
+            "label": "Square",
+            "icon": "🟨",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-12",
+      "version": 1,
+      "topic": "Logical reasoning: odd one out",
+      "type": "single-choice",
+      "prompt": "Which one is different because it is not a shape with straight sides?",
+      "options": [
+        "Triangle",
+        "Square",
+        "Rectangle",
+        "Circle"
+      ],
+      "answer": "Circle",
+      "steps": [
+        "A triangle, square and rectangle all have straight sides.",
+        "A circle is round and has no straight sides."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A round circle",
+            "icon": "🔵",
+            "count": 1
+          },
+          {
+            "label": "A shape with straight sides",
+            "icon": "🟨",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-13",
+      "version": 1,
+      "topic": "Logical reasoning: position",
+      "type": "single-choice",
+      "prompt": "A red ball, a blue ball and a green ball are in a row, in that order from left to right. Which ball is in the middle?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "None"
+      ],
+      "answer": "Blue",
+      "steps": [
+        "Read the row from left to right: red, blue, green.",
+        "Blue is between red and green, so it is in the middle."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "First: red",
+            "icon": "🔴",
+            "count": 1
+          },
+          {
+            "label": "Middle: blue",
+            "icon": "🔵",
+            "count": 1
+          },
+          {
+            "label": "Last: green",
+            "icon": "🟢",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-14",
+      "version": 1,
+      "topic": "Logical reasoning: letter pattern",
+      "type": "single-choice",
+      "prompt": "Which letter is missing? A, B, C, __, E",
+      "options": [
+        "D",
+        "F",
+        "G",
+        "A"
+      ],
+      "answer": "D",
+      "steps": [
+        "Say the alphabet in order: A, B, C, D, E.",
+        "D comes after C and before E."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Move one letter at a time",
+            "icon": "🔤",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-15",
+      "version": 1,
+      "topic": "Money",
+      "type": "single-choice",
+      "prompt": "A toy costs ₹7. You pay with a ₹10 note. How much change should you get?",
+      "options": [
+        "₹2",
+        "₹3",
+        "₹4",
+        "₹7"
+      ],
+      "answer": "₹3",
+      "steps": [
+        "Start with ₹10 and take away the ₹7 cost.",
+        "10 − 7 = 3, so you get ₹3 back."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Toy costs ₹7",
+            "icon": "🧸",
+            "count": 1
+          },
+          {
+            "label": "Pay ₹10",
+            "icon": "💵",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-16",
+      "version": 1,
+      "topic": "Length",
+      "type": "single-choice",
+      "prompt": "A ribbon is 8 cm long. Another ribbon is 5 cm long. How much longer is the first ribbon?",
+      "options": [
+        "2 cm",
+        "3 cm",
+        "5 cm",
+        "13 cm"
+      ],
+      "answer": "3 cm",
+      "steps": [
+        "Compare the lengths by subtracting.",
+        "8 − 5 = 3, so the first ribbon is 3 cm longer."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "First ribbon is 8 cm",
+            "icon": "🎀",
+            "count": 1
+          },
+          {
+            "label": "Second ribbon is 5 cm",
+            "icon": "🎀",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-17",
+      "version": 1,
+      "topic": "Number sense",
+      "type": "single-choice",
+      "prompt": "Which number has 2 tens and 4 ones?",
+      "options": [
+        "24",
+        "42",
+        "6",
+        "14"
+      ],
+      "answer": "24",
+      "steps": [
+        "2 tens make 20.",
+        "Add the 4 ones: 20 + 4 = 24."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "2 tens",
+            "icon": "🟨",
+            "count": 2
+          },
+          {
+            "label": "4 ones",
+            "icon": "🟩",
+            "count": 4
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-18",
+      "version": 1,
+      "topic": "Everyday mathematics",
+      "type": "single-choice",
+      "prompt": "There are 5 children in a line. Rani is third from the front. How many children are in front of her?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "2",
+      "steps": [
+        "Count positions from the front: first, second, third.",
+        "The first and second children are in front of Rani, so there are 2."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "2 children in front",
+            "icon": "🧒",
+            "count": 2
+          },
+          {
+            "label": "Rani is third",
+            "icon": "👧",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-19",
+      "version": 1,
+      "topic": "Shapes and solids",
+      "type": "single-choice",
+      "prompt": "Which object is shaped like a sphere?",
+      "options": [
+        "Ball",
+        "Book",
+        "Dice",
+        "Plate"
+      ],
+      "answer": "Ball",
+      "steps": [
+        "A sphere is round like a ball.",
+        "A book and dice have flat faces; a plate is not shaped like a sphere."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A ball",
+            "icon": "⚽",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-maths-20",
+      "version": 1,
+      "topic": "Logical reasoning: analogy",
+      "type": "single-choice",
+      "prompt": "A triangle has 3 sides. A square has how many sides?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "4",
+      "steps": [
+        "Count the sides of a square: top, right, bottom and left.",
+        "There are 4 straight sides."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "A square",
+            "icon": "🟨",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft"
+    }
+  ]
+}
