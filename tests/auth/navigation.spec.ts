@@ -1,0 +1,117 @@
+import { expect, test } from "@playwright/test";
+
+test("signed-in visitors land on the dashboard and cannot navigate to home", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    {
+      name: "fixture-session",
+      value: "signed-in",
+      url: "http://127.0.0.1:3101",
+    },
+  ]);
+  await page.goto("/");
+  await expect(page).toHaveURL(/\/dashboard$/);
+  await expect(
+    page
+      .getByRole("list", { name: "Answer checks by day" })
+      .getByRole("listitem"),
+  ).toHaveCount(7);
+  await expect(page.getByText("3 checks in 7 days")).toBeVisible();
+  await expect(
+    page
+      .getByRole("navigation", { name: "Dashboard navigation" })
+      .getByRole("link", { name: "Home" }),
+  ).toHaveCount(0);
+  await expect(
+    page.getByRole("link", { name: /Olympiad Champs/ }),
+  ).toHaveAttribute("href", "/dashboard");
+  await expect(page.getByRole("link", { name: "Log Out" })).toHaveAttribute(
+    "href",
+    "/api/auth/logout",
+  );
+  await page.getByRole("link", { name: "Log Out" }).click();
+  await expect(page).toHaveURL("http://127.0.0.1:3101/");
+  await expect(page.getByRole("link", { name: "Log In" })).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Dashboard", exact: true }),
+  ).toHaveCount(0);
+});
+
+test("guests stay on the landing page with sign-in and sign-up", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await expect(page).toHaveURL("http://127.0.0.1:3101/");
+  await expect(page.getByRole("link", { name: "Log In" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Sign Up" })).toBeVisible();
+});
+
+test("logout from settings returns to the landing page", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    {
+      name: "fixture-session",
+      value: "signed-in",
+      url: "http://127.0.0.1:3101",
+    },
+  ]);
+  await page.goto("/settings");
+  await expect(
+    page.getByRole("link", { name: "Olympiad Champs dashboard", exact: true }),
+  ).toHaveAttribute("href", "/dashboard");
+  await expect(page.getByRole("link", { name: "Log Out" })).toHaveAttribute(
+    "href",
+    "/api/auth/logout",
+  );
+  await page.getByRole("link", { name: "Log Out" }).click();
+  await expect(page).toHaveURL("http://127.0.0.1:3101/");
+  await expect(page.getByRole("link", { name: "Sign Up" })).toBeVisible();
+});
+
+test("signed-in pages share navigation and show the selected page", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    {
+      name: "fixture-session",
+      value: "signed-in",
+      url: "http://127.0.0.1:3101",
+    },
+  ]);
+  await page.goto("/settings");
+  const nav = page.getByRole("navigation", { name: "Dashboard navigation" });
+  for (const label of ["Dashboard", "Practice", "Learning & tests", "Settings"])
+    await expect(
+      nav.getByRole("link", { name: label, exact: true }),
+    ).toBeVisible();
+  await expect(nav.getByRole("link", { name: "Settings" })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  const picker = page.getByRole("combobox", { name: "Your class" });
+  expect((await picker.boundingBox())?.width).toBeLessThanOrEqual(240);
+  await nav.getByRole("link", { name: "Practice", exact: true }).click();
+  await expect(page).toHaveURL(/\/dashboard\/practice$/);
+  await expect(
+    nav.getByRole("link", { name: "Practice", exact: true }),
+  ).toHaveAttribute("aria-current", "page");
+  await expect(
+    page.getByRole("heading", { name: "Find your next question" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Practice Maths" }),
+  ).toHaveAttribute("href", "/practice/1?subject=maths");
+  await nav.getByRole("link", { name: "Learning & tests" }).click();
+  await expect(page).toHaveURL(/\/dashboard\/learning$/);
+  await expect(
+    nav.getByRole("link", { name: "Learning & tests" }),
+  ).toHaveAttribute("aria-current", "page");
+  await expect(
+    page.getByRole("heading", { name: "Your learning journey" }),
+  ).toBeVisible();
+});

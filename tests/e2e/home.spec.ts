@@ -4,6 +4,14 @@ test("visitors can explore the sample and navigate the page", async ({
   page,
 }) => {
   await page.goto("/");
+  await expect(page.getByRole("link", { name: "Log In" })).toHaveAttribute(
+    "href",
+    /\/api\/auth\/login/,
+  );
+  await expect(page.getByRole("link", { name: "Sign Up" })).toHaveAttribute(
+    "href",
+    /\/api\/auth\/register/,
+  );
   await expect(
     page.getByRole("heading", { name: /build olympiad ready skills/i }),
   ).toBeVisible();
@@ -39,4 +47,27 @@ test("the sample remains usable on a narrow screen", async ({ page }) => {
       () => document.documentElement.scrollWidth <= window.innerWidth,
     ),
   ).toBe(true);
+});
+
+test("dashboard requires authentication", async ({ page }) => {
+  await page.goto("/dashboard");
+  await expect(page).not.toHaveURL(/\/dashboard/);
+});
+
+test("activity week uses India dates and fills days without checks", async () => {
+  const { activityWeek } = await import("../../src/lib/activity-week");
+  const week = activityWeek(
+    [{ day: "2026-12-02", checks: 3 }],
+    new Date("2026-12-01T20:00:00Z"),
+  );
+  expect(week.map(({ day }) => day)).toEqual([
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+  ]);
+  expect(week.map(({ checks }) => checks)).toEqual([0, 0, 0, 0, 0, 0, 3]);
 });

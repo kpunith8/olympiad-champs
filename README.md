@@ -2,13 +2,15 @@
 
 A planned learning platform for children in India preparing for Olympiad exams in Classes 1–10. Learners choose Maths, Science or English, then learn concepts, practise worked questions and take sample tests. Progress should persist across visits and devices.
 
-**Status:** Next.js foundation, landing page and a guest practice preview with 20 original Maths examples and ten Science and English examples per subject for Classes 1 and 2. Authentication, saved progress, a full question bank and deployment are not implemented. The owner will supply questions later. The 35-question scope and test rules are undecided. Learning is intended to be free; premium practice and tests are under consideration.
+**Status:** Next.js foundation, landing page and practice previews with 20 original Maths examples and ten Science and English examples per subject for Classes 1 and 2. Kinde authentication, a class setting and saved answer checks require configuration and the prepared database migration; they have not yet been integration tested. A full question bank and deployment are not implemented. The owner will supply questions later. The 35-question scope and test rules are undecided. Learning is intended to be free; premium practice and tests are under consideration.
 
-**Stack:** Next.js App Router, React and TypeScript. Kinde, Neon PostgreSQL and Vercel are planned but not configured.
+**Stack:** Next.js App Router, React and TypeScript, with Kinde and Neon PostgreSQL integration scaffolding. Vercel deployment is planned.
 
 ## Development
 
-Use Node.js 20.9 or newer. Run `npm ci`, then `npm run dev`, and open [localhost:3000](http://localhost:3000). No environment variables are required for the landing page. Never commit secrets.
+Use Node.js 20.9 or newer. Run `npm ci`, configure `.env.local` as needed, then run `npm run dev` and open [localhost:3000](http://localhost:3000). The landing page and guest practice work without credentials. Never commit `.env.local` or secrets.
+
+For authentication, set `KINDE_CLIENT_ID`, `KINDE_CLIENT_SECRET`, `KINDE_ISSUER_URL`, `KINDE_SITE_URL`, `KINDE_POST_LOGIN_REDIRECT_URL` and `KINDE_POST_LOGOUT_REDIRECT_URL` in `.env.local`. Register `http://localhost:3000/api/auth/kinde_callback` as an allowed callback URL and `http://localhost:3000` as an allowed logout redirect in Kinde. Configure matching site and redirect URLs for each environment. Restart the server after changing environment variables. Set `DATABASE_URL` to the intended Neon database when available. The migration in `db/migrations/001_learner_activity.sql` must be reviewed and run manually; the app never applies it automatically.
 
 | Command | Purpose |
 | --- | --- |
@@ -16,7 +18,8 @@ Use Node.js 20.9 or newer. Run `npm ci`, then `npm run dev`, and open [localhost
 | `npm run lint` / `npm run typecheck` / `npm run format:check` | Check lint, TypeScript and formatting |
 | `npm run format` | Format application and configuration files |
 | `npm run test:e2e` | Run Playwright browser tests against a production build |
+| `npm run test:auth` | Run navigation tests with isolated Kinde and database fixtures |
 
-For browser tests, run `npx playwright install chromium` once, then `npm run build` and `npm run test:e2e`. Playwright starts its own server on port 3100 and does not reuse an existing server. Run a focused test with `npm run test:e2e -- tests/e2e/home.spec.ts`. Browser tests check the sample activity and navigation; they do not test authentication, persistence or deployment. GitHub Actions runs lint, formatting, types, build and Chromium tests on pushes and pull requests.
+For browser tests, run `npx playwright install chromium` once, then `npm run build` and `npm test`. The production-preview tests use port 3100; the isolated authentication fixtures use port 3101. Neither reuses an existing server. Run a focused test with `npm run test:e2e -- tests/e2e/home.spec.ts`. The authentication fixtures simulate sessions and logout; real Kinde authentication, Neon persistence and deployment require separate integration testing. GitHub Actions runs lint, formatting, types, build and Chromium tests on pushes and pull requests.
 
 Start with the [roadmap](docs/plan.md); [AGENTS.md](AGENTS.md) routes development tasks to focused guidance. [Product context](PRODUCT.md) records the audience, and [market research](docs/research.md) covers monetization options.

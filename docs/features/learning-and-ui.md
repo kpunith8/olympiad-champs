@@ -3,6 +3,7 @@
 Status: proposed; visual identity is not approved. See [design plan](../design-plan.md) for the design validation process.
 
 - Learners choose class → subject → Learn, Practice or Test. Explain each mode and show saved progress, availability and a clear next action. Support independent use, with optional parent help, across a wide age range.
+- The dashboard, settings, practice and learning pages share signed-in navigation. Class 1 and 2 practice previews are available; learning and tests are upcoming. Checked answers can be saved for signed-in learners, while guest previews are not saved to an account.
 - Teach with short concept explanations and ordered worked steps describing what and why. Keep the relevant formula or diagram near each step. Let learners revisit or skip support; do not equate viewing with mastery. Practice gives supportive feedback; test explanations wait until submission.
 - Use legible text, semantic controls, visible focus, keyboard/touch access, reduced motion, responsive layouts and meaningful error/empty/save states. Target WCAG 2.2 AA; aim for 44 × 44 CSS-pixel primary touch targets where practical. Never convey meaning only by color or sound.
 - The Class 2 Maths preview includes a trusted, structured SVG shape-analogy prototype with visual answer choices; its content remains draft.
