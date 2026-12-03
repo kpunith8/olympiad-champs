@@ -68,7 +68,7 @@ export default async function SettingsPage({
             </form>
           )}
           <p>
-            Practice previews are currently available for Classes 1 and 2. Other
+            Practice previews are currently available for Classes 1 to 3. Other
             classes are coming soon.
           </p>
         </section>

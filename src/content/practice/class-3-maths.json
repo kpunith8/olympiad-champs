@@ -1,0 +1,1887 @@
+{
+  "schemaVersion": 1,
+  "class": 3,
+  "subject": "maths",
+  "questions": [
+    {
+      "id": "c3-maths-new-01",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "A library shelf has 31 books. A librarian adds 6 more. How many books are on the shelf now?",
+      "options": [
+        "38",
+        "39",
+        "40",
+        "37"
+      ],
+      "answer": "37",
+      "steps": [
+        "Add the new books: 31 + 6 = 37."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-02",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A gardener picked 43 flowers and gave away 7. How many flowers are left?",
+      "options": [
+        "38",
+        "39",
+        "36",
+        "37"
+      ],
+      "answer": "36",
+      "steps": [
+        "Subtract the flowers given away: 43 − 7 = 36."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-03",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 5 each time: 6, 11, 16, ___. What number fills the blank?",
+      "options": [
+        "24",
+        "21",
+        "22",
+        "23"
+      ],
+      "answer": "21",
+      "steps": [
+        "Add 5 to 16: 16 + 5 = 21."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-04",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "In 34, what is the value of the tens digit?",
+      "options": [
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "answer": "30",
+      "steps": [
+        "The tens digit is 3; its value is 3 tens, or 30."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-05",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "There are 5 trays with 3 cups on each tray. How many cups are there altogether?",
+      "options": [
+        "16",
+        "17",
+        "18",
+        "15"
+      ],
+      "answer": "15",
+      "steps": [
+        "5 equal groups of 3 make 5 × 3 = 15 cups."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-06",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "A library shelf has 36 books. A librarian adds 6 more. How many books are on the shelf now?",
+      "options": [
+        "44",
+        "45",
+        "42",
+        "43"
+      ],
+      "answer": "42",
+      "steps": [
+        "Add the new books: 36 + 6 = 42."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-07",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A gardener picked 48 flowers and gave away 7. How many flowers are left?",
+      "options": [
+        "44",
+        "41",
+        "42",
+        "43"
+      ],
+      "answer": "41",
+      "steps": [
+        "Subtract the flowers given away: 48 − 7 = 41."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-08",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 5 each time: 11, 16, 21, ___. What number fills the blank?",
+      "options": [
+        "26",
+        "27",
+        "28",
+        "29"
+      ],
+      "answer": "26",
+      "steps": [
+        "Add 5 to 21: 21 + 5 = 26."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-09",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "In 39, what is the value of the tens digit?",
+      "options": [
+        "31",
+        "32",
+        "33",
+        "30"
+      ],
+      "answer": "30",
+      "steps": [
+        "The tens digit is 3; its value is 3 tens, or 30."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-10",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "There are 5 trays with 4 cups on each tray. How many cups are there altogether?",
+      "options": [
+        "22",
+        "23",
+        "20",
+        "21"
+      ],
+      "answer": "20",
+      "steps": [
+        "5 equal groups of 4 make 5 × 4 = 20 cups."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-11",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "A library shelf has 41 books. A librarian adds 6 more. How many books are on the shelf now?",
+      "options": [
+        "50",
+        "47",
+        "48",
+        "49"
+      ],
+      "answer": "47",
+      "steps": [
+        "Add the new books: 41 + 6 = 47."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-12",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A gardener picked 53 flowers and gave away 7. How many flowers are left?",
+      "options": [
+        "46",
+        "47",
+        "48",
+        "49"
+      ],
+      "answer": "46",
+      "steps": [
+        "Subtract the flowers given away: 53 − 7 = 46."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-13",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 5 each time: 16, 21, 26, ___. What number fills the blank?",
+      "options": [
+        "32",
+        "33",
+        "34",
+        "31"
+      ],
+      "answer": "31",
+      "steps": [
+        "Add 5 to 26: 26 + 5 = 31."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-14",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "In 44, what is the value of the tens digit?",
+      "options": [
+        "42",
+        "43",
+        "40",
+        "41"
+      ],
+      "answer": "40",
+      "steps": [
+        "The tens digit is 4; its value is 4 tens, or 40."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-15",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "There are 5 trays with 5 cups on each tray. How many cups are there altogether?",
+      "options": [
+        "28",
+        "25",
+        "26",
+        "27"
+      ],
+      "answer": "25",
+      "steps": [
+        "5 equal groups of 5 make 5 × 5 = 25 cups."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-16",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "A library shelf has 46 books. A librarian adds 6 more. How many books are on the shelf now?",
+      "options": [
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "answer": "52",
+      "steps": [
+        "Add the new books: 46 + 6 = 52."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-17",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A gardener picked 58 flowers and gave away 7. How many flowers are left?",
+      "options": [
+        "52",
+        "53",
+        "54",
+        "51"
+      ],
+      "answer": "51",
+      "steps": [
+        "Subtract the flowers given away: 58 − 7 = 51."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-18",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 5 each time: 21, 26, 31, ___. What number fills the blank?",
+      "options": [
+        "38",
+        "39",
+        "36",
+        "37"
+      ],
+      "answer": "36",
+      "steps": [
+        "Add 5 to 31: 31 + 5 = 36."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-19",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "In 49, what is the value of the tens digit?",
+      "options": [
+        "43",
+        "40",
+        "41",
+        "42"
+      ],
+      "answer": "40",
+      "steps": [
+        "The tens digit is 4; its value is 4 tens, or 40."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-20",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "There are 5 trays with 6 cups on each tray. How many cups are there altogether?",
+      "options": [
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "answer": "30",
+      "steps": [
+        "5 equal groups of 6 make 5 × 6 = 30 cups."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-21",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "A library shelf has 51 books. A librarian adds 6 more. How many books are on the shelf now?",
+      "options": [
+        "58",
+        "59",
+        "60",
+        "57"
+      ],
+      "answer": "57",
+      "steps": [
+        "Add the new books: 51 + 6 = 57."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-22",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A gardener picked 63 flowers and gave away 7. How many flowers are left?",
+      "options": [
+        "58",
+        "59",
+        "56",
+        "57"
+      ],
+      "answer": "56",
+      "steps": [
+        "Subtract the flowers given away: 63 − 7 = 56."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-23",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 5 each time: 26, 31, 36, ___. What number fills the blank?",
+      "options": [
+        "44",
+        "41",
+        "42",
+        "43"
+      ],
+      "answer": "41",
+      "steps": [
+        "Add 5 to 36: 36 + 5 = 41."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-24",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "In 54, what is the value of the tens digit?",
+      "options": [
+        "50",
+        "51",
+        "52",
+        "53"
+      ],
+      "answer": "50",
+      "steps": [
+        "The tens digit is 5; its value is 5 tens, or 50."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-25",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "There are 5 trays with 7 cups on each tray. How many cups are there altogether?",
+      "options": [
+        "36",
+        "37",
+        "38",
+        "35"
+      ],
+      "answer": "35",
+      "steps": [
+        "5 equal groups of 7 make 5 × 7 = 35 cups."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-26",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "A library shelf has 56 books. A librarian adds 6 more. How many books are on the shelf now?",
+      "options": [
+        "64",
+        "65",
+        "62",
+        "63"
+      ],
+      "answer": "62",
+      "steps": [
+        "Add the new books: 56 + 6 = 62."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-27",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A gardener picked 68 flowers and gave away 7. How many flowers are left?",
+      "options": [
+        "64",
+        "61",
+        "62",
+        "63"
+      ],
+      "answer": "61",
+      "steps": [
+        "Subtract the flowers given away: 68 − 7 = 61."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-28",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 5 each time: 31, 36, 41, ___. What number fills the blank?",
+      "options": [
+        "46",
+        "47",
+        "48",
+        "49"
+      ],
+      "answer": "46",
+      "steps": [
+        "Add 5 to 41: 41 + 5 = 46."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-29",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "In 59, what is the value of the tens digit?",
+      "options": [
+        "51",
+        "52",
+        "53",
+        "50"
+      ],
+      "answer": "50",
+      "steps": [
+        "The tens digit is 5; its value is 5 tens, or 50."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-30",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "There are 5 trays with 8 cups on each tray. How many cups are there altogether?",
+      "options": [
+        "42",
+        "43",
+        "40",
+        "41"
+      ],
+      "answer": "40",
+      "steps": [
+        "5 equal groups of 8 make 5 × 8 = 40 cups."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-31",
+      "version": 1,
+      "topic": "Addition",
+      "type": "single-choice",
+      "prompt": "A library shelf has 61 books. A librarian adds 6 more. How many books are on the shelf now?",
+      "options": [
+        "70",
+        "67",
+        "68",
+        "69"
+      ],
+      "answer": "67",
+      "steps": [
+        "Add the new books: 61 + 6 = 67."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-32",
+      "version": 1,
+      "topic": "Subtraction",
+      "type": "single-choice",
+      "prompt": "A gardener picked 73 flowers and gave away 7. How many flowers are left?",
+      "options": [
+        "66",
+        "67",
+        "68",
+        "69"
+      ],
+      "answer": "66",
+      "steps": [
+        "Subtract the flowers given away: 73 − 7 = 66."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-33",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 5 each time: 36, 41, 46, ___. What number fills the blank?",
+      "options": [
+        "52",
+        "53",
+        "54",
+        "51"
+      ],
+      "answer": "51",
+      "steps": [
+        "Add 5 to 46: 46 + 5 = 51."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-34",
+      "version": 1,
+      "topic": "Place value",
+      "type": "single-choice",
+      "prompt": "In 64, what is the value of the tens digit?",
+      "options": [
+        "62",
+        "63",
+        "60",
+        "61"
+      ],
+      "answer": "60",
+      "steps": [
+        "The tens digit is 6; its value is 6 tens, or 60."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-new-35",
+      "version": 1,
+      "topic": "Equal groups",
+      "type": "single-choice",
+      "prompt": "There are 5 trays with 9 cups on each tray. How many cups are there altogether?",
+      "options": [
+        "48",
+        "45",
+        "46",
+        "47"
+      ],
+      "answer": "45",
+      "steps": [
+        "5 equal groups of 9 make 5 × 9 = 45 cups."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "retiredFromSelection": true
+    },
+    {
+      "id": "c3-maths-clock-01",
+      "version": 1,
+      "topic": "Time",
+      "type": "single-choice",
+      "prompt": "What time is shown on this clock?",
+      "options": [
+        "8:15",
+        "3:40",
+        "8:30",
+        "9:15"
+      ],
+      "answer": "8:15",
+      "steps": [
+        "The long hand points to 3, which means 15 minutes past the hour.",
+        "The short hand is just past 8, so the time is 8:15."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "clock": {
+        "hour": 8,
+        "minute": 15,
+        "description": "A clock: the short hand is just past 8 and the long hand points to 3."
+      },
+      "reviewStatus": "draft",
+      "family": "topic-time"
+    },
+    {
+      "id": "c3-maths-reasoning-01",
+      "version": 1,
+      "topic": "Number patterns",
+      "type": "single-choice",
+      "prompt": "Add 7 each time: 24, 31, 38, ___. What is missing?",
+      "options": [
+        "45",
+        "44",
+        "46",
+        "47"
+      ],
+      "answer": "45",
+      "steps": [
+        "38 + 7 = 45."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "forward-number-sequence"
+    },
+    {
+      "id": "c3-maths-reasoning-02",
+      "version": 1,
+      "topic": "Ordering",
+      "type": "single-choice",
+      "prompt": "In a race, Nila finished ahead of Omar, and Omar finished ahead of Pia. Who finished last of the three?",
+      "options": [
+        "Pia",
+        "Nila",
+        "Omar",
+        "Cannot tell"
+      ],
+      "answer": "Pia",
+      "steps": [
+        "The order is Nila, Omar, Pia; Pia is last among them."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "varied-28"
+    },
+    {
+      "id": "c3-maths-reasoning-03",
+      "version": 1,
+      "topic": "Coding",
+      "type": "single-choice",
+      "prompt": "In a code, every letter moves one step forward in the alphabet: CAT becomes DBU. What does HEN become?",
+      "options": [
+        "IFO",
+        "IFN",
+        "HFO",
+        "JGP"
+      ],
+      "answer": "IFO",
+      "steps": [
+        "Move H to I, E to F and N to O. The code is IFO."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "varied-25"
+    },
+    {
+      "id": "c3-maths-reasoning-04",
+      "version": 1,
+      "topic": "Direction",
+      "type": "single-choice",
+      "prompt": "A robot faces north, turns right, then turns right again. Which direction does it face?",
+      "options": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "answer": "South",
+      "steps": [
+        "A right turn from north faces east; another right turn faces south."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "compass-turn"
+    },
+    {
+      "id": "c3-maths-varied-01",
+      "version": 1,
+      "topic": "Missing addend",
+      "family": "varied-01",
+      "type": "single-choice",
+      "prompt": "What number makes the sentence true: 275 + ___ = 400?",
+      "options": [
+        "125",
+        "115",
+        "120",
+        "130"
+      ],
+      "answer": "125",
+      "steps": [
+        "Subtract to find the missing addend: 400 − 275 = 125."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-02",
+      "version": 1,
+      "topic": "Number comparison",
+      "family": "varied-02",
+      "type": "single-choice",
+      "prompt": "Which number is greatest: 4,605, 4,560, 4,650 or 4,506?",
+      "options": [
+        "4,650",
+        "4,605",
+        "4,560",
+        "4,506"
+      ],
+      "answer": "4,650",
+      "steps": [
+        "All have 4 thousands. Compare hundreds, then tens: 4,650 is greatest."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-03",
+      "version": 1,
+      "topic": "Number ordering",
+      "family": "varied-03",
+      "type": "single-choice",
+      "prompt": "Which list is in increasing order?",
+      "options": [
+        "17, 36, 21",
+        "17, 21, 36",
+        "36, 21, 17",
+        "21, 17, 36"
+      ],
+      "answer": "17, 21, 36",
+      "steps": [
+        "Increasing order goes from smallest to greatest: 17, 21, 36."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-04",
+      "version": 1,
+      "topic": "Number bonds",
+      "family": "varied-04",
+      "type": "single-choice",
+      "prompt": "Which pair adds up to 20?",
+      "options": [
+        "8 and 12",
+        "8 and 11",
+        "9 and 12",
+        "7 and 12"
+      ],
+      "answer": "8 and 12",
+      "steps": [
+        "8 + 12 = 20."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-05",
+      "version": 1,
+      "topic": "Place value",
+      "family": "varied-05",
+      "type": "single-choice",
+      "prompt": "In 6,482, what is the value of the digit 4?",
+      "options": [
+        "400",
+        "4",
+        "40",
+        "4,000"
+      ],
+      "answer": "400",
+      "steps": [
+        "The 4 is in the hundreds place, so its value is 400."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-06",
+      "version": 1,
+      "topic": "Expanded form",
+      "family": "varied-06",
+      "type": "single-choice",
+      "prompt": "Which number is 5,000 + 300 + 20 + 7?",
+      "options": [
+        "5,327",
+        "5,237",
+        "5,307",
+        "5,372"
+      ],
+      "answer": "5,327",
+      "steps": [
+        "Combine five thousands, three hundreds, two tens and seven ones to get 5,327."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-07",
+      "version": 1,
+      "topic": "Odd and even",
+      "family": "varied-07",
+      "type": "single-choice",
+      "prompt": "Which of these numbers is odd?",
+      "options": [
+        "60",
+        "35",
+        "24",
+        "42"
+      ],
+      "answer": "35",
+      "steps": [
+        "35 ends in 5, so it is odd. The others are even."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-08",
+      "version": 1,
+      "topic": "Skip counting",
+      "family": "varied-08",
+      "type": "single-choice",
+      "prompt": "Count backwards by 25: 200, 175, 150, ___.",
+      "options": [
+        "125",
+        "100",
+        "130",
+        "135"
+      ],
+      "answer": "125",
+      "steps": [
+        "Subtract 25 from 150 to get 125."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-09",
+      "version": 1,
+      "topic": "Compare differences",
+      "family": "varied-09",
+      "type": "single-choice",
+      "prompt": "Which is the smallest difference?",
+      "options": [
+        "12 − 7",
+        "10 − 7",
+        "11 − 7",
+        "9 − 7"
+      ],
+      "answer": "9 − 7",
+      "steps": [
+        "The differences are 2, 5, 3 and 4. The smallest is 2."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-10",
+      "version": 1,
+      "topic": "Multiplication",
+      "family": "varied-10",
+      "type": "single-choice",
+      "prompt": "A tricycle has 3 wheels. How many wheels do 8 tricycles have?",
+      "options": [
+        "24",
+        "11",
+        "21",
+        "27"
+      ],
+      "answer": "24",
+      "steps": [
+        "Each of eight tricycles has three wheels: 8 × 3 = 24."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-11",
+      "version": 1,
+      "topic": "Division",
+      "family": "varied-11",
+      "type": "single-choice",
+      "prompt": "Thirty-six crayons are shared equally among 4 children. How many crayons does each child get?",
+      "options": [
+        "9",
+        "8",
+        "6",
+        "12"
+      ],
+      "answer": "9",
+      "steps": [
+        "36 divided into 4 equal groups gives 9 in each group."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-12",
+      "version": 1,
+      "topic": "Fractions of a set",
+      "family": "varied-12",
+      "type": "single-choice",
+      "prompt": "A basket has 20 guavas. One quarter are ripe. How many are ripe?",
+      "options": [
+        "5",
+        "4",
+        "10",
+        "15"
+      ],
+      "answer": "5",
+      "steps": [
+        "One quarter means one of four equal groups. 20 ÷ 4 = 5."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-13",
+      "version": 1,
+      "topic": "Money total",
+      "family": "varied-13",
+      "type": "single-choice",
+      "prompt": "A pencil costs ₹7 and a ruler costs ₹11. What is the total cost?",
+      "options": [
+        "₹17",
+        "₹19",
+        "₹20",
+        "₹18"
+      ],
+      "answer": "₹18",
+      "steps": [
+        "Add the costs: ₹7 + ₹11 = ₹18."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-14",
+      "version": 1,
+      "topic": "Money change",
+      "family": "varied-14",
+      "type": "single-choice",
+      "prompt": "A toy costs ₹14. How much change do you get from ₹20?",
+      "options": [
+        "₹5",
+        "₹7",
+        "₹6",
+        "₹4"
+      ],
+      "answer": "₹6",
+      "steps": [
+        "Subtract the price from the amount paid: ₹20 − ₹14 = ₹6."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-15",
+      "version": 1,
+      "topic": "Length",
+      "family": "varied-15",
+      "type": "single-choice",
+      "prompt": "A ribbon is 25 cm long. Another is 18 cm long. How much longer is the first?",
+      "options": [
+        "9 cm",
+        "7 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "answer": "7 cm",
+      "steps": [
+        "Find the difference: 25 − 18 = 7 cm."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-16",
+      "version": 1,
+      "topic": "Measurement units",
+      "family": "varied-16",
+      "type": "single-choice",
+      "prompt": "Which unit is best for measuring the capacity of a water bottle?",
+      "options": [
+        "Litres",
+        "Kilograms",
+        "Centimetres",
+        "Hours"
+      ],
+      "answer": "Litres",
+      "steps": [
+        "Capacity tells how much liquid a container holds; litres measure capacity."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-17",
+      "version": 1,
+      "topic": "Calendar",
+      "family": "varied-17",
+      "type": "single-choice",
+      "prompt": "If today is Tuesday, what day is three days later?",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Saturday",
+        "Friday"
+      ],
+      "answer": "Friday",
+      "steps": [
+        "Count forward: Wednesday is one, Thursday two, Friday three."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-18",
+      "version": 1,
+      "topic": "Elapsed time",
+      "family": "varied-18",
+      "type": "single-choice",
+      "prompt": "A game begins at 4:20 and ends at 5:05. How long does it last?",
+      "options": [
+        "45 minutes",
+        "35 minutes",
+        "40 minutes",
+        "55 minutes"
+      ],
+      "answer": "45 minutes",
+      "steps": [
+        "From 4:20 to 5:00 is 40 minutes; five more minutes makes 45."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-19",
+      "version": 1,
+      "topic": "Shape properties",
+      "family": "varied-19",
+      "type": "single-choice",
+      "prompt": "Which flat shape has exactly three straight sides?",
+      "options": [
+        "Rectangle",
+        "Triangle",
+        "Circle",
+        "Square"
+      ],
+      "answer": "Triangle",
+      "steps": [
+        "A triangle has exactly three straight sides."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-20",
+      "version": 1,
+      "topic": "Solid shapes",
+      "family": "varied-20",
+      "type": "single-choice",
+      "prompt": "Which solid shape has one curved surface and can roll like a ball?",
+      "options": [
+        "Sphere",
+        "Cube",
+        "Cuboid",
+        "Square"
+      ],
+      "answer": "Sphere",
+      "steps": [
+        "A sphere is round like a ball and can roll."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-21",
+      "version": 1,
+      "topic": "Symmetry",
+      "family": "varied-21",
+      "type": "single-choice",
+      "prompt": "Which capital letter has a vertical line of symmetry in a standard block style?",
+      "options": [
+        "F",
+        "L",
+        "P",
+        "A"
+      ],
+      "answer": "A",
+      "steps": [
+        "A can be divided vertically into matching left and right halves."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-22",
+      "version": 1,
+      "topic": "Number sequence",
+      "family": "forward-number-sequence",
+      "type": "single-choice",
+      "prompt": "What number comes next: 6, 10, 14, 18, ___?",
+      "options": [
+        "21",
+        "24",
+        "22",
+        "20"
+      ],
+      "answer": "22",
+      "steps": [
+        "The numbers increase by 4, so 18 + 4 = 22."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-23",
+      "version": 1,
+      "topic": "Number analogy",
+      "family": "varied-23",
+      "type": "single-choice",
+      "prompt": "If 3 maps to 6 and 5 maps to 10 by doubling, what does 7 map to?",
+      "options": [
+        "21",
+        "14",
+        "9",
+        "12"
+      ],
+      "answer": "14",
+      "steps": [
+        "Double 7: 7 + 7 = 14."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-24",
+      "version": 1,
+      "topic": "Letter sequence",
+      "family": "varied-24",
+      "type": "single-choice",
+      "prompt": "What letter comes next: B, D, F, H, ___?",
+      "options": [
+        "J",
+        "I",
+        "K",
+        "L"
+      ],
+      "answer": "J",
+      "steps": [
+        "Skip one letter each time: B, D, F, H, J."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-25",
+      "version": 1,
+      "topic": "Alphabet code",
+      "family": "varied-25",
+      "type": "single-choice",
+      "prompt": "If every letter moves forward by one place, SUN becomes TVO. What does MAP become?",
+      "options": [
+        "MBQ",
+        "NBO",
+        "OBQ",
+        "NBQ"
+      ],
+      "answer": "NBQ",
+      "steps": [
+        "Move M to N, A to B and P to Q."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-26",
+      "version": 1,
+      "topic": "Direction turns",
+      "family": "compass-turn",
+      "type": "single-choice",
+      "prompt": "A child faces east, then turns left. Which direction is the child facing?",
+      "options": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "answer": "North",
+      "steps": [
+        "A left turn from east points north."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-27",
+      "version": 1,
+      "topic": "Ranking",
+      "family": "varied-27",
+      "type": "single-choice",
+      "prompt": "In a line of five, Kavya is second from the front. What is her place from the back?",
+      "options": [
+        "Fifth",
+        "Fourth",
+        "Second",
+        "Third"
+      ],
+      "answer": "Fourth",
+      "steps": [
+        "There are three children behind Kavya, so counting her from the back makes her fourth."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-28",
+      "version": 1,
+      "topic": "Relationship",
+      "family": "varied-28",
+      "type": "single-choice",
+      "prompt": "Neha is older than Om. Om is older than Pia. Who is youngest?",
+      "options": [
+        "Pia",
+        "Neha",
+        "Om",
+        "Cannot tell"
+      ],
+      "answer": "Pia",
+      "steps": [
+        "Pia is younger than Om, who is younger than Neha."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-29",
+      "version": 1,
+      "topic": "Combinations",
+      "family": "varied-29",
+      "type": "single-choice",
+      "prompt": "A child chooses one of 3 hats and one of 4 scarves. How many different hat-and-scarf pairs are possible?",
+      "options": [
+        "12",
+        "7",
+        "9",
+        "16"
+      ],
+      "answer": "12",
+      "steps": [
+        "Each of 3 hats can be paired with 4 scarves: 3 × 4 = 12 pairs."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-30",
+      "version": 1,
+      "topic": "Data table",
+      "family": "varied-30",
+      "type": "single-choice",
+      "prompt": "A survey recorded 6 votes for mango, 3 for apple and 4 for banana. How many more votes did mango get than apple?",
+      "options": [
+        "4",
+        "6",
+        "3",
+        "2"
+      ],
+      "answer": "3",
+      "steps": [
+        "Mango has 6 votes and apple has 3; 6 − 3 = 3."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-31",
+      "version": 1,
+      "topic": "Multi-step problem",
+      "family": "varied-31",
+      "type": "single-choice",
+      "prompt": "A bus has 48 passengers. Seventeen get off and nine get on. How many are on the bus now?",
+      "options": [
+        "40",
+        "22",
+        "31",
+        "74"
+      ],
+      "answer": "40",
+      "steps": [
+        "First 48 − 17 = 31. Then 31 + 9 = 40."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-32",
+      "version": 1,
+      "topic": "Estimate",
+      "family": "varied-32",
+      "type": "single-choice",
+      "prompt": "Which number is closest to 50?",
+      "options": [
+        "49",
+        "43",
+        "57",
+        "62"
+      ],
+      "answer": "49",
+      "steps": [
+        "49 is only 1 away from 50; each other choice is farther away."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-33",
+      "version": 1,
+      "topic": "Days of week",
+      "family": "varied-33",
+      "type": "single-choice",
+      "prompt": "How many days are there in two complete weeks?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": "14",
+      "steps": [
+        "One week has 7 days, so two weeks have 7 + 7 = 14 days."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-34",
+      "version": 1,
+      "topic": "Equal groups",
+      "family": "varied-34",
+      "type": "single-choice",
+      "prompt": "Which expression represents 4 groups of 3?",
+      "options": [
+        "4 + 4 + 4",
+        "3 + 3 + 3",
+        "3 + 3 + 3 + 3",
+        "4 + 3"
+      ],
+      "answer": "3 + 3 + 3 + 3",
+      "steps": [
+        "Four groups of 3 means adding 3 four times."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-varied-35",
+      "version": 1,
+      "topic": "Logical deduction",
+      "family": "varied-35",
+      "type": "single-choice",
+      "prompt": "Every red card has a star. This card is red. What must it have?",
+      "options": [
+        "A number 2",
+        "A star",
+        "A moon",
+        "A triangle"
+      ],
+      "answer": "A star",
+      "steps": [
+        "The rule says every red card has a star, and this card is red."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-picture-01",
+      "version": 1,
+      "topic": "Picture counting",
+      "family": "picture-01",
+      "type": "single-choice",
+      "prompt": "How many stars are shown in the box?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": "5",
+      "steps": [
+        "Count each star once: there are five."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/stars-five.svg",
+        "alt": "Five stars arranged in two rows."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-picture-02",
+      "version": 1,
+      "topic": "Shape sequence",
+      "family": "picture-02",
+      "type": "single-choice",
+      "prompt": "Which shape should replace the question mark if the two shapes keep repeating?",
+      "options": [
+        "Circle",
+        "Square",
+        "Triangle",
+        "Rectangle"
+      ],
+      "answer": "Circle",
+      "steps": [
+        "The pattern repeats circle, square. After the last square comes a circle."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/shape-repeat.svg",
+        "alt": "From left to right: circle, square, circle, square, question mark."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-picture-03",
+      "version": 2,
+      "topic": "Picture graph",
+      "family": "picture-03",
+      "type": "single-choice",
+      "prompt": "The graph shows books read by three friends. Who read the most books?",
+      "options": [
+        "Asha",
+        "Bala",
+        "Chitra",
+        "All read the same"
+      ],
+      "answer": "Asha",
+      "steps": [
+        "Asha has four book pictures, Bala has two and Chitra has three.",
+        "Four is the largest number, so Asha read the most."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/book-pictograph.svg",
+        "alt": "Asha: four books. Bala: two books. Chitra: three books. Each picture represents one book read."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-picture-04",
+      "version": 1,
+      "topic": "Fractions",
+      "family": "picture-04",
+      "type": "single-choice",
+      "prompt": "What fraction of the equal parts is shaded?",
+      "options": [
+        "1/2",
+        "1/4",
+        "3/4",
+        "All"
+      ],
+      "answer": "1/2",
+      "steps": [
+        "Two of the four equal parts are shaded: 2/4.",
+        "Dividing the numerator and denominator by 2 gives 1/2."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/fraction-half.svg",
+        "alt": "A rectangle divided into four equal squares, with the left two squares shaded."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-picture-05",
+      "version": 1,
+      "topic": "Geometry",
+      "family": "picture-05",
+      "type": "single-choice",
+      "prompt": "How many small squares make up the grid?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "answer": "6",
+      "steps": [
+        "The grid has 2 rows and 3 columns.",
+        "Multiply 2 × 3 to get 6 small squares."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/square-grid.svg",
+        "alt": "A rectangle divided into two rows and three columns of equal small squares."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-picture-06",
+      "version": 1,
+      "topic": "Picture comparison",
+      "family": "picture-06",
+      "type": "single-choice",
+      "prompt": "Which group has more apples?",
+      "options": [
+        "Group B",
+        "Group A",
+        "Both have the same",
+        "Neither has apples"
+      ],
+      "answer": "Group B",
+      "steps": [
+        "Group A has two apples; group B has four. Four is more than two."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/apple-groups.svg",
+        "alt": "Group A has two apples. Group B has four apples."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c3-maths-visual-sequence-01",
+      "version": 1,
+      "topic": "Logical reasoning: figures",
+      "family": "figure-three-shape-sequence",
+      "type": "single-choice",
+      "prompt": "Which figure completes the repeating sequence?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B",
+      "steps": [
+        "The figures repeat in groups of three: circle, square, triangle.",
+        "After the second square comes an outline triangle, which is option B."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "figureSequence": {
+        "shapes": [
+          {
+            "shape": "circle",
+            "filled": false
+          },
+          {
+            "shape": "square",
+            "filled": false
+          },
+          {
+            "shape": "triangle",
+            "filled": false
+          },
+          {
+            "shape": "circle",
+            "filled": false
+          },
+          {
+            "shape": "square",
+            "filled": false
+          }
+        ],
+        "choices": {
+          "A": {
+            "shape": "square",
+            "filled": false
+          },
+          "B": {
+            "shape": "triangle",
+            "filled": false
+          },
+          "C": {
+            "shape": "circle",
+            "filled": false
+          },
+          "D": {
+            "shape": "triangle",
+            "filled": true
+          }
+        }
+      },
+      "reviewStatus": "draft"
+    }
+  ]
+}

@@ -73,6 +73,9 @@ export default async function Home() {
               <Link href="/practice/2">Class 2 Maths</Link>
               <Link href="/practice/2?subject=science">Class 2 Science</Link>
               <Link href="/practice/2?subject=english">Class 2 English</Link>
+              <Link href="/practice/3">Class 3 Maths</Link>
+              <Link href="/practice/3?subject=science">Class 3 Science</Link>
+              <Link href="/practice/3?subject=english">Class 3 English</Link>
             </div>
           </details>
           <a href="#availability">Resources</a>
@@ -215,8 +218,8 @@ export default async function Home() {
         <section className="availability" id="availability">
           <h2>More to explore, coming soon.</h2>
           <p>
-            Class 1 and 2 practice is available as a preview. Learning, tests
-            and saved progress are being built.
+            Class 1 to 3 practice is available as a preview. Learning, tests and
+            saved progress are being built.
           </p>
         </section>
       </main>

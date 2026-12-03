@@ -28,7 +28,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-plants"
     },
     {
       "id": "c1-science-02",
@@ -55,7 +56,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-animals"
     },
     {
       "id": "c1-science-03",
@@ -82,7 +84,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "hearing"
     },
     {
       "id": "c1-science-04",
@@ -109,7 +112,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "living"
     },
     {
       "id": "c1-science-05",
@@ -136,7 +140,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "rain-protection"
     },
     {
       "id": "c1-science-06",
@@ -163,7 +168,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "handwashing"
     },
     {
       "id": "c1-science-07",
@@ -190,7 +196,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "fish-water"
     },
     {
       "id": "c1-science-08",
@@ -217,7 +224,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-needs"
     },
     {
       "id": "c1-science-09",
@@ -244,7 +252,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-sky"
     },
     {
       "id": "c1-science-10",
@@ -270,6 +279,1208 @@
             "count": 1
           }
         ]
+      },
+      "reviewStatus": "draft",
+      "family": "road-safety"
+    },
+    {
+      "id": "c1-science-11",
+      "version": 1,
+      "topic": "Plants",
+      "type": "single-choice",
+      "prompt": "What do plants need to grow?",
+      "options": [
+        "Water",
+        "Plastic",
+        "Stones"
+      ],
+      "answer": "Water",
+      "steps": [
+        "Plants need water to grow."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Plants",
+            "icon": "🌱",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-plants"
+    },
+    {
+      "id": "c1-science-12",
+      "version": 1,
+      "topic": "Senses",
+      "type": "single-choice",
+      "prompt": "Which body part helps you smell a flower?",
+      "options": [
+        "Nose",
+        "Ear",
+        "Hand"
+      ],
+      "answer": "Nose",
+      "steps": [
+        "We use our nose to smell."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Senses",
+            "icon": "🌼",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "smell"
+    },
+    {
+      "id": "c1-science-13",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which animal gives birth to puppies?",
+      "options": [
+        "Dog",
+        "Hen",
+        "Butterfly"
+      ],
+      "answer": "Dog",
+      "steps": [
+        "A puppy is a baby dog."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Animals",
+            "icon": "🐕",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-animals"
+    },
+    {
+      "id": "c1-science-14",
+      "version": 1,
+      "topic": "Living things",
+      "type": "single-choice",
+      "prompt": "Which one grows into a plant?",
+      "options": [
+        "Seed",
+        "Pebble",
+        "Coin"
+      ],
+      "answer": "Seed",
+      "steps": [
+        "A seed can germinate and grow into a plant."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Living things",
+            "icon": "🌱",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "seed-germination"
+    },
+    {
+      "id": "c1-science-15",
+      "version": 1,
+      "topic": "Food",
+      "type": "single-choice",
+      "prompt": "Which food grows on a tree?",
+      "options": [
+        "Mango",
+        "Bread",
+        "Cheese"
+      ],
+      "answer": "Mango",
+      "steps": [
+        "Mangoes grow on mango trees."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Food",
+            "icon": "🥭",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-food"
+    },
+    {
+      "id": "c1-science-16",
+      "version": 1,
+      "topic": "Weather",
+      "type": "single-choice",
+      "prompt": "What should you wear to help keep warm on a cold day?",
+      "options": [
+        "Sweater",
+        "Raincoat only",
+        "Sunglasses"
+      ],
+      "answer": "Sweater",
+      "steps": [
+        "A sweater helps keep the body warm."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Weather",
+            "icon": "🧥",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-weather"
+    },
+    {
+      "id": "c1-science-17",
+      "version": 1,
+      "topic": "Body",
+      "type": "single-choice",
+      "prompt": "Which part helps you see a rainbow?",
+      "options": [
+        "Eyes",
+        "Ears",
+        "Tongue"
+      ],
+      "answer": "Eyes",
+      "steps": [
+        "We use our eyes to see colours."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Body",
+            "icon": "🌈",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-body"
+    },
+    {
+      "id": "c1-science-18",
+      "version": 1,
+      "topic": "Water",
+      "type": "single-choice",
+      "prompt": "Which habit helps save water?",
+      "options": [
+        "Turn off the tap after use",
+        "Leave the tap running",
+        "Pour drinking water away"
+      ],
+      "answer": "Turn off the tap after use",
+      "steps": [
+        "A closed tap stops water from being wasted."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Water",
+            "icon": "🚰",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-water"
+    },
+    {
+      "id": "c1-science-19",
+      "version": 1,
+      "topic": "Safety",
+      "type": "single-choice",
+      "prompt": "Where should you cross a road with an adult when one is available?",
+      "options": [
+        "Zebra crossing",
+        "Middle of a busy road",
+        "Between moving cars"
+      ],
+      "answer": "Zebra crossing",
+      "steps": [
+        "A zebra crossing is a marked place to cross. Stop and look with an adult."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Safety",
+            "icon": "🚸",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-safety"
+    },
+    {
+      "id": "c1-science-20",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which animal has feathers?",
+      "options": [
+        "Hen",
+        "Dog",
+        "Fish"
+      ],
+      "answer": "Hen",
+      "steps": [
+        "A hen is a bird, and birds have feathers."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Animals",
+            "icon": "🐔",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "feathers"
+    },
+    {
+      "id": "c1-science-new-01",
+      "version": 1,
+      "topic": "Plants",
+      "type": "single-choice",
+      "prompt": "Which plant part takes in water from the soil?",
+      "options": [
+        "Leaves",
+        "Flowers",
+        "Fruit",
+        "Roots"
+      ],
+      "answer": "Roots",
+      "steps": [
+        "Roots absorb water from the soil."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-plants"
+    },
+    {
+      "id": "c1-science-new-02",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which animal has feathers?",
+      "options": [
+        "Fish",
+        "Lizard",
+        "Pigeon",
+        "Frog"
+      ],
+      "answer": "Pigeon",
+      "steps": [
+        "A pigeon is a bird, and birds have feathers."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "feathers"
+    },
+    {
+      "id": "c1-science-new-03",
+      "version": 1,
+      "topic": "Materials",
+      "type": "single-choice",
+      "prompt": "Which material is attracted to a magnet?",
+      "options": [
+        "Paper",
+        "Iron",
+        "Wood",
+        "Glass"
+      ],
+      "answer": "Iron",
+      "steps": [
+        "Iron is attracted to a magnet."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-materials"
+    },
+    {
+      "id": "c1-science-new-04",
+      "version": 1,
+      "topic": "Body",
+      "type": "single-choice",
+      "prompt": "Which body part helps you hear a bell?",
+      "options": [
+        "Ears",
+        "Eyes",
+        "Elbows",
+        "Knees"
+      ],
+      "answer": "Ears",
+      "steps": [
+        "Your ears help you hear sounds."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "hearing"
+    },
+    {
+      "id": "c1-science-new-05",
+      "version": 1,
+      "topic": "Food",
+      "type": "single-choice",
+      "prompt": "Which food is made from milk?",
+      "options": [
+        "Rice",
+        "Salt",
+        "Wheat",
+        "Curd"
+      ],
+      "answer": "Curd",
+      "steps": [
+        "Curd is made by adding a starter culture to milk."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-food"
+    },
+    {
+      "id": "c1-science-new-06",
+      "version": 1,
+      "topic": "Living things",
+      "type": "single-choice",
+      "prompt": "Which of these is a living thing?",
+      "options": [
+        "A plastic cup",
+        "A metal spoon",
+        "A growing plant",
+        "A stone"
+      ],
+      "answer": "A growing plant",
+      "steps": [
+        "A growing plant is alive; the other items are non-living."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "living"
+    },
+    {
+      "id": "c1-science-new-07",
+      "version": 1,
+      "topic": "Senses",
+      "type": "single-choice",
+      "prompt": "Which sense organ helps you smell a flower?",
+      "options": [
+        "Eyes",
+        "Nose",
+        "Tongue",
+        "Ears"
+      ],
+      "answer": "Nose",
+      "steps": [
+        "Your nose detects smells."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "smell"
+    },
+    {
+      "id": "c1-science-new-08",
+      "version": 1,
+      "topic": "Water",
+      "type": "single-choice",
+      "prompt": "What happens to liquid water when it freezes?",
+      "options": [
+        "It becomes ice",
+        "It becomes sand",
+        "It becomes salt",
+        "It becomes smoke"
+      ],
+      "answer": "It becomes ice",
+      "steps": [
+        "Freezing changes liquid water into solid ice."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-water"
+    },
+    {
+      "id": "c1-science-new-09",
+      "version": 1,
+      "topic": "Weather",
+      "type": "single-choice",
+      "prompt": "Which item helps keep you dry in rain?",
+      "options": [
+        "A sieve",
+        "A paper napkin",
+        "A comb",
+        "An umbrella"
+      ],
+      "answer": "An umbrella",
+      "steps": [
+        "An umbrella provides a cover from rain."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "rain-protection"
+    },
+    {
+      "id": "c1-science-new-10",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which animal is a fish?",
+      "options": [
+        "Dolphin",
+        "Seal",
+        "Shark",
+        "Whale"
+      ],
+      "answer": "Shark",
+      "steps": [
+        "A shark is a fish. Whales, dolphins and seals are mammals."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "fish-water"
+    },
+    {
+      "id": "c1-science-new-11",
+      "version": 1,
+      "topic": "Plants",
+      "type": "single-choice",
+      "prompt": "Which part of a flowering plant can develop into a fruit?",
+      "options": [
+        "Root hair",
+        "Flower",
+        "Root",
+        "Leaf"
+      ],
+      "answer": "Flower",
+      "steps": [
+        "After fertilisation, part of a flower can develop into a fruit."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-plants"
+    },
+    {
+      "id": "c1-science-new-12",
+      "version": 1,
+      "topic": "Safety",
+      "type": "single-choice",
+      "prompt": "What should you do before crossing a road?",
+      "options": [
+        "Stop and look both ways",
+        "Run with eyes closed",
+        "Play in the road",
+        "Follow a ball into traffic"
+      ],
+      "answer": "Stop and look both ways",
+      "steps": [
+        "Stop and check for traffic in both directions before crossing."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "road-safety"
+    },
+    {
+      "id": "c1-science-new-13",
+      "version": 1,
+      "topic": "Materials",
+      "type": "single-choice",
+      "prompt": "Which object is transparent enough to see through clearly?",
+      "options": [
+        "Wooden door",
+        "Brick wall",
+        "Cardboard box",
+        "Clear glass window"
+      ],
+      "answer": "Clear glass window",
+      "steps": [
+        "Clear glass lets most light through, so you can see through it."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-materials"
+    },
+    {
+      "id": "c1-science-new-14",
+      "version": 1,
+      "topic": "Day and night",
+      "type": "single-choice",
+      "prompt": "What is the main natural source of light during the day?",
+      "options": [
+        "A candle",
+        "A lamp",
+        "The Sun",
+        "A torch"
+      ],
+      "answer": "The Sun",
+      "steps": [
+        "The Sun gives Earth light during the day."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-day-and-night"
+    },
+    {
+      "id": "c1-science-new-15",
+      "version": 1,
+      "topic": "Hygiene",
+      "type": "single-choice",
+      "prompt": "When should you wash your hands with soap?",
+      "options": [
+        "Never",
+        "Before eating",
+        "Only on birthdays",
+        "Only after sleeping"
+      ],
+      "answer": "Before eating",
+      "steps": [
+        "Washing hands before eating helps remove germs."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "handwashing"
+    },
+    {
+      "id": "c1-science-new-16",
+      "version": 1,
+      "topic": "Animals",
+      "type": "single-choice",
+      "prompt": "Which animal normally lives in water and breathes through gills?",
+      "options": [
+        "A goldfish",
+        "A cat",
+        "A hen",
+        "A rabbit"
+      ],
+      "answer": "A goldfish",
+      "steps": [
+        "A goldfish lives in water and takes in oxygen through its gills."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "fish-water"
+    },
+    {
+      "id": "c1-science-new-17",
+      "version": 1,
+      "topic": "Plants",
+      "type": "single-choice",
+      "prompt": "What do green leaves use sunlight to help make?",
+      "options": [
+        "Plastic",
+        "Stones",
+        "Soil",
+        "Food for the plant"
+      ],
+      "answer": "Food for the plant",
+      "steps": [
+        "Green leaves use sunlight to make food for the plant."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "leaf-food"
+    },
+    {
+      "id": "c1-science-new-18",
+      "version": 1,
+      "topic": "Body",
+      "type": "single-choice",
+      "prompt": "Which body part pumps blood around your body?",
+      "options": [
+        "Skin",
+        "Hair",
+        "Heart",
+        "Stomach"
+      ],
+      "answer": "Heart",
+      "steps": [
+        "The heart pumps blood through the body."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-body"
+    },
+    {
+      "id": "c1-science-new-19",
+      "version": 1,
+      "topic": "Weather",
+      "type": "single-choice",
+      "prompt": "What instrument measures temperature?",
+      "options": [
+        "Weighing scale",
+        "Thermometer",
+        "Ruler",
+        "Compass"
+      ],
+      "answer": "Thermometer",
+      "steps": [
+        "A thermometer is used to measure temperature."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-weather"
+    },
+    {
+      "id": "c1-science-new-20",
+      "version": 1,
+      "topic": "Materials",
+      "type": "single-choice",
+      "prompt": "Which change is most easily reversed?",
+      "options": [
+        "Melting ice",
+        "Burning paper",
+        "Cooking an egg",
+        "Baking a cake"
+      ],
+      "answer": "Melting ice",
+      "steps": [
+        "Melted ice can be frozen again to make ice."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-materials"
+    },
+    {
+      "id": "c1-science-picture-01",
+      "version": 1,
+      "topic": "Plant observation",
+      "family": "leaf-food",
+      "type": "single-choice",
+      "prompt": "Look at the plant. Which part usually makes food using sunlight?",
+      "options": [
+        "Leaves",
+        "Pot",
+        "Soil",
+        "Stem"
+      ],
+      "answer": "Leaves",
+      "steps": [
+        "Leaves use sunlight to help make food for the plant."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/plant.svg",
+        "alt": "A potted plant with green leaves and a stem."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-picture-02",
+      "version": 1,
+      "topic": "Weather observation",
+      "family": "rain-protection",
+      "type": "single-choice",
+      "prompt": "Look at the weather picture. What can help keep you dry outdoors?",
+      "options": [
+        "An umbrella",
+        "A paper fan",
+        "A dry leaf",
+        "A spoon"
+      ],
+      "answer": "An umbrella",
+      "steps": [
+        "Rain is falling from the cloud. An umbrella can help keep you dry."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/weather-rain.svg",
+        "alt": "A cloud with raindrops falling and the Sun nearby."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-picture-03",
+      "version": 1,
+      "topic": "Water observation",
+      "family": "science-picture-03",
+      "type": "single-choice",
+      "prompt": "The arrow shows water changing into water vapour. What is this process called?",
+      "options": [
+        "Evaporation",
+        "Freezing",
+        "Melting",
+        "Condensation"
+      ],
+      "answer": "Evaporation",
+      "steps": [
+        "Liquid water changes into water vapour during evaporation."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/water-cycle.svg",
+        "alt": "A container of water with an arrow pointing upwards labelled water vapour."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-visual-sequence-01",
+      "version": 1,
+      "topic": "Logical reasoning: figures",
+      "family": "figure-fill-alternation",
+      "type": "single-choice",
+      "prompt": "Which figure should come next in this alternating pattern?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "steps": [
+        "The circles alternate: filled, outline, filled, outline.",
+        "The next figure is a filled circle, shown in option C."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "figureSequence": {
+        "shapes": [
+          {
+            "shape": "circle",
+            "filled": true
+          },
+          {
+            "shape": "circle",
+            "filled": false
+          },
+          {
+            "shape": "circle",
+            "filled": true
+          },
+          {
+            "shape": "circle",
+            "filled": false
+          }
+        ],
+        "choices": {
+          "A": {
+            "shape": "square",
+            "filled": false
+          },
+          "B": {
+            "shape": "circle",
+            "filled": false
+          },
+          "C": {
+            "shape": "circle",
+            "filled": true
+          },
+          "D": {
+            "shape": "triangle",
+            "filled": true
+          }
+        }
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-01",
+      "version": 1,
+      "topic": "Materials Flexibility",
+      "family": "materials-flexibility",
+      "type": "single-choice",
+      "prompt": "Which object can usually be bent without breaking?",
+      "options": [
+        "Glass marble",
+        "Ceramic plate",
+        "Stone",
+        "Rubber band"
+      ],
+      "answer": "Rubber band",
+      "steps": [
+        "A rubber band is flexible and can bend."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-02",
+      "version": 1,
+      "topic": "Plant Seed Dispersal",
+      "family": "seed-germination",
+      "type": "single-choice",
+      "prompt": "Which part can grow into a new bean plant?",
+      "options": [
+        "A pebble",
+        "A plastic cap",
+        "A bean seed",
+        "A metal spoon"
+      ],
+      "answer": "A bean seed",
+      "steps": [
+        "A bean seed can germinate and grow into a bean plant when conditions are suitable."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-03",
+      "version": 1,
+      "topic": "Sense Touch",
+      "family": "sense-touch",
+      "type": "single-choice",
+      "prompt": "Which sense helps you tell whether a cup feels warm?",
+      "options": [
+        "Taste",
+        "Touch",
+        "Hearing",
+        "Sight"
+      ],
+      "answer": "Touch",
+      "steps": [
+        "Your skin helps you sense warmth through touch."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-04",
+      "version": 1,
+      "topic": "Food Variety",
+      "family": "food-variety",
+      "type": "single-choice",
+      "prompt": "Which meal includes a vegetable?",
+      "options": [
+        "Rice with cooked carrots",
+        "Plain water",
+        "A glass of milk",
+        "A bowl of sugar"
+      ],
+      "answer": "Rice with cooked carrots",
+      "steps": [
+        "Carrots are vegetables."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-05",
+      "version": 1,
+      "topic": "Safety Electrical",
+      "family": "safety-electrical",
+      "type": "single-choice",
+      "prompt": "What should you do if your hands are wet and you need to use an electrical switch?",
+      "options": [
+        "Touch the switch quickly",
+        "Pour water on the switch",
+        "Use a metal fork",
+        "Dry your hands first"
+      ],
+      "answer": "Dry your hands first",
+      "steps": [
+        "Dry hands help reduce the risk of electric shock."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-06",
+      "version": 1,
+      "topic": "Animal Body Covering",
+      "family": "fish-water",
+      "type": "single-choice",
+      "prompt": "Which animal has scales and lives in water?",
+      "options": [
+        "A kitten",
+        "A rabbit",
+        "A goldfish",
+        "A pigeon"
+      ],
+      "answer": "A goldfish",
+      "steps": [
+        "Goldfish are fish and have scales."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-07",
+      "version": 1,
+      "topic": "Materials Absorbency",
+      "family": "materials-absorbency",
+      "type": "single-choice",
+      "prompt": "Which is most useful for soaking up a small water spill?",
+      "options": [
+        "A plastic ruler",
+        "A sponge",
+        "A steel spoon",
+        "A glass marble"
+      ],
+      "answer": "A sponge",
+      "steps": [
+        "A sponge absorbs water."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-08",
+      "version": 1,
+      "topic": "Plant Needs Light",
+      "family": "plant-needs-light",
+      "type": "single-choice",
+      "prompt": "Two similar seedlings get the same water. One gets sunlight and one is kept in darkness. What differs?",
+      "options": [
+        "The amount of light",
+        "The amount of water",
+        "The kind of seedling",
+        "The number of pots"
+      ],
+      "answer": "The amount of light",
+      "steps": [
+        "The comparison changes the light while keeping the stated water and seedlings alike."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-09",
+      "version": 1,
+      "topic": "Sound Loudness",
+      "family": "sound-loudness",
+      "type": "single-choice",
+      "prompt": "Which action usually makes a drum sound louder?",
+      "options": [
+        "Look at it closely",
+        "Move it to a dark room",
+        "Put it on a soft mat without hitting it",
+        "Hit it harder"
+      ],
+      "answer": "Hit it harder",
+      "steps": [
+        "A harder strike makes the drum surface vibrate more strongly."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-10",
+      "version": 1,
+      "topic": "Waste Segregation",
+      "family": "waste-segregation",
+      "type": "single-choice",
+      "prompt": "Where should a clean empty paper carton go if there is a marked recycling bin for paper?",
+      "options": [
+        "Open drain",
+        "Roadside",
+        "Paper recycling bin",
+        "Food waste bin"
+      ],
+      "answer": "Paper recycling bin",
+      "steps": [
+        "A clean paper carton can go into the marked paper recycling bin."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-11",
+      "version": 1,
+      "topic": "Body Lungs",
+      "family": "body-lungs",
+      "type": "single-choice",
+      "prompt": "Which organs help us breathe?",
+      "options": [
+        "Teeth",
+        "Lungs",
+        "Knees",
+        "Fingernails"
+      ],
+      "answer": "Lungs",
+      "steps": [
+        "The lungs take in air when we breathe."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-audit-12",
+      "version": 1,
+      "topic": "Water Use",
+      "family": "water-use",
+      "type": "single-choice",
+      "prompt": "Which habit saves water while brushing teeth?",
+      "options": [
+        "Turn the tap off while brushing",
+        "Leave the tap running",
+        "Fill the sink until it overflows",
+        "Use a leaking tap"
+      ],
+      "answer": "Turn the tap off while brushing",
+      "steps": [
+        "Turning off the tap avoids wasting running water."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-distinct-01",
+      "version": 1,
+      "topic": "animal-movement",
+      "family": "animal-movement",
+      "type": "single-choice",
+      "prompt": "Which animal hops using its strong back legs?",
+      "options": [
+        "Frog",
+        "Snail",
+        "Fish",
+        "Earthworm"
+      ],
+      "answer": "Frog",
+      "steps": [
+        "A frog uses its strong back legs to hop."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-distinct-02",
+      "version": 1,
+      "topic": "sky-weather",
+      "family": "sky-weather",
+      "type": "single-choice",
+      "prompt": "What do we call frozen water falling from clouds as small balls of ice?",
+      "options": [
+        "Hail",
+        "Sunshine",
+        "Fog",
+        "Rainbow"
+      ],
+      "answer": "Hail",
+      "steps": [
+        "Hail is made of small balls of ice falling from clouds."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-distinct-03",
+      "version": 1,
+      "topic": "safety-fire",
+      "family": "safety-fire",
+      "type": "single-choice",
+      "prompt": "What should you do if you see a fire in a room?",
+      "options": [
+        "Move away and tell an adult",
+        "Hide beside the fire",
+        "Touch the flames",
+        "Lock yourself inside"
+      ],
+      "answer": "Move away and tell an adult",
+      "steps": [
+        "Move away from the fire and tell a trusted adult immediately."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c1-science-distinct-04",
+      "version": 1,
+      "topic": "animal-young",
+      "family": "animal-young",
+      "type": "single-choice",
+      "prompt": "Which animal grows from a tadpole?",
+      "options": [
+        "Frog",
+        "Dog",
+        "Hen",
+        "Butterfly"
+      ],
+      "answer": "Frog",
+      "steps": [
+        "A tadpole grows into a frog."
+      ],
+      "visual": {
+        "groups": []
       },
       "reviewStatus": "draft"
     }
