@@ -5,7 +5,7 @@ import { getClass } from "@/server/learning/profile";
 import { PracticeSession } from "@/components/practice-session";
 import { DashboardHeader } from "@/components/dashboard-header";
 import {
-  practiceQuestions,
+  loadPracticeQuestions,
   subjects,
   type Subject,
 } from "@/lib/practice-questions";
@@ -13,7 +13,7 @@ import "../practice.css";
 import "../../dashboard/dashboard.css";
 
 export function generateStaticParams() {
-  return [{ class: "1" }, { class: "2" }];
+  return [{ class: "1" }, { class: "2" }, { class: "3" }];
 }
 
 export default async function PracticePage({
@@ -47,7 +47,8 @@ export default async function PracticePage({
       if (String(learnerClass) !== selectedClass) redirect("/dashboard");
     }
   }
-  if (selectedClass !== "1" && selectedClass !== "2") notFound();
+  if (selectedClass !== "1" && selectedClass !== "2" && selectedClass !== "3")
+    notFound();
   const subject = (await searchParams).subject ?? "maths";
   if (!subjects.includes(subject as Subject)) notFound();
   const selectedSubject = subject as Subject;
@@ -72,7 +73,10 @@ export default async function PracticePage({
           key={`${selectedClass}-${selectedSubject}`}
           selectedClass={selectedClass}
           subject={selectedSubject}
-          questions={practiceQuestions[selectedClass][selectedSubject]}
+          questions={await loadPracticeQuestions(
+            selectedClass,
+            selectedSubject,
+          )}
           signedIn={signedIn}
           learnerId={learnerId}
         />

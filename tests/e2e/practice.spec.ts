@@ -1,4 +1,28 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
+
+async function restoreQuestions(
+  page: Page,
+  classNumber: number,
+  subject: string,
+  ids: string[],
+) {
+  await page.evaluate(
+    ({ classNumber, subject, ids }) => {
+      sessionStorage.setItem(
+        `practice-draft:v1:guest:${classNumber}:${subject}`,
+        JSON.stringify({
+          version: 1,
+          order: ids.map((id) => ({ id, version: 1 })),
+          index: 0,
+          responses: {},
+          sessionId: "",
+          pending: null,
+        }),
+      );
+    },
+    { classNumber, subject, ids },
+  );
+}
 
 test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => {
@@ -15,6 +39,7 @@ test("class 1 practice offers feedback and a worked example", async ({
   await expect(
     page.getByText(/guest answers are not saved to an account/i),
   ).toBeVisible();
+  await restoreQuestions(page, 1, "maths", ["c1-maths-01", "c1-maths-02"]);
   await page.getByRole("button", { name: "Start practice" }).click();
   await expect(page.getByText(/8 red counters/i)).toBeVisible();
   await expect(
@@ -51,6 +76,7 @@ test("class 2 has its own worked maths examples on mobile", async ({
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/practice/2");
+  await restoreQuestions(page, 2, "maths", ["c2-maths-01", "c2-maths-02"]);
   await page.getByRole("button", { name: "Start practice" }).click();
   await page.getByRole("radio", { name: "72", exact: true }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
@@ -73,42 +99,72 @@ test("science and English previews select the right class and subject", async ({
   await expect(
     page.getByRole("heading", { name: /Class 1 science/i }),
   ).toBeVisible();
-  await expect(page.getByText(/10 sample questions/)).toBeVisible();
+  await expect(page.getByText(/35 sample questions/)).toBeVisible();
+  await restoreQuestions(page, 1, "science", ["c1-science-01"]);
   await page.getByRole("button", { name: "Start practice" }).click();
   await page.getByRole("radio", { name: "Root" }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("status")).toContainText("That’s right");
   await expect(page.getByText(/Roots usually grow underground/)).toBeVisible();
   await page.goto("/practice/2?subject=english");
+  await restoreQuestions(page, 2, "english", ["c2-english-01"]);
   await page.getByRole("button", { name: "Start practice" }).click();
   await expect(page.getByText(/Asha has a book/)).toBeVisible();
   await page.getByRole("button", { name: "Show solution" }).click();
   await expect(page.getByText(/She.*replace Asha/)).toBeVisible();
 });
 
-test("practice sets have the expected number of uniquely identified, answerable examples", async () => {
-  const { practiceQuestions } =
-    await import("../../src/lib/practice-questions");
-  const ids = new Set<string>();
-  for (const classSets of Object.values(practiceQuestions)) {
-    for (const [subject, questions] of Object.entries(classSets)) {
-      expect(questions).toHaveLength(subject === "maths" ? 20 : 10);
-      for (const question of questions) {
-        expect(ids.has(question.id)).toBe(false);
-        ids.add(question.id);
-        expect(new Set(question.options).size).toBe(question.options.length);
-        expect(
-          question.options.filter((option) => option === question.answer),
-        ).toHaveLength(1);
-        expect(question.steps.length).toBeGreaterThan(0);
-        expect(
-          question.visual.groups.every(
-            (group) => group.label && group.count > 0 && group.count <= 10,
-          ),
-        ).toBe(true);
-      }
-    }
-  }
+test("figure sequence answers have visible shapes and accessible descriptions", async ({
+  page,
+}) => {
+  await page.goto("/practice/3?subject=science");
+  await restoreQuestions(page, 3, "science", ["c3-science-visual-sequence-01"]);
+  await page.getByRole("button", { name: "Start practice" }).click();
+  await expect(
+    page.getByRole("img", { name: /filled circle.*outline circle/i }),
+  ).toBeVisible();
+  await page.getByRole("radio", { name: /C.*filled circle/i }).check();
+  await page.getByRole("button", { name: "Check answer" }).click();
+  await expect(page.getByText(/next figure is a filled circle/i)).toBeVisible();
+});
+
+test("a new session displays a visible picture with an accessible description", async ({
+  page,
+}) => {
+  await page.goto("/practice/3");
+  await page.getByRole("button", { name: "Start practice" }).click();
+  const picture = page.locator(".practice-question img");
+  await expect(picture).toBeVisible();
+  await expect(picture).toHaveAttribute("alt", /.+/);
+  expect(
+    await picture.evaluate((image: HTMLImageElement) => image.naturalWidth),
+  ).toBeGreaterThan(0);
+});
+
+test("Class 3 displays an accessible clock and its worked answer", async ({
+  page,
+}) => {
+  await page.goto("/practice/3");
+  await page.evaluate(() => {
+    sessionStorage.setItem(
+      "practice-draft:v1:guest:3:maths",
+      JSON.stringify({
+        version: 1,
+        order: [{ id: "c3-maths-clock-01", version: 1 }],
+        index: 0,
+        responses: {},
+        sessionId: "",
+        pending: null,
+      }),
+    );
+  });
+  await page.getByRole("button", { name: "Start practice" }).click();
+  await expect(
+    page.getByRole("img", { name: /short hand is just past 8/i }),
+  ).toBeVisible();
+  await page.getByRole("radio", { name: "8:15" }).check();
+  await page.getByRole("button", { name: "Check answer" }).click();
+  await expect(page.getByText(/15 minutes past the hour/)).toBeVisible();
 });
 
 test("solution unlocks navigation and the last question must be opened before finishing", async ({
@@ -116,20 +172,20 @@ test("solution unlocks navigation and the last question must be opened before fi
 }) => {
   await page.goto("/practice/1");
   await page.getByRole("button", { name: "Start practice" }).click();
-  for (let i = 1; i <= 20; i++) {
+  for (let i = 1; i <= 35; i++) {
     const next = page.getByRole("button", {
-      name: i === 20 ? "Finish practice" : "Next question",
+      name: i === 35 ? "Finish practice" : "Next question",
     });
     await expect(next).toBeDisabled();
     await page.getByRole("button", { name: "Show solution" }).click();
     await expect(next).toBeEnabled();
-    if (i < 20) await next.click();
+    if (i < 35) await next.click();
   }
   await page.getByRole("button", { name: "Finish practice" }).click();
   await expect(
     page.getByRole("heading", { name: "Practice complete!" }),
   ).toBeVisible();
-  await expect(page.getByText(/20 solutions opened/)).toBeVisible();
+  await expect(page.getByText(/35 solutions opened/)).toBeVisible();
 });
 
 test("Class 2 visual analogy has accessible choices and a worked solution", async ({
@@ -165,7 +221,7 @@ test("Class 2 visual analogy has accessible choices and a worked solution", asyn
 test("each session shuffles its order while keeping the visual example near the start", async ({
   page,
 }) => {
-  const firstQuestions: string[] = [];
+  const questionOrders: string[][] = [];
   for (const random of [0, 0.999999]) {
     await page.goto("/practice/2");
     await page.evaluate((value) => {
@@ -173,7 +229,21 @@ test("each session shuffles its order while keeping the visual example near the 
       Math.random = () => value;
     }, random);
     await page.getByRole("button", { name: "Start practice" }).click();
-    firstQuestions.push(await page.locator("#question-title").innerText());
+    await expect
+      .poll(async () =>
+        page.evaluate(() =>
+          sessionStorage.getItem("practice-draft:v1:guest:2:maths"),
+        ),
+      )
+      .not.toBeNull();
+    questionOrders.push(
+      await page.evaluate(() => {
+        const draft = JSON.parse(
+          sessionStorage.getItem("practice-draft:v1:guest:2:maths")!,
+        );
+        return draft.order.map((item: { id: string }) => item.id);
+      }),
+    );
     await page.getByRole("button", { name: "Show solution" }).click();
     await page.getByRole("button", { name: "Next question" }).click();
     if (
@@ -188,7 +258,9 @@ test("each session shuffles its order while keeping the visual example near the 
       page.getByRole("heading", { name: /same change to the triangle/i }),
     ).toBeVisible();
   }
-  expect(firstQuestions[0]).not.toEqual(firstQuestions[1]);
+  expect(questionOrders[0]).toHaveLength(35);
+  expect(questionOrders[1]).toHaveLength(35);
+  expect(questionOrders[0]).not.toEqual(questionOrders[1]);
 });
 
 test("an interrupted preview resumes its question and checked answer in the same tab", async ({

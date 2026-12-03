@@ -40,7 +40,7 @@ export function PracticeOverview({
           Practice settings are unavailable right now. Please try again later.
         </p>
       )}
-      {selectedClass && selectedClass <= 2 && !databaseUnavailable ? (
+      {selectedClass && selectedClass <= 3 && !databaseUnavailable ? (
         <div className="dashboard-subjects">
           {subjects.map(({ name: subject, icon: Icon, query }) => (
             <article className="dashboard-subject" key={query}>

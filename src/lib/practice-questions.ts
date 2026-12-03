@@ -1,10 +1,3 @@
-import class1Maths from "@/content/practice/class-1-maths.json";
-import class2Maths from "@/content/practice/class-2-maths.json";
-import class1Science from "@/content/practice/class-1-science.json";
-import class2Science from "@/content/practice/class-2-science.json";
-import class1English from "@/content/practice/class-1-english.json";
-import class2English from "@/content/practice/class-2-english.json";
-
 export type DiagramShape = { shape: string; filled: boolean };
 
 export type PracticeQuestion = {
@@ -25,22 +18,43 @@ export type PracticeQuestion = {
     choices: Record<string, DiagramShape>;
   };
   reviewStatus: string;
+  family?: string;
+  retiredFromSelection?: boolean;
+  image?: { src: string; alt: string };
+  clock?: { hour: number; minute: number; description: string };
+  figureSequence?: {
+    shapes: DiagramShape[];
+    choices: Record<string, DiagramShape>;
+  };
 };
 
 export const subjects = ["maths", "science", "english"] as const;
 export type Subject = (typeof subjects)[number];
-export const practiceQuestions: Record<
-  "1" | "2",
-  Record<Subject, PracticeQuestion[]>
+export type PracticeClass = "1" | "2" | "3";
+const questionLoaders: Record<
+  PracticeClass,
+  Record<Subject, () => Promise<{ default: { questions: PracticeQuestion[] } }>>
 > = {
   "1": {
-    maths: class1Maths.questions,
-    science: class1Science.questions,
-    english: class1English.questions,
+    maths: () => import("@/content/practice/class-1-maths.json"),
+    science: () => import("@/content/practice/class-1-science.json"),
+    english: () => import("@/content/practice/class-1-english.json"),
   },
   "2": {
-    maths: class2Maths.questions,
-    science: class2Science.questions,
-    english: class2English.questions,
+    maths: () => import("@/content/practice/class-2-maths.json"),
+    science: () => import("@/content/practice/class-2-science.json"),
+    english: () => import("@/content/practice/class-2-english.json"),
+  },
+  "3": {
+    maths: () => import("@/content/practice/class-3-maths.json"),
+    science: () => import("@/content/practice/class-3-science.json"),
+    english: () => import("@/content/practice/class-3-english.json"),
   },
 };
+
+export async function loadPracticeQuestions(
+  classNumber: PracticeClass,
+  subject: Subject,
+) {
+  return (await questionLoaders[classNumber][subject]()).default.questions;
+}

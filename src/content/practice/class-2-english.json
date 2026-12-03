@@ -28,7 +28,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "subject-pronoun"
     },
     {
       "id": "c2-english-02",
@@ -60,7 +61,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "inside-place"
     },
     {
       "id": "c2-english-03",
@@ -87,7 +89,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-adjectives"
     },
     {
       "id": "c2-english-04",
@@ -114,7 +117,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "question-punctuation"
     },
     {
       "id": "c2-english-05",
@@ -146,7 +150,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "conjunction"
     },
     {
       "id": "c2-english-06",
@@ -173,7 +178,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-tenses"
     },
     {
       "id": "c2-english-07",
@@ -200,7 +206,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-articles"
     },
     {
       "id": "c2-english-08",
@@ -227,7 +234,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "reading-water-plant"
     },
     {
       "id": "c2-english-09",
@@ -254,7 +262,8 @@
           }
         ]
       },
-      "reviewStatus": "draft"
+      "reviewStatus": "draft",
+      "family": "topic-spelling"
     },
     {
       "id": "c2-english-10",
@@ -280,6 +289,1059 @@
             "count": 2
           }
         ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-verbs"
+    },
+    {
+      "id": "c2-english-11",
+      "version": 1,
+      "topic": "Opposites",
+      "type": "single-choice",
+      "prompt": "Choose the opposite of “early”.",
+      "options": [
+        "late",
+        "quick",
+        "near"
+      ],
+      "answer": "late",
+      "steps": [
+        "Early and late describe opposite times."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Opposites",
+            "icon": "⏰",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-opposites"
+    },
+    {
+      "id": "c2-english-12",
+      "version": 1,
+      "topic": "Contractions",
+      "type": "single-choice",
+      "prompt": "Which words make “cannot”?",
+      "options": [
+        "can not",
+        "could not",
+        "will not"
+      ],
+      "answer": "can not",
+      "steps": [
+        "“Cannot” is written as one word and means “can not”."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Contractions",
+            "icon": "📖",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-contractions"
+    },
+    {
+      "id": "c2-english-13",
+      "version": 1,
+      "topic": "Adverbs",
+      "type": "single-choice",
+      "prompt": "Choose the word that describes how Tara runs: “Tara runs quickly.”",
+      "options": [
+        "quickly",
+        "Tara",
+        "runs"
+      ],
+      "answer": "quickly",
+      "steps": [
+        "“Quickly” tells us how Tara runs."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Adverbs",
+            "icon": "🏃",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "adverb"
+    },
+    {
+      "id": "c2-english-14",
+      "version": 1,
+      "topic": "Pronouns",
+      "type": "single-choice",
+      "prompt": "Ravi and I are friends. ___ play together.",
+      "options": [
+        "We",
+        "She",
+        "He"
+      ],
+      "answer": "We",
+      "steps": [
+        "“We” refers to Ravi and the speaker together."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Pronouns",
+            "icon": "🧒",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "subject-pronoun"
+    },
+    {
+      "id": "c2-english-15",
+      "version": 1,
+      "topic": "Prepositions",
+      "type": "single-choice",
+      "prompt": "The ball is below the table. The ball is ___ the table.",
+      "options": [
+        "under",
+        "on",
+        "inside"
+      ],
+      "answer": "under",
+      "steps": [
+        "“Under” means below."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Prepositions",
+            "icon": "⚽",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-prepositions"
+    },
+    {
+      "id": "c2-english-16",
+      "version": 1,
+      "topic": "Reading",
+      "type": "single-choice",
+      "prompt": "Mina packed a raincoat because dark clouds filled the sky. Why did Mina pack it?",
+      "options": [
+        "She thought it might rain",
+        "She wanted to swim",
+        "She was going to sleep"
+      ],
+      "answer": "She thought it might rain",
+      "steps": [
+        "Dark clouds can suggest rain, and a raincoat helps keep her dry."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Reading",
+            "icon": "🌧️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "cause-inference"
+    },
+    {
+      "id": "c2-english-17",
+      "version": 1,
+      "topic": "Conversation",
+      "type": "single-choice",
+      "prompt": "Someone gives you a gift. What is a polite reply?",
+      "options": [
+        "Thank you",
+        "Go away",
+        "Never mind"
+      ],
+      "answer": "Thank you",
+      "steps": [
+        "“Thank you” politely shows appreciation for the gift."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Conversation",
+            "icon": "🎁",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-conversation"
+    },
+    {
+      "id": "c2-english-18",
+      "version": 1,
+      "topic": "Word order",
+      "type": "single-choice",
+      "prompt": "Choose the correctly ordered sentence.",
+      "options": [
+        "The children play outside.",
+        "Outside children the play.",
+        "Play the outside children."
+      ],
+      "answer": "The children play outside.",
+      "steps": [
+        "Start with who, “The children”, then say what they do and where."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Word order",
+            "icon": "🧒",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-word-order"
+    },
+    {
+      "id": "c2-english-19",
+      "version": 1,
+      "topic": "Punctuation",
+      "type": "single-choice",
+      "prompt": "Which sentence shows that Arun is excited?",
+      "options": [
+        "What a wonderful day!",
+        "What a wonderful day?",
+        "What a wonderful day,"
+      ],
+      "answer": "What a wonderful day!",
+      "steps": [
+        "An exclamation mark can show excitement."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Punctuation",
+            "icon": "🌟",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "topic-punctuation"
+    },
+    {
+      "id": "c2-english-20",
+      "version": 1,
+      "topic": "Tenses",
+      "type": "single-choice",
+      "prompt": "Choose the correct word: “Tomorrow we ___ the museum.”",
+      "options": [
+        "will visit",
+        "visited yesterday",
+        "visits yesterday"
+      ],
+      "answer": "will visit",
+      "steps": [
+        "“Tomorrow” points to the future, so “will visit” fits."
+      ],
+      "visual": {
+        "groups": [
+          {
+            "label": "Tenses",
+            "icon": "🏛️",
+            "count": 1
+          }
+        ]
+      },
+      "reviewStatus": "draft",
+      "family": "future-tense"
+    },
+    {
+      "id": "c2-english-new-01",
+      "version": 1,
+      "topic": "Nouns",
+      "type": "single-choice",
+      "prompt": "Which word names a place?",
+      "options": [
+        "school",
+        "run",
+        "happy",
+        "soft"
+      ],
+      "answer": "school",
+      "steps": [
+        "School names a place, so it is a noun."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-nouns"
+    },
+    {
+      "id": "c2-english-new-02",
+      "version": 1,
+      "topic": "Verbs",
+      "type": "single-choice",
+      "prompt": "Complete: My sister ___ every morning.",
+      "options": [
+        "walk",
+        "walking",
+        "are walk",
+        "walks"
+      ],
+      "answer": "walks",
+      "steps": [
+        "With the singular subject my sister, use walks."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-verbs"
+    },
+    {
+      "id": "c2-english-new-03",
+      "version": 1,
+      "topic": "Prepositions",
+      "type": "single-choice",
+      "prompt": "The mouse is hiding inside the box. Where is it?",
+      "options": [
+        "Beside the box",
+        "Under the box",
+        "In the box",
+        "Above the box"
+      ],
+      "answer": "In the box",
+      "steps": [
+        "Inside the box means in the box."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "inside-place"
+    },
+    {
+      "id": "c2-english-new-04",
+      "version": 1,
+      "topic": "Antonyms",
+      "type": "single-choice",
+      "prompt": "Choose the opposite of noisy.",
+      "options": [
+        "busy",
+        "quiet",
+        "loud",
+        "bright"
+      ],
+      "answer": "quiet",
+      "steps": [
+        "Quiet is the opposite of noisy."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-antonyms"
+    },
+    {
+      "id": "c2-english-new-05",
+      "version": 1,
+      "topic": "Plurals",
+      "type": "single-choice",
+      "prompt": "Choose the plural of baby.",
+      "options": [
+        "babies",
+        "babys",
+        "babyes",
+        "baby"
+      ],
+      "answer": "babies",
+      "steps": [
+        "Change y to i and add es: babies."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-plurals"
+    },
+    {
+      "id": "c2-english-new-06",
+      "version": 1,
+      "topic": "Comprehension",
+      "type": "single-choice",
+      "prompt": "Leela watered her plant on Monday. What did Leela water?",
+      "options": [
+        "Her book",
+        "Her shoes",
+        "Her bicycle",
+        "Her plant"
+      ],
+      "answer": "Her plant",
+      "steps": [
+        "The sentence says Leela watered her plant."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "reading-water-plant"
+    },
+    {
+      "id": "c2-english-new-07",
+      "version": 1,
+      "topic": "Comprehension",
+      "type": "single-choice",
+      "prompt": "A bus left at nine. It arrived at ten. When did it arrive?",
+      "options": [
+        "At eight",
+        "At noon",
+        "At ten",
+        "At nine"
+      ],
+      "answer": "At ten",
+      "steps": [
+        "The second sentence states that it arrived at ten."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-comprehension"
+    },
+    {
+      "id": "c2-english-new-08",
+      "version": 1,
+      "topic": "Adverbs",
+      "type": "single-choice",
+      "prompt": "In “The tortoise walks slowly,” which word tells how it walks?",
+      "options": [
+        "the",
+        "slowly",
+        "tortoise",
+        "walks"
+      ],
+      "answer": "slowly",
+      "steps": [
+        "Slowly describes how the tortoise walks."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "adverb"
+    },
+    {
+      "id": "c2-english-new-09",
+      "version": 1,
+      "topic": "Collective nouns",
+      "type": "single-choice",
+      "prompt": "A group of sheep is called a ___.",
+      "options": [
+        "flock",
+        "bouquet",
+        "fleet",
+        "bunch"
+      ],
+      "answer": "flock",
+      "steps": [
+        "A flock can be a group of sheep."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-collective-nouns"
+    },
+    {
+      "id": "c2-english-new-10",
+      "version": 1,
+      "topic": "Possession",
+      "type": "single-choice",
+      "prompt": "Choose the sentence that shows one girl owns the bag.",
+      "options": [
+        "The girls bag is blue.",
+        "The girl bag is blue.",
+        "The girls are bag blue.",
+        "The girl’s bag is blue."
+      ],
+      "answer": "The girl’s bag is blue.",
+      "steps": [
+        "The apostrophe and s show that the bag belongs to one girl."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-possession"
+    },
+    {
+      "id": "c2-english-new-11",
+      "version": 1,
+      "topic": "Tenses",
+      "type": "single-choice",
+      "prompt": "Tomorrow we ___ the museum.",
+      "options": [
+        "visits yesterday",
+        "visiting yesterday",
+        "will visit",
+        "visited"
+      ],
+      "answer": "will visit",
+      "steps": [
+        "Will visit describes a future action."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "future-tense"
+    },
+    {
+      "id": "c2-english-new-12",
+      "version": 1,
+      "topic": "Connectors",
+      "type": "single-choice",
+      "prompt": "The box is small ___ heavy.",
+      "options": [
+        "unless",
+        "but",
+        "because",
+        "so that"
+      ],
+      "answer": "but",
+      "steps": [
+        "But joins two contrasting descriptions: small and heavy."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "conjunction"
+    },
+    {
+      "id": "c2-english-new-13",
+      "version": 1,
+      "topic": "Articles",
+      "type": "single-choice",
+      "prompt": "Choose: It is ___ honest answer.",
+      "options": [
+        "an",
+        "a",
+        "and",
+        "some of"
+      ],
+      "answer": "an",
+      "steps": [
+        "Honest begins with a vowel sound because the h is silent."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-articles"
+    },
+    {
+      "id": "c2-english-new-14",
+      "version": 1,
+      "topic": "Vocabulary",
+      "type": "single-choice",
+      "prompt": "Which word means the opposite of arrive?",
+      "options": [
+        "reach",
+        "enter",
+        "come",
+        "leave"
+      ],
+      "answer": "leave",
+      "steps": [
+        "Leave is the opposite of arrive."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-vocabulary"
+    },
+    {
+      "id": "c2-english-new-15",
+      "version": 1,
+      "topic": "Punctuation",
+      "type": "single-choice",
+      "prompt": "Choose the correctly punctuated question.",
+      "options": [
+        "Where is my pen,",
+        "where is my pen",
+        "Where is my pen?",
+        "Where is my pen."
+      ],
+      "answer": "Where is my pen?",
+      "steps": [
+        "A direct question starts with a capital letter and ends with a question mark."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "question-punctuation"
+    },
+    {
+      "id": "c2-english-new-16",
+      "version": 1,
+      "topic": "Prepositions",
+      "type": "single-choice",
+      "prompt": "Mira stood between Ali and Tara. Who was in the middle?",
+      "options": [
+        "Nobody",
+        "Mira",
+        "Ali",
+        "Tara"
+      ],
+      "answer": "Mira",
+      "steps": [
+        "Between Ali and Tara places Mira in the middle."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-prepositions"
+    },
+    {
+      "id": "c2-english-new-17",
+      "version": 1,
+      "topic": "Comprehension",
+      "type": "single-choice",
+      "prompt": "The gate was locked, so Arjun used another entrance. Why did he use it?",
+      "options": [
+        "The gate was locked",
+        "He lost his shoes",
+        "The entrance was painted",
+        "It was raining"
+      ],
+      "answer": "The gate was locked",
+      "steps": [
+        "The word so links the locked gate to his choice of another entrance."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "cause-inference"
+    },
+    {
+      "id": "c2-english-new-18",
+      "version": 1,
+      "topic": "Grammar",
+      "type": "single-choice",
+      "prompt": "Choose the correct sentence.",
+      "options": [
+        "The children is ready.",
+        "The children am ready.",
+        "The children be ready.",
+        "The children are ready."
+      ],
+      "answer": "The children are ready.",
+      "steps": [
+        "Children is plural, so it takes are."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-grammar"
+    },
+    {
+      "id": "c2-english-new-19",
+      "version": 1,
+      "topic": "Words",
+      "type": "single-choice",
+      "prompt": "Which pair rhymes?",
+      "options": [
+        "light and late",
+        "light and laugh",
+        "light and night",
+        "light and leaf"
+      ],
+      "answer": "light and night",
+      "steps": [
+        "Light and night share the same ending sound."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-words"
+    },
+    {
+      "id": "c2-english-new-20",
+      "version": 1,
+      "topic": "Communication",
+      "type": "single-choice",
+      "prompt": "You accidentally bump into someone. What should you say?",
+      "options": [
+        "Good night, pencil.",
+        "I am sorry.",
+        "Please go away.",
+        "I am hungry."
+      ],
+      "answer": "I am sorry.",
+      "steps": [
+        "An apology is appropriate after accidentally bumping into someone."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "topic-communication"
+    },
+    {
+      "id": "c2-english-picture-01",
+      "version": 1,
+      "topic": "Picture vocabulary",
+      "family": "english-picture-01",
+      "type": "single-choice",
+      "prompt": "What is shown in the picture?",
+      "options": [
+        "Kite",
+        "Boat",
+        "Shoe",
+        "Chair"
+      ],
+      "answer": "Kite",
+      "steps": [
+        "The picture shows a kite with a tail."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/kite.svg",
+        "alt": "A diamond-shaped kite with a tail."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-picture-02",
+      "version": 1,
+      "topic": "Picture vocabulary",
+      "family": "english-picture-02",
+      "type": "single-choice",
+      "prompt": "Complete the sentence about the picture: A bird sits in the ___.",
+      "options": [
+        "tree",
+        "pencil",
+        "plate",
+        "shoe"
+      ],
+      "answer": "tree",
+      "steps": [
+        "The picture shows a tree; a bird can sit in a tree."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/tree.svg",
+        "alt": "A tree with a trunk and green leaves."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-picture-03",
+      "version": 1,
+      "topic": "Picture vocabulary",
+      "family": "english-picture-03",
+      "type": "single-choice",
+      "prompt": "Choose the correct word to complete the sentence: I carry an ___ when it rains.",
+      "options": [
+        "umbrella",
+        "eraser",
+        "onion",
+        "animal"
+      ],
+      "answer": "umbrella",
+      "steps": [
+        "The picture shows an umbrella, which can keep rain off you."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "image": {
+        "src": "/images/practice/umbrella.svg",
+        "alt": "An open umbrella with a curved handle."
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-01",
+      "version": 1,
+      "topic": "Alphabetical Order",
+      "family": "alphabetical-order",
+      "type": "single-choice",
+      "prompt": "Which word comes first in alphabetical order?",
+      "options": [
+        "mango",
+        "pear",
+        "zebra",
+        "apple"
+      ],
+      "answer": "apple",
+      "steps": [
+        "A comes before M, P and Z in the alphabet."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-02",
+      "version": 1,
+      "topic": "Syllable Count",
+      "family": "syllable-count",
+      "type": "single-choice",
+      "prompt": "How many syllables are in the word “sunshine”?",
+      "options": [
+        "Three",
+        "Four",
+        "Two",
+        "One"
+      ],
+      "answer": "Two",
+      "steps": [
+        "Say the word slowly: sun-shine has two spoken parts."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-03",
+      "version": 1,
+      "topic": "Compound Word",
+      "family": "compound-word",
+      "type": "single-choice",
+      "prompt": "Which word is made by joining “rain” and “bow”?",
+      "options": [
+        "raindrop",
+        "rainbow",
+        "rainfall",
+        "sunbow"
+      ],
+      "answer": "rainbow",
+      "steps": [
+        "Joining rain and bow gives rainbow."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-04",
+      "version": 1,
+      "topic": "Question Word",
+      "family": "question-word",
+      "type": "single-choice",
+      "prompt": "Choose the question word: ___ is your birthday? “In June.”",
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "What colour"
+      ],
+      "answer": "When",
+      "steps": [
+        "When asks about time, and June tells when."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-05",
+      "version": 1,
+      "topic": "Meaning Context",
+      "family": "meaning-context",
+      "type": "single-choice",
+      "prompt": "Rohan was thirsty, so he drank some water. Why did he drink water?",
+      "options": [
+        "He was asleep",
+        "He lost a toy",
+        "It was dark",
+        "He was thirsty"
+      ],
+      "answer": "He was thirsty",
+      "steps": [
+        "The sentence gives the reason: Rohan was thirsty."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-06",
+      "version": 1,
+      "topic": "Sentence Command",
+      "family": "sentence-command",
+      "type": "single-choice",
+      "prompt": "Which sentence is a polite request?",
+      "options": [
+        "Where is the book?",
+        "The book fell.",
+        "Please pass the book.",
+        "The book is blue."
+      ],
+      "answer": "Please pass the book.",
+      "steps": [
+        "Please pass the book politely asks someone to pass it."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-07",
+      "version": 1,
+      "topic": "Rhyme",
+      "family": "rhyme",
+      "type": "single-choice",
+      "prompt": "Which word rhymes with “tree”?",
+      "options": [
+        "duck",
+        "bee",
+        "car",
+        "top"
+      ],
+      "answer": "bee",
+      "steps": [
+        "Tree and bee end with the same sound."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-08",
+      "version": 1,
+      "topic": "Pronoun Object",
+      "family": "pronoun-object",
+      "type": "single-choice",
+      "prompt": "Maya and I made a card. Dad thanked ___.",
+      "options": [
+        "us",
+        "we",
+        "she",
+        "our"
+      ],
+      "answer": "us",
+      "steps": [
+        "Use us after the verb thanked to refer to Maya and me."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-09",
+      "version": 1,
+      "topic": "Verb Choice",
+      "family": "verb-choice",
+      "type": "single-choice",
+      "prompt": "Choose the word that completes the sentence: A fish can ___.",
+      "options": [
+        "fly a kite",
+        "read a book",
+        "ride a bicycle",
+        "swim"
+      ],
+      "answer": "swim",
+      "steps": [
+        "A fish can swim."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-10",
+      "version": 1,
+      "topic": "Punctuation Exclamation",
+      "family": "punctuation-exclamation",
+      "type": "single-choice",
+      "prompt": "Which punctuation mark can show strong excitement at the end of a sentence?",
+      "options": [
+        ",",
+        ":",
+        "!",
+        "?"
+      ],
+      "answer": "!",
+      "steps": [
+        "An exclamation mark can show strong feeling."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-11",
+      "version": 1,
+      "topic": "Preposition Direction",
+      "family": "inside-place",
+      "type": "single-choice",
+      "prompt": "The rabbit went into its burrow. Where did it go?",
+      "options": [
+        "Behind a star",
+        "Inside the burrow",
+        "Above the cloud",
+        "Across the river"
+      ],
+      "answer": "Inside the burrow",
+      "steps": [
+        "Into the burrow means it went inside the burrow."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c2-english-audit-12",
+      "version": 1,
+      "topic": "Reading Inference",
+      "family": "cause-inference",
+      "type": "single-choice",
+      "prompt": "Anu carried a raincoat because dark clouds covered the sky. What weather did Anu expect?",
+      "options": [
+        "Rain",
+        "Snow indoors",
+        "A sunny night",
+        "An earthquake"
+      ],
+      "answer": "Rain",
+      "steps": [
+        "A raincoat and dark clouds suggest Anu expected rain."
+      ],
+      "visual": {
+        "groups": []
       },
       "reviewStatus": "draft"
     }

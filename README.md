@@ -2,7 +2,7 @@
 
 A planned learning platform for children in India preparing for Olympiad exams in Classes 1–10. Learners choose Maths, Science or English, then learn concepts, practise worked questions and take sample tests. Progress should persist across visits and devices.
 
-**Status:** Next.js foundation, landing page and practice previews with 20 original Maths examples and ten Science and English examples per subject for Classes 1 and 2. Kinde authentication, a class setting and saved answer checks require configuration and the prepared database migration; they have not yet been integration tested. A full question bank and deployment are not implemented. The owner will supply questions later. The 35-question scope and test rules are undecided. Learning is intended to be free; premium practice and tests are under consideration.
+**Status:** Next.js foundation, landing page and draft practice previews for Classes 1–3 in Maths, Science and English. A practice session selects up to 35 questions from its chosen bank. Kinde authentication, a class setting and saved answer checks require configuration and the prepared database migration; they have not yet been integration tested with real services. Questions require educator review before publication. Full learning, tests and deployment are not implemented. Learning is intended to be free; premium practice and tests are under consideration.
 
 **Stack:** Next.js App Router, React and TypeScript, with Kinde and Neon PostgreSQL integration scaffolding. Vercel deployment is planned.
 
@@ -21,5 +21,7 @@ For authentication, set `KINDE_CLIENT_ID`, `KINDE_CLIENT_SECRET`, `KINDE_ISSUER_
 | `npm run test:auth` | Run navigation tests with isolated Kinde and database fixtures |
 
 For browser tests, run `npx playwright install chromium` once, then `npm run build` and `npm test`. The production-preview tests use port 3100; the isolated authentication fixtures use port 3101. Neither reuses an existing server. Run a focused test with `npm run test:e2e -- tests/e2e/home.spec.ts`. The authentication fixtures simulate sessions and logout; real Kinde authentication, Neon persistence and deployment require separate integration testing. GitHub Actions runs lint, formatting, types, build and Chromium tests on pushes and pull requests.
+
+Use `npm test -- --workers=1` to run both suites with one worker each. Options passed after `--` are forwarded to both Playwright runs. For a path or filter that applies to only one suite, use `npm run test:e2e -- ...` or `npm run test:auth -- ...` instead.
 
 Start with the [roadmap](docs/plan.md); [AGENTS.md](AGENTS.md) routes development tasks to focused guidance. [Product context](PRODUCT.md) records the audience, and [market research](docs/research.md) covers monetization options.

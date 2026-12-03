@@ -2,11 +2,14 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 import { saveCheck } from "@/app/practice/actions";
 import type { PracticeQuestion } from "@/lib/practice-questions";
+import { selectPracticeQuestions } from "@/lib/select-practice-questions";
 import {
   ChoiceShape,
   ShapeAnalogy,
+  ShapeSequence,
   describeShape,
 } from "@/components/shape-diagram";
 
@@ -17,6 +20,7 @@ type PendingCheck = {
   classNumber: string;
   subject: string;
   question: string;
+  questionVersion: number;
   answer: string;
 };
 const uuid =
@@ -26,6 +30,66 @@ const emptyResponse: Response = {
   checked: false,
   revealed: false,
 };
+
+function PracticeClock({
+  hour,
+  minute,
+  description,
+}: NonNullable<PracticeQuestion["clock"]>) {
+  const hand = (angle: number, length: number) => ({
+    x2: 50 + length * Math.sin((angle * Math.PI) / 180),
+    y2: 50 - length * Math.cos((angle * Math.PI) / 180),
+  });
+  return (
+    <svg
+      viewBox="0 0 100 100"
+      width="160"
+      height="160"
+      role="img"
+      aria-label={description}
+    >
+      <circle
+        cx="50"
+        cy="50"
+        r="46"
+        fill="#fff"
+        stroke="#09268d"
+        strokeWidth="2"
+      />
+      {Array.from({ length: 12 }, (_, index) => {
+        const angle = (index * Math.PI) / 6;
+        return (
+          <text
+            key={index}
+            x={50 + 36 * Math.sin(angle)}
+            y={53 - 36 * Math.cos(angle)}
+            textAnchor="middle"
+            fontSize="9"
+          >
+            {index || 12}
+          </text>
+        );
+      })}
+      <line
+        x1="50"
+        y1="50"
+        {...hand((hour % 12) * 30 + minute / 2, 22)}
+        stroke="#09268d"
+        strokeWidth="4"
+        strokeLinecap="round"
+      />
+      <line
+        x1="50"
+        y1="50"
+        {...hand(minute * 6, 32)}
+        stroke="#09268d"
+        strokeWidth="2"
+        strokeLinecap="round"
+      />
+      <circle cx="50" cy="50" r="2" fill="#09268d" />
+    </svg>
+  );
+}
 
 export function PracticeSession({
   selectedClass,
@@ -47,6 +111,10 @@ export function PracticeSession({
   const [responses, setResponses] = useState<Record<string, Response>>({});
   const [sessionId, setSessionId] = useState("");
   const [pending, setPending] = useState<PendingCheck | null>(null);
+  const [recovery, setRecovery] = useState<{
+    operation: PendingCheck | null;
+    message: string;
+  } | null>(null);
   const [draftUnavailable, setDraftUnavailable] = useState(false);
   const [saving, setSaving] = useState(false);
   const [saveStatus, setSaveStatus] = useState("");
@@ -113,7 +181,17 @@ export function PracticeSession({
               (!response.checked || response.selected !== "")
             );
           });
-        const pendingCheck = draft.pending;
+        const pendingCheck = draft.pending && {
+          ...draft.pending,
+          questionVersion:
+            draft.pending.questionVersion ??
+            (Array.isArray(draft.order)
+              ? draft.order.find(
+                  (entry: { id: string }) =>
+                    entry?.id === draft.pending.question,
+                )?.version
+              : undefined),
+        };
         const pendingQuestion = pendingCheck && byId.get(pendingCheck.question);
         const validPending =
           pendingCheck == null ||
@@ -125,12 +203,14 @@ export function PracticeSession({
             pendingCheck.classNumber === selectedClass &&
             pendingCheck.subject === subject &&
             pendingQuestion &&
+            pendingCheck.questionVersion === pendingQuestion.version &&
             typeof pendingCheck.answer === "string" &&
             pendingQuestion.options.includes(pendingCheck.answer));
         if (
           draft.version === 1 &&
-          order.length === questions.length &&
-          unique.size === questions.length &&
+          order.length > 0 &&
+          order.length <= 35 &&
+          unique.size === order.length &&
           order.every(Boolean) &&
           Number.isInteger(draft.index) &&
           draft.index >= 0 &&
@@ -153,23 +233,31 @@ export function PracticeSession({
           setStarted(true);
           return;
         }
+        if (draft.pending != null) {
+          const pendingVersion = Array.isArray(draft.order)
+            ? draft.order.find(
+                (entry: { id: string }) => entry?.id === pendingCheck?.question,
+              )?.version
+            : undefined;
+          const safeToRetry =
+            validPending &&
+            pendingQuestion &&
+            pendingVersion === pendingQuestion.version;
+          setRecovery({
+            operation: safeToRetry ? pendingCheck : null,
+            message: safeToRetry
+              ? "Your previous session changed, but an answer check still needs to be saved. Retry it before starting again."
+              : "Your previous session contains an unsaved check for an unavailable question version. It has been kept in this browser tab, but cannot safely be saved automatically.",
+          });
+          return;
+        }
         sessionStorage.removeItem(storageKey);
       }
     } catch {
       // Start fresh if storage is unavailable or the draft is invalid.
     }
     if (signedIn) setSessionId(crypto.randomUUID());
-    const featured = questions.find(
-      (item) => item.diagram?.kind === "shape-analogy",
-    );
-    const shuffled = questions.filter((item) => item !== featured);
-    for (let i = shuffled.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-    }
-    if (featured)
-      shuffled.splice(1 + Math.floor(Math.random() * 2), 0, featured);
-    setOrderedQuestions(shuffled);
+    setOrderedQuestions(selectPracticeQuestions(questions));
     setStarted(true);
   };
   const response = responses[question.id] ?? emptyResponse;
@@ -248,8 +336,9 @@ export function PracticeSession({
           Let’s try Class {selectedClass} {subject}.
         </h1>
         <p>
-          Explore {questions.length} sample questions, with a helpful breakdown
-          for each one. Take your time and try again whenever you like.
+          Explore {Math.min(questions.length, 35)} sample questions, with a
+          helpful breakdown for each one. Take your time and try again whenever
+          you like.
         </p>
         <div className="practice-note">
           <strong>Practice preview</strong>
@@ -263,7 +352,76 @@ export function PracticeSession({
             available.
           </p>
         </div>
-        <button className="practice-primary" onClick={startSession}>
+        {recovery && (
+          <div role="alert">
+            <p>{recovery.message}</p>
+            {recovery.operation && (
+              <button
+                type="button"
+                className="practice-secondary"
+                disabled={saving}
+                onClick={async () => {
+                  setSaving(true);
+                  try {
+                    await saveCheck(recovery.operation!);
+                    sessionStorage.removeItem(storageKey);
+                    setRecovery(null);
+                  } catch {
+                    setRecovery(
+                      (previous) =>
+                        previous && {
+                          ...previous,
+                          message:
+                            "Could not confirm the check was saved. Please retry; it remains in this browser tab.",
+                        },
+                    );
+                  } finally {
+                    setSaving(false);
+                  }
+                }}
+              >
+                Retry saving check
+              </button>
+            )}
+            <p>
+              A preserved check stays in this browser tab and is not retried
+              automatically.
+            </p>
+            <button
+              type="button"
+              className="practice-secondary"
+              disabled={saving}
+              onClick={() => {
+                try {
+                  const original = sessionStorage.getItem(storageKey);
+                  if (!original) throw new Error("Draft missing");
+                  sessionStorage.setItem(
+                    `${storageKey}:unresolved:${crypto.randomUUID()}`,
+                    original,
+                  );
+                  sessionStorage.removeItem(storageKey);
+                  setRecovery(null);
+                } catch {
+                  setRecovery(
+                    (previous) =>
+                      previous && {
+                        ...previous,
+                        message:
+                          "Could not preserve the previous check. Keep this tab open and retry saving it.",
+                      },
+                  );
+                }
+              }}
+            >
+              Keep previous check and start a new session
+            </button>
+          </div>
+        )}
+        <button
+          className="practice-primary"
+          onClick={startSession}
+          disabled={!!recovery}
+        >
           Start practice <span aria-hidden="true">→</span>
         </button>
       </section>
@@ -275,7 +433,7 @@ export function PracticeSession({
         Class {selectedClass} ·{" "}
         {subject.charAt(0).toUpperCase() + subject.slice(1)}{" "}
         <span>
-          Question {index + 1} of {questions.length}
+          Question {index + 1} of {orderedQuestions.length}
         </span>
       </div>
       <div className="practice-card">
@@ -295,6 +453,19 @@ export function PracticeSession({
             )}
           <p className="practice-topic">{question.topic}</p>
           <h1 id="question-title">{question.prompt}</h1>
+          {question.image && (
+            <Image
+              src={question.image.src}
+              alt={question.image.alt}
+              width={360}
+              height={150}
+              style={{ maxWidth: "100%", height: "auto" }}
+            />
+          )}
+          {question.clock && <PracticeClock {...question.clock} />}
+          {question.figureSequence && (
+            <ShapeSequence shapes={question.figureSequence.shapes} />
+          )}
           {question.diagram && (
             <ShapeAnalogy
               first={question.diagram.first}
@@ -339,6 +510,17 @@ export function PracticeSession({
                     <ChoiceShape shape={question.diagram.choices[option]} />
                   </>
                 )}
+                {question.figureSequence?.choices[option] && (
+                  <>
+                    <span className="sr-only">
+                      {" "}
+                      {describeShape(question.figureSequence.choices[option])}
+                    </span>
+                    <ChoiceShape
+                      shape={question.figureSequence.choices[option]}
+                    />
+                  </>
+                )}
                 {response.checked && response.selected === option && (
                   <span aria-hidden="true">
                     {option === question.answer ? "✓" : "✕"}
@@ -365,6 +547,7 @@ export function PracticeSession({
                   classNumber: selectedClass,
                   subject,
                   question: question.id,
+                  questionVersion: question.version,
                   answer: response.selected,
                 };
                 setPending(operation);
@@ -442,31 +625,35 @@ export function PracticeSession({
           {response.revealed ? (
             <>
               <h2>Let’s work it out.</h2>
-              <div className="practice-visual">
-                <strong>Picture clues</strong>
-                {question.diagram && (
-                  <div className="solution-shape">
-                    <span>Same shape, without the fill:</span>
-                    <ChoiceShape
-                      shape={question.diagram.choices[question.answer]}
-                    />
-                    <span className="sr-only">
-                      {describeShape(question.diagram.choices[question.answer])}
-                    </span>
-                  </div>
-                )}
-                {question.visual.groups.map((group) => (
-                  <div className="visual-group" key={group.label}>
-                    <span>{group.label}</span>
-                    <b aria-hidden="true">
-                      {Array.from(
-                        { length: group.count },
-                        () => group.icon,
-                      ).join(" ")}
-                    </b>
-                  </div>
-                ))}
-              </div>
+              {(question.diagram || question.visual.groups.length > 0) && (
+                <div className="practice-visual">
+                  <strong>Picture clues</strong>
+                  {question.diagram && (
+                    <div className="solution-shape">
+                      <span>Same shape, without the fill:</span>
+                      <ChoiceShape
+                        shape={question.diagram.choices[question.answer]}
+                      />
+                      <span className="sr-only">
+                        {describeShape(
+                          question.diagram.choices[question.answer],
+                        )}
+                      </span>
+                    </div>
+                  )}
+                  {question.visual.groups.map((group) => (
+                    <div className="visual-group" key={group.label}>
+                      <span>{group.label}</span>
+                      <b aria-hidden="true">
+                        {Array.from(
+                          { length: group.count },
+                          () => group.icon,
+                        ).join(" ")}
+                      </b>
+                    </div>
+                  ))}
+                </div>
+              )}
               <ol>
                 {question.steps.map((step) => (
                   <li key={step}>{step}</li>
@@ -502,7 +689,7 @@ export function PracticeSession({
         >
           ← Previous question
         </button>
-        {index < questions.length - 1 ? (
+        {index < orderedQuestions.length - 1 ? (
           <button
             className="practice-primary"
             disabled={!(response.checked || response.revealed) || saving}
