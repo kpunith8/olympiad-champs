@@ -108,7 +108,7 @@ export default async function Home() {
               alt="Two children excited to explore new ideas"
               width={1536}
               height={1024}
-              sizes="(max-width: 760px) 92vw, 45vw"
+              sizes="(max-width: 760px) 92vw, (max-width: 1200px) 45vw, 540px"
               preload
             />
           </div>

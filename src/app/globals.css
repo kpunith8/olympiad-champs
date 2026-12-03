@@ -50,6 +50,12 @@ input:focus-visible + span {
   min-height: 95px;
   padding: 16px 3%;
 }
+.site-header,
+.landing-page,
+.site-footer {
+  max-width: 1200px;
+  margin-inline: auto;
+}
 .brand {
   display: flex;
   align-items: center;
@@ -164,6 +170,9 @@ h1 {
   letter-spacing: -0.04em;
   text-transform: uppercase;
   margin-bottom: 13px;
+}
+.hero h1 {
+  font-size: clamp(49px, 5.1vw, 61px);
 }
 .class-band {
   display: inline-block;
@@ -532,6 +541,9 @@ legend {
     padding-top: 30px;
   }
   h1 {
+    font-size: clamp(50px, 12vw, 75px);
+  }
+  .hero h1 {
     font-size: clamp(50px, 12vw, 75px);
   }
   .hero-art {

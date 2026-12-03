@@ -49,6 +49,20 @@ test("the sample remains usable on a narrow screen", async ({ page }) => {
   ).toBe(true);
 });
 
+test("landing content remains centered on a wide screen", async ({ page }) => {
+  await page.setViewportSize({ width: 1920, height: 1080 });
+  await page.goto("/");
+  const main = await page.locator("main.landing-page").boundingBox();
+  expect(main).not.toBeNull();
+  expect(main!.width).toBeLessThanOrEqual(1200);
+  expect(Math.abs(main!.x - (1920 - main!.width) / 2)).toBeLessThan(1);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+});
+
 test("dashboard requires authentication", async ({ page }) => {
   await page.goto("/dashboard");
   await expect(page).not.toHaveURL(/\/dashboard/);
