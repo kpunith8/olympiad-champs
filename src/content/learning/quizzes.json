@@ -1,0 +1,3350 @@
+{
+  "c1-maths-numbers": [
+    {
+      "question": "Which is greater: 23 or 24?",
+      "options": [
+        "23",
+        "22",
+        "24"
+      ],
+      "answer": "24",
+      "explanation": "24 comes after 23.",
+      "difficulty": "easy",
+      "id": "c1-maths-numbers-q1"
+    },
+    {
+      "question": "What is the value of 3 in 34?",
+      "options": [
+        "4",
+        "30",
+        "3"
+      ],
+      "answer": "30",
+      "explanation": "The 3 is in the tens place: 3 tens make 30.",
+      "difficulty": "easy",
+      "id": "c1-maths-numbers-q2"
+    },
+    {
+      "question": "Which number is even?",
+      "options": [
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "8",
+      "explanation": "Eight can be split into pairs with none left.",
+      "difficulty": "easy",
+      "id": "c1-maths-numbers-q3"
+    },
+    {
+      "question": "Count by twos: 2, 4, 6, __",
+      "options": [
+        "7",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "Add 2 each time: 6 + 2 = 8.",
+      "difficulty": "medium",
+      "id": "c1-maths-numbers-q4"
+    },
+    {
+      "question": "What number comes just before 23?",
+      "options": [
+        "25",
+        "22",
+        "24"
+      ],
+      "answer": "22",
+      "explanation": "Counting backwards one step from 23 gives 22.",
+      "difficulty": "hard",
+      "id": "c1-maths-numbers-q5"
+    }
+  ],
+  "c1-maths-add-subtract": [
+    {
+      "question": "5 + 3 = ?",
+      "options": [
+        "9",
+        "7",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "Combine 5 and 3 to make 8.",
+      "difficulty": "easy",
+      "id": "c1-maths-add-subtract-q1"
+    },
+    {
+      "question": "8 − 3 = ?",
+      "options": [
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": "5",
+      "explanation": "Start at 8 and take away 3; 5 remain.",
+      "difficulty": "easy",
+      "id": "c1-maths-add-subtract-q2"
+    },
+    {
+      "question": "3 + __ = 7",
+      "options": [
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": "4",
+      "explanation": "Four more than 3 makes 7.",
+      "difficulty": "medium",
+      "id": "c1-maths-add-subtract-q3"
+    },
+    {
+      "question": "There are 8 balloons. 3 float away. How many remain?",
+      "options": [
+        "4",
+        "11",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "8 − 3 = 5 balloons.",
+      "difficulty": "easy",
+      "id": "c1-maths-add-subtract-q4"
+    },
+    {
+      "question": "Mia has 6 beads. She gets 3, then gives away 2. How many remain?",
+      "options": [
+        "11",
+        "7",
+        "5"
+      ],
+      "answer": "7",
+      "explanation": "First 6 + 3 = 9, then 9 − 2 = 7.",
+      "difficulty": "hard",
+      "id": "c1-maths-add-subtract-q5"
+    }
+  ],
+  "c1-maths-groups-fractions": [
+    {
+      "question": "2 groups of 3 make how many?",
+      "options": [
+        "7",
+        "5",
+        "6"
+      ],
+      "answer": "6",
+      "explanation": "Add 3, 2 times to get 6.",
+      "difficulty": "easy",
+      "id": "c1-maths-groups-fractions-q1"
+    },
+    {
+      "question": "Share 6 apples equally between 2 children. How many each?",
+      "options": [
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": "3",
+      "explanation": "Give one apple at a time to each child: each gets 3.",
+      "difficulty": "easy",
+      "id": "c1-maths-groups-fractions-q2"
+    },
+    {
+      "question": "A circle is cut into 2 equal pieces. What is one piece called?",
+      "options": [
+        "A half",
+        "A whole",
+        "A quarter"
+      ],
+      "answer": "A half",
+      "explanation": "One of two equal parts is one half.",
+      "difficulty": "medium",
+      "id": "c1-maths-groups-fractions-q3"
+    },
+    {
+      "question": "Which groups are equal?",
+      "options": [
+        "2 and 3",
+        "1 and 3",
+        "2 and 2"
+      ],
+      "answer": "2 and 2",
+      "explanation": "Both groups have 2.",
+      "difficulty": "easy",
+      "id": "c1-maths-groups-fractions-q4"
+    },
+    {
+      "question": "What is one half of 8?",
+      "options": [
+        "6",
+        "4",
+        "2"
+      ],
+      "answer": "4",
+      "explanation": "Split 8 into two equal groups of 4.",
+      "difficulty": "hard",
+      "id": "c1-maths-groups-fractions-q5"
+    }
+  ],
+  "c1-maths-shapes": [
+    {
+      "question": "How many sides does a triangle have?",
+      "options": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": "3",
+      "explanation": "Count its three straight sides.",
+      "difficulty": "easy",
+      "id": "c1-maths-shapes-q1"
+    },
+    {
+      "question": "Which shape has no corners?",
+      "options": [
+        "Square",
+        "Circle",
+        "Triangle"
+      ],
+      "answer": "Circle",
+      "explanation": "A circle has no corners.",
+      "difficulty": "easy",
+      "id": "c1-maths-shapes-q2"
+    },
+    {
+      "question": "Which is a solid object?",
+      "options": [
+        "A ball",
+        "A drawn circle",
+        "A drawn triangle"
+      ],
+      "answer": "A ball",
+      "explanation": "A ball takes up space; the drawings are flat.",
+      "difficulty": "medium",
+      "id": "c1-maths-shapes-q3"
+    },
+    {
+      "question": "How many corners does a rectangle have?",
+      "options": [
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": "4",
+      "explanation": "A rectangle has four corners.",
+      "difficulty": "easy",
+      "id": "c1-maths-shapes-q4"
+    },
+    {
+      "question": "A square is folded along a line of symmetry. How do the two halves match?",
+      "options": [
+        "They have no corners",
+        "They have the same shape and size",
+        "They have different sizes"
+      ],
+      "answer": "They have the same shape and size",
+      "explanation": "A line of symmetry divides a shape into halves that match when folded.",
+      "difficulty": "hard",
+      "id": "c1-maths-shapes-q5"
+    }
+  ],
+  "c1-maths-patterns": [
+    {
+      "question": "🔴 🔵 🔴 🔵 __ What comes next?",
+      "options": [
+        "🔵",
+        "🟨",
+        "🔴"
+      ],
+      "answer": "🔴",
+      "explanation": "The colours repeat red, blue.",
+      "difficulty": "easy",
+      "id": "c1-maths-patterns-q1"
+    },
+    {
+      "question": "What comes next: 2, 4, 6, __?",
+      "options": [
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": "8",
+      "explanation": "Add 2 each time.",
+      "difficulty": "easy",
+      "id": "c1-maths-patterns-q2"
+    },
+    {
+      "question": "What comes next: A, B, A, B, __?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": "A",
+      "explanation": "A and B repeat in order.",
+      "difficulty": "medium",
+      "id": "c1-maths-patterns-q3"
+    },
+    {
+      "question": "Sam is first and Lee is next. What place is Lee?",
+      "options": [
+        "First",
+        "Third",
+        "Second"
+      ],
+      "answer": "Second",
+      "explanation": "The person immediately after first is second.",
+      "difficulty": "easy",
+      "id": "c1-maths-patterns-q4"
+    },
+    {
+      "question": "A code changes A to B and B to C. What does C become?",
+      "options": [
+        "B",
+        "D",
+        "A"
+      ],
+      "answer": "D",
+      "explanation": "Move each letter one place forward.",
+      "difficulty": "hard",
+      "id": "c1-maths-patterns-q5"
+    }
+  ],
+  "c1-maths-measure": [
+    {
+      "question": "How many days are in one week?",
+      "options": [
+        "5",
+        "10",
+        "7"
+      ],
+      "answer": "7",
+      "explanation": "A week has seven days.",
+      "difficulty": "easy",
+      "id": "c1-maths-measure-q1"
+    },
+    {
+      "question": "Which would you use to measure a pencil?",
+      "options": [
+        "Cup",
+        "Ruler",
+        "Clock"
+      ],
+      "answer": "Ruler",
+      "explanation": "A ruler measures length.",
+      "difficulty": "easy",
+      "id": "c1-maths-measure-q2"
+    },
+    {
+      "question": "A toy costs ₹5. You pay ₹10. How much change?",
+      "options": [
+        "₹5",
+        "₹3",
+        "₹15"
+      ],
+      "answer": "₹5",
+      "explanation": "₹10 − ₹5 = ₹5.",
+      "difficulty": "medium",
+      "id": "c1-maths-measure-q3"
+    },
+    {
+      "question": "Which holds more water?",
+      "options": [
+        "A spoon",
+        "A bottle cap",
+        "A bucket"
+      ],
+      "answer": "A bucket",
+      "explanation": "A bucket has a greater capacity.",
+      "difficulty": "easy",
+      "id": "c1-maths-measure-q4"
+    },
+    {
+      "question": "School starts at 9 o’clock. One hour later is?",
+      "options": [
+        "11 o’clock",
+        "10 o’clock",
+        "8 o’clock"
+      ],
+      "answer": "10 o’clock",
+      "explanation": "Move forward one hour from 9 to 10.",
+      "difficulty": "hard",
+      "id": "c1-maths-measure-q5"
+    }
+  ],
+  "c1-maths-data": [
+    {
+      "question": "Each ⭐ means 1 book. How many books are ⭐ ⭐ ⭐?",
+      "options": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": "3",
+      "explanation": "Three stars mean three books.",
+      "difficulty": "easy",
+      "id": "c1-maths-data-q1"
+    },
+    {
+      "question": "Each 🍎 means 1 apple. How many apples are 🍎 🍎?",
+      "options": [
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "2",
+      "explanation": "Count the two apples.",
+      "difficulty": "easy",
+      "id": "c1-maths-data-q2"
+    },
+    {
+      "question": "Each ⭐ means 2 books. How many books are ⭐ ⭐?",
+      "options": [
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "There are two groups of 2: 2 + 2 = 4.",
+      "difficulty": "medium",
+      "id": "c1-maths-data-q3"
+    },
+    {
+      "question": "A graph shows 3 cats and 5 dogs. Which is greater?",
+      "options": [
+        "Cats",
+        "They are equal",
+        "Dogs"
+      ],
+      "answer": "Dogs",
+      "explanation": "Five is greater than three.",
+      "difficulty": "easy",
+      "id": "c1-maths-data-q4"
+    },
+    {
+      "question": "Each dot means 2 votes. How many votes are shown by 3 dots?",
+      "options": [
+        "5",
+        "6",
+        "3"
+      ],
+      "answer": "6",
+      "explanation": "Three groups of 2 make 6 votes.",
+      "difficulty": "hard",
+      "id": "c1-maths-data-q5"
+    }
+  ],
+  "c2-maths-numbers": [
+    {
+      "question": "Which is greater: 123 or 124?",
+      "options": [
+        "123",
+        "122",
+        "124"
+      ],
+      "answer": "124",
+      "explanation": "124 comes after 123.",
+      "difficulty": "easy",
+      "id": "c2-maths-numbers-q1"
+    },
+    {
+      "question": "What is the value of 4 in 245?",
+      "options": [
+        "400",
+        "40",
+        "4"
+      ],
+      "answer": "40",
+      "explanation": "The digit 4 is in the tens place, so it stands for 40.",
+      "difficulty": "easy",
+      "id": "c2-maths-numbers-q2"
+    },
+    {
+      "question": "Which number is even?",
+      "options": [
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "8",
+      "explanation": "Eight can be split into pairs with none left.",
+      "difficulty": "easy",
+      "id": "c2-maths-numbers-q3"
+    },
+    {
+      "question": "Count by twos: 2, 4, 6, __",
+      "options": [
+        "7",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "Add 2 each time: 6 + 2 = 8.",
+      "difficulty": "medium",
+      "id": "c2-maths-numbers-q4"
+    },
+    {
+      "question": "What number comes just before 123?",
+      "options": [
+        "125",
+        "122",
+        "124"
+      ],
+      "answer": "122",
+      "explanation": "Counting backwards one step from 123 gives 122.",
+      "difficulty": "hard",
+      "id": "c2-maths-numbers-q5"
+    }
+  ],
+  "c2-maths-add-subtract": [
+    {
+      "question": "23 + 12 = ?",
+      "options": [
+        "36",
+        "34",
+        "35"
+      ],
+      "answer": "35",
+      "explanation": "Combine 23 and 12 to make 35.",
+      "difficulty": "easy",
+      "id": "c2-maths-add-subtract-q1"
+    },
+    {
+      "question": "35 − 12 = ?",
+      "options": [
+        "12",
+        "23",
+        "24"
+      ],
+      "answer": "23",
+      "explanation": "Start at 35 and take away 12; 23 remain.",
+      "difficulty": "easy",
+      "id": "c2-maths-add-subtract-q2"
+    },
+    {
+      "question": "46 + □ = 60",
+      "options": [
+        "14",
+        "12",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "Count on from 46 to 60, or subtract: 60 − 46 = 14.",
+      "difficulty": "medium",
+      "id": "c2-maths-add-subtract-q3"
+    },
+    {
+      "question": "There are 8 balloons. 3 float away. How many remain?",
+      "options": [
+        "4",
+        "11",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "8 − 3 = 5 balloons.",
+      "difficulty": "easy",
+      "id": "c2-maths-add-subtract-q4"
+    },
+    {
+      "question": "Mia has 6 beads. She gets 3, then gives away 2. How many remain?",
+      "options": [
+        "11",
+        "7",
+        "5"
+      ],
+      "answer": "7",
+      "explanation": "First 6 + 3 = 9, then 9 − 2 = 7.",
+      "difficulty": "hard",
+      "id": "c2-maths-add-subtract-q5"
+    }
+  ],
+  "c2-maths-groups-fractions": [
+    {
+      "question": "3 groups of 4 make how many?",
+      "options": [
+        "13",
+        "11",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "Add 4, 3 times to get 12.",
+      "difficulty": "easy",
+      "id": "c2-maths-groups-fractions-q1"
+    },
+    {
+      "question": "Share 12 stickers equally among 3 children. How many does each get?",
+      "options": [
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": "4",
+      "explanation": "12 divided into 3 equal groups gives 4 in each group.",
+      "difficulty": "easy",
+      "id": "c2-maths-groups-fractions-q2"
+    },
+    {
+      "question": "A circle is cut into 2 equal pieces. What is one piece called?",
+      "options": [
+        "A half",
+        "A whole",
+        "A quarter"
+      ],
+      "answer": "A half",
+      "explanation": "One of two equal parts is one half.",
+      "difficulty": "medium",
+      "id": "c2-maths-groups-fractions-q3"
+    },
+    {
+      "question": "Which groups are equal?",
+      "options": [
+        "2 and 3",
+        "1 and 3",
+        "2 and 2"
+      ],
+      "answer": "2 and 2",
+      "explanation": "Both groups have 2.",
+      "difficulty": "easy",
+      "id": "c2-maths-groups-fractions-q4"
+    },
+    {
+      "question": "What is one half of 8?",
+      "options": [
+        "6",
+        "4",
+        "2"
+      ],
+      "answer": "4",
+      "explanation": "Split 8 into two equal groups of 4.",
+      "difficulty": "hard",
+      "id": "c2-maths-groups-fractions-q5"
+    }
+  ],
+  "c2-maths-shapes": [
+    {
+      "question": "How many sides does a triangle have?",
+      "options": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": "3",
+      "explanation": "Count its three straight sides.",
+      "difficulty": "easy",
+      "id": "c2-maths-shapes-q1"
+    },
+    {
+      "question": "Which shape has no corners?",
+      "options": [
+        "Square",
+        "Circle",
+        "Triangle"
+      ],
+      "answer": "Circle",
+      "explanation": "A circle has no corners.",
+      "difficulty": "easy",
+      "id": "c2-maths-shapes-q2"
+    },
+    {
+      "question": "Which is a solid object?",
+      "options": [
+        "A ball",
+        "A drawn circle",
+        "A drawn triangle"
+      ],
+      "answer": "A ball",
+      "explanation": "A ball takes up space; the drawings are flat.",
+      "difficulty": "medium",
+      "id": "c2-maths-shapes-q3"
+    },
+    {
+      "question": "How many sides do 2 separate squares have altogether?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "Each square has 4 sides, so 4 + 4 = 8.",
+      "difficulty": "easy",
+      "id": "c2-maths-shapes-q4"
+    },
+    {
+      "question": "A square is folded along a line of symmetry. How do the two halves match?",
+      "options": [
+        "They have no corners",
+        "They have the same shape and size",
+        "They have different sizes"
+      ],
+      "answer": "They have the same shape and size",
+      "explanation": "A line of symmetry divides a shape into halves that match when folded.",
+      "difficulty": "hard",
+      "id": "c2-maths-shapes-q5"
+    }
+  ],
+  "c2-maths-patterns": [
+    {
+      "question": "🔴 🔵 🔴 🔵 __ What comes next?",
+      "options": [
+        "🔵",
+        "🟨",
+        "🔴"
+      ],
+      "answer": "🔴",
+      "explanation": "The colours repeat red, blue.",
+      "difficulty": "easy",
+      "id": "c2-maths-patterns-q1"
+    },
+    {
+      "question": "What comes next: 5, 10, 15, __?",
+      "options": [
+        "25",
+        "20",
+        "16"
+      ],
+      "answer": "20",
+      "explanation": "Each number is 5 more than the one before.",
+      "difficulty": "easy",
+      "id": "c2-maths-patterns-q2"
+    },
+    {
+      "question": "What comes next: A, B, A, B, __?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": "A",
+      "explanation": "A and B repeat in order.",
+      "difficulty": "medium",
+      "id": "c2-maths-patterns-q3"
+    },
+    {
+      "question": "Sam is first and Lee is next. What place is Lee?",
+      "options": [
+        "First",
+        "Third",
+        "Second"
+      ],
+      "answer": "Second",
+      "explanation": "The person immediately after first is second.",
+      "difficulty": "easy",
+      "id": "c2-maths-patterns-q4"
+    },
+    {
+      "question": "A code changes A to B and B to C. What does C become?",
+      "options": [
+        "B",
+        "D",
+        "A"
+      ],
+      "answer": "D",
+      "explanation": "Move each letter one place forward.",
+      "difficulty": "hard",
+      "id": "c2-maths-patterns-q5"
+    }
+  ],
+  "c2-maths-measure": [
+    {
+      "question": "How many days are in two weeks?",
+      "options": [
+        "7",
+        "12",
+        "14"
+      ],
+      "answer": "14",
+      "explanation": "Each week has 7 days, so 7 + 7 = 14.",
+      "difficulty": "easy",
+      "id": "c2-maths-measure-q1"
+    },
+    {
+      "question": "Which would you use to measure a pencil?",
+      "options": [
+        "Cup",
+        "Ruler",
+        "Clock"
+      ],
+      "answer": "Ruler",
+      "explanation": "A ruler measures length.",
+      "difficulty": "easy",
+      "id": "c2-maths-measure-q2"
+    },
+    {
+      "question": "A toy costs ₹5. You pay ₹10. How much change?",
+      "options": [
+        "₹5",
+        "₹3",
+        "₹15"
+      ],
+      "answer": "₹5",
+      "explanation": "₹10 − ₹5 = ₹5.",
+      "difficulty": "medium",
+      "id": "c2-maths-measure-q3"
+    },
+    {
+      "question": "Which holds more water?",
+      "options": [
+        "A spoon",
+        "A bottle cap",
+        "A bucket"
+      ],
+      "answer": "A bucket",
+      "explanation": "A bucket has a greater capacity.",
+      "difficulty": "easy",
+      "id": "c2-maths-measure-q4"
+    },
+    {
+      "question": "School starts at 9 o’clock. One hour later is?",
+      "options": [
+        "11 o’clock",
+        "10 o’clock",
+        "8 o’clock"
+      ],
+      "answer": "10 o’clock",
+      "explanation": "Move forward one hour from 9 to 10.",
+      "difficulty": "hard",
+      "id": "c2-maths-measure-q5"
+    }
+  ],
+  "c2-maths-data": [
+    {
+      "question": "Each star means 2 books. How many books are ⭐ ⭐ ⭐?",
+      "options": [
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": "6",
+      "explanation": "Three groups of 2 books make 6 books.",
+      "difficulty": "easy",
+      "id": "c2-maths-data-q1"
+    },
+    {
+      "question": "Each 🍎 means 1 apple. How many apples are 🍎 🍎?",
+      "options": [
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "2",
+      "explanation": "Count the two apples.",
+      "difficulty": "easy",
+      "id": "c2-maths-data-q2"
+    },
+    {
+      "question": "Each ⭐ means 2 books. How many books are ⭐ ⭐?",
+      "options": [
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "There are two groups of 2: 2 + 2 = 4.",
+      "difficulty": "medium",
+      "id": "c2-maths-data-q3"
+    },
+    {
+      "question": "A graph shows 3 cats and 5 dogs. Which is greater?",
+      "options": [
+        "Cats",
+        "They are equal",
+        "Dogs"
+      ],
+      "answer": "Dogs",
+      "explanation": "Five is greater than three.",
+      "difficulty": "easy",
+      "id": "c2-maths-data-q4"
+    },
+    {
+      "question": "Each dot means 2 votes. How many votes are shown by 3 dots?",
+      "options": [
+        "5",
+        "6",
+        "3"
+      ],
+      "answer": "6",
+      "explanation": "Three groups of 2 make 6 votes.",
+      "difficulty": "hard",
+      "id": "c2-maths-data-q5"
+    }
+  ],
+  "c3-maths-numbers": [
+    {
+      "question": "Which is greater: 1023 or 1024?",
+      "options": [
+        "1023",
+        "1022",
+        "1024"
+      ],
+      "answer": "1024",
+      "explanation": "1024 comes after 1023.",
+      "difficulty": "easy",
+      "id": "c3-maths-numbers-q1"
+    },
+    {
+      "question": "What is the value of 4 in 245?",
+      "options": [
+        "400",
+        "40",
+        "4"
+      ],
+      "answer": "40",
+      "explanation": "The digit 4 is in the tens place, so it stands for 40.",
+      "difficulty": "easy",
+      "id": "c3-maths-numbers-q2"
+    },
+    {
+      "question": "Which number is odd?",
+      "options": [
+        "125",
+        "124",
+        "126"
+      ],
+      "answer": "125",
+      "explanation": "125 ends in 5, so it is odd.",
+      "difficulty": "easy",
+      "id": "c3-maths-numbers-q3"
+    },
+    {
+      "question": "Count by hundreds: 1,200, 1,300, 1,400, __",
+      "options": [
+        "1,410",
+        "2,400",
+        "1,500"
+      ],
+      "answer": "1,500",
+      "explanation": "Add 100 each time: 1,400 + 100 = 1,500.",
+      "difficulty": "medium",
+      "id": "c3-maths-numbers-q4"
+    },
+    {
+      "question": "What number comes just before 1023?",
+      "options": [
+        "1025",
+        "1022",
+        "1024"
+      ],
+      "answer": "1022",
+      "explanation": "Counting backwards one step from 1023 gives 1022.",
+      "difficulty": "hard",
+      "id": "c3-maths-numbers-q5"
+    }
+  ],
+  "c3-maths-add-subtract": [
+    {
+      "question": "123 + 24 = ?",
+      "options": [
+        "148",
+        "146",
+        "147"
+      ],
+      "answer": "147",
+      "explanation": "Combine 123 and 24 to make 147.",
+      "difficulty": "easy",
+      "id": "c3-maths-add-subtract-q1"
+    },
+    {
+      "question": "147 − 24 = ?",
+      "options": [
+        "24",
+        "123",
+        "124"
+      ],
+      "answer": "123",
+      "explanation": "Start at 147 and take away 24; 123 remain.",
+      "difficulty": "easy",
+      "id": "c3-maths-add-subtract-q2"
+    },
+    {
+      "question": "46 + □ = 60",
+      "options": [
+        "14",
+        "12",
+        "16"
+      ],
+      "answer": "14",
+      "explanation": "Count on from 46 to 60, or subtract: 60 − 46 = 14.",
+      "difficulty": "medium",
+      "id": "c3-maths-add-subtract-q3"
+    },
+    {
+      "question": "A shop has 86 notebooks and sells 29. How many remain?",
+      "options": [
+        "67",
+        "115",
+        "57"
+      ],
+      "answer": "57",
+      "explanation": "Subtract 29 from 86: 86 − 20 − 9 = 57.",
+      "difficulty": "easy",
+      "id": "c3-maths-add-subtract-q4"
+    },
+    {
+      "question": "A library has 120 books. It receives 25 and lends 10. How many remain?",
+      "options": [
+        "155",
+        "135",
+        "125"
+      ],
+      "answer": "135",
+      "explanation": "120 + 25 = 145, then 145 − 10 = 135.",
+      "difficulty": "hard",
+      "id": "c3-maths-add-subtract-q5"
+    }
+  ],
+  "c3-maths-groups-fractions": [
+    {
+      "question": "4 groups of 5 make how many?",
+      "options": [
+        "21",
+        "19",
+        "20"
+      ],
+      "answer": "20",
+      "explanation": "Add 5, 4 times to get 20.",
+      "difficulty": "easy",
+      "id": "c3-maths-groups-fractions-q1"
+    },
+    {
+      "question": "Share 12 stickers equally among 3 children. How many does each get?",
+      "options": [
+        "6",
+        "4",
+        "3"
+      ],
+      "answer": "4",
+      "explanation": "12 divided into 3 equal groups gives 4 in each group.",
+      "difficulty": "easy",
+      "id": "c3-maths-groups-fractions-q2"
+    },
+    {
+      "question": "What is one half of 18?",
+      "options": [
+        "9",
+        "8",
+        "6"
+      ],
+      "answer": "9",
+      "explanation": "Split 18 into two equal groups of 9.",
+      "difficulty": "medium",
+      "id": "c3-maths-groups-fractions-q3"
+    },
+    {
+      "question": "Which number sentence shows 3 groups of 4?",
+      "options": [
+        "3 + 4 = 7",
+        "12 − 4 = 8",
+        "3 × 4 = 12"
+      ],
+      "answer": "3 × 4 = 12",
+      "explanation": "Three groups of four are 4 + 4 + 4, which is 12.",
+      "difficulty": "easy",
+      "id": "c3-maths-groups-fractions-q4"
+    },
+    {
+      "question": "What is one quarter of 12?",
+      "options": [
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": "3",
+      "explanation": "Split 12 into four equal groups: each group has 3.",
+      "difficulty": "hard",
+      "id": "c3-maths-groups-fractions-q5"
+    }
+  ],
+  "c3-maths-shapes": [
+    {
+      "question": "How many sides do 3 separate triangles have altogether?",
+      "options": [
+        "6",
+        "12",
+        "9"
+      ],
+      "answer": "9",
+      "explanation": "Each triangle has three sides, so 3 + 3 + 3 = 9.",
+      "difficulty": "easy",
+      "id": "c3-maths-shapes-q1"
+    },
+    {
+      "question": "Which is a solid shape with 6 square faces?",
+      "options": [
+        "Triangle",
+        "Cube",
+        "Circle"
+      ],
+      "answer": "Cube",
+      "explanation": "A cube has six square faces; a circle and triangle are flat shapes.",
+      "difficulty": "easy",
+      "id": "c3-maths-shapes-q2"
+    },
+    {
+      "question": "How many square faces does a cube have?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "answer": "6",
+      "explanation": "A cube has six square faces.",
+      "difficulty": "medium",
+      "id": "c3-maths-shapes-q3"
+    },
+    {
+      "question": "How many sides do 2 separate squares have altogether?",
+      "options": [
+        "6",
+        "4",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "Each square has 4 sides, so 4 + 4 = 8.",
+      "difficulty": "easy",
+      "id": "c3-maths-shapes-q4"
+    },
+    {
+      "question": "A square is folded along a line of symmetry. How do the two halves match?",
+      "options": [
+        "They have no corners",
+        "They have the same shape and size",
+        "They have different sizes"
+      ],
+      "answer": "They have the same shape and size",
+      "explanation": "A line of symmetry divides a shape into halves that match when folded.",
+      "difficulty": "hard",
+      "id": "c3-maths-shapes-q5"
+    }
+  ],
+  "c3-maths-patterns": [
+    {
+      "question": "What comes next: 12, 16, 20, __?",
+      "options": [
+        "22",
+        "26",
+        "24"
+      ],
+      "answer": "24",
+      "explanation": "Add 4 each time: 20 + 4 = 24.",
+      "difficulty": "easy",
+      "id": "c3-maths-patterns-q1"
+    },
+    {
+      "question": "Which number completes the analogy: 3 → 6 and 5 → __?",
+      "options": [
+        "15",
+        "10",
+        "8"
+      ],
+      "answer": "10",
+      "explanation": "Both numbers double: 3 × 2 = 6 and 5 × 2 = 10.",
+      "difficulty": "easy",
+      "id": "c3-maths-patterns-q2"
+    },
+    {
+      "question": "There are 2 shirts and 2 hats. How many different shirt-and-hat pairs are possible?",
+      "options": [
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": "4",
+      "explanation": "Each of the 2 shirts can be paired with either hat, giving 2 + 2 = 4 pairs.",
+      "difficulty": "medium",
+      "id": "c3-maths-patterns-q3"
+    },
+    {
+      "question": "Ava is taller than Bea, and Bea is taller than Chen. Who is tallest?",
+      "options": [
+        "Bea",
+        "Chen",
+        "Ava"
+      ],
+      "answer": "Ava",
+      "explanation": "Ava is taller than Bea, who is taller than Chen.",
+      "difficulty": "easy",
+      "id": "c3-maths-patterns-q4"
+    },
+    {
+      "question": "A code moves each letter one place forward. What does DOG become?",
+      "options": [
+        "DOG",
+        "EPH",
+        "COF"
+      ],
+      "answer": "EPH",
+      "explanation": "D becomes E, O becomes P, and G becomes H.",
+      "difficulty": "hard",
+      "id": "c3-maths-patterns-q5"
+    }
+  ],
+  "c3-maths-measure": [
+    {
+      "question": "How many days are in two weeks?",
+      "options": [
+        "7",
+        "12",
+        "14"
+      ],
+      "answer": "14",
+      "explanation": "Each week has 7 days, so 7 + 7 = 14.",
+      "difficulty": "easy",
+      "id": "c3-maths-measure-q1"
+    },
+    {
+      "question": "Which unit is suitable for measuring the length of a pencil?",
+      "options": [
+        "Hours",
+        "Centimetres",
+        "Litres"
+      ],
+      "answer": "Centimetres",
+      "explanation": "Centimetres measure length; litres measure capacity and hours measure time.",
+      "difficulty": "easy",
+      "id": "c3-maths-measure-q2"
+    },
+    {
+      "question": "A notebook costs ₹37. You pay ₹50. How much change do you receive?",
+      "options": [
+        "₹13",
+        "₹17",
+        "₹87"
+      ],
+      "answer": "₹13",
+      "explanation": "Subtract the cost from the amount paid: ₹50 − ₹37 = ₹13.",
+      "difficulty": "medium",
+      "id": "c3-maths-measure-q3"
+    },
+    {
+      "question": "Which holds more water?",
+      "options": [
+        "A spoon",
+        "A bottle cap",
+        "A bucket"
+      ],
+      "answer": "A bucket",
+      "explanation": "A bucket has a greater capacity.",
+      "difficulty": "easy",
+      "id": "c3-maths-measure-q4"
+    },
+    {
+      "question": "A lesson starts at 2 o’clock and lasts 2 hours. When does it finish?",
+      "options": [
+        "5 o’clock",
+        "4 o’clock",
+        "3 o’clock"
+      ],
+      "answer": "4 o’clock",
+      "explanation": "Count two hours forward from 2 to 4.",
+      "difficulty": "hard",
+      "id": "c3-maths-measure-q5"
+    }
+  ],
+  "c3-maths-data": [
+    {
+      "question": "Each star means 2 books. How many books are ⭐ ⭐ ⭐?",
+      "options": [
+        "3",
+        "5",
+        "6"
+      ],
+      "answer": "6",
+      "explanation": "Three groups of 2 books make 6 books.",
+      "difficulty": "easy",
+      "id": "c3-maths-data-q1"
+    },
+    {
+      "question": "Each symbol represents 3 apples. How many apples do 4 symbols represent?",
+      "options": [
+        "9",
+        "12",
+        "7"
+      ],
+      "answer": "12",
+      "explanation": "Four groups of 3 make 12 apples.",
+      "difficulty": "easy",
+      "id": "c3-maths-data-q2"
+    },
+    {
+      "question": "A chart shows 16 mangoes and 9 guavas. How many more mangoes?",
+      "options": [
+        "7",
+        "9",
+        "25"
+      ],
+      "answer": "7",
+      "explanation": "Subtract: 16 − 9 = 7 more mangoes.",
+      "difficulty": "medium",
+      "id": "c3-maths-data-q3"
+    },
+    {
+      "question": "A graph shows 3 cats and 5 dogs. Which is greater?",
+      "options": [
+        "Cats",
+        "They are equal",
+        "Dogs"
+      ],
+      "answer": "Dogs",
+      "explanation": "Five is greater than three.",
+      "difficulty": "easy",
+      "id": "c3-maths-data-q4"
+    },
+    {
+      "question": "A picture graph uses one symbol for 5 votes. How many votes do 4 symbols show?",
+      "options": [
+        "15",
+        "20",
+        "9"
+      ],
+      "answer": "20",
+      "explanation": "Four groups of 5 make 20.",
+      "difficulty": "hard",
+      "id": "c3-maths-data-q5"
+    }
+  ],
+  "c1-science-plants": [
+    {
+      "id": "c1-science-plants-q1",
+      "question": "Which is a living thing?",
+      "options": [
+        "A stone",
+        "A plastic cup",
+        "A mango plant"
+      ],
+      "answer": "A mango plant",
+      "explanation": "A plant grows and needs water.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-plants-q2",
+      "question": "Which part takes in water from soil?",
+      "options": [
+        "Fruit",
+        "Roots",
+        "Flower petals"
+      ],
+      "answer": "Roots",
+      "explanation": "Roots take in water from the soil.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-plants-q3",
+      "question": "Which can grow into a new plant?",
+      "options": [
+        "A seed",
+        "A spoon",
+        "A pebble"
+      ],
+      "answer": "A seed",
+      "explanation": "A seed can grow into a new plant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-plants-q4",
+      "question": "A plant kept in a dark box for a long time may struggle. What does it miss?",
+      "options": [
+        "A toy",
+        "A hat",
+        "Light"
+      ],
+      "answer": "Light",
+      "explanation": "Most plants need light to grow well.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-plants-q5",
+      "question": "Which is a good way to care for a seedling?",
+      "options": [
+        "Paint its leaves",
+        "Give it water and suitable light",
+        "Keep it in a closed dark cupboard"
+      ],
+      "answer": "Give it water and suitable light",
+      "explanation": "Seedlings need water and suitable light.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-science-animals": [
+    {
+      "id": "c1-science-animals-q1",
+      "question": "What covers a bird?",
+      "options": [
+        "Wool",
+        "Leaves",
+        "Feathers"
+      ],
+      "answer": "Feathers",
+      "explanation": "Birds have feathers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-animals-q2",
+      "question": "Which animal swims using fins?",
+      "options": [
+        "Cat",
+        "Fish",
+        "Butterfly"
+      ],
+      "answer": "Fish",
+      "explanation": "Fish use fins to move in water.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-animals-q3",
+      "question": "A chick grows into which animal?",
+      "options": [
+        "Chicken",
+        "Goat",
+        "Frog"
+      ],
+      "answer": "Chicken",
+      "explanation": "A chick is a young chicken.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-animals-q4",
+      "question": "Which animal has wool?",
+      "options": [
+        "Fish",
+        "Ant",
+        "Sheep"
+      ],
+      "answer": "Sheep",
+      "explanation": "Sheep have wool.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-animals-q5",
+      "question": "A pet needs a safe place to rest. What else does it need?",
+      "options": [
+        "Only a ribbon",
+        "Food and water",
+        "Only a toy"
+      ],
+      "answer": "Food and water",
+      "explanation": "Animals need food and water.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-science-body": [
+    {
+      "id": "c1-science-body-q1",
+      "question": "Which body part helps you hear?",
+      "options": [
+        "Eyes",
+        "Knees",
+        "Ears"
+      ],
+      "answer": "Ears",
+      "explanation": "Ears help us hear.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-body-q2",
+      "question": "What can your skin feel?",
+      "options": [
+        "The colour blue",
+        "A soft blanket",
+        "A song with no touch"
+      ],
+      "answer": "A soft blanket",
+      "explanation": "Skin can feel the softness of a blanket.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-body-q3",
+      "question": "What should you do before eating?",
+      "options": [
+        "Wash hands with soap and water",
+        "Put hands on a socket",
+        "Hide the food"
+      ],
+      "answer": "Wash hands with soap and water",
+      "explanation": "Washing removes germs from your hands.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-body-q4",
+      "question": "You see a fire without an adult nearby. What should you do?",
+      "options": [
+        "Touch the flames",
+        "Hide beside it",
+        "Move away and tell an adult"
+      ],
+      "answer": "Move away and tell an adult",
+      "explanation": "Move away and get help from a trusted adult.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-body-q5",
+      "question": "Which meal choice gives a variety of foods?",
+      "options": [
+        "Only water",
+        "Rice, dal and vegetables",
+        "Only one sweet"
+      ],
+      "answer": "Rice, dal and vegetables",
+      "explanation": "Different foods provide a variety of nutrients.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-science-earth": [
+    {
+      "id": "c1-science-earth-q1",
+      "question": "Which weather might need an umbrella?",
+      "options": [
+        "Sunny",
+        "Cloudless",
+        "Rainy"
+      ],
+      "answer": "Rainy",
+      "explanation": "An umbrella can help keep rain off.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-earth-q2",
+      "question": "What can we use to wash our hands?",
+      "options": [
+        "Smoke",
+        "Water",
+        "Sandpaper"
+      ],
+      "answer": "Water",
+      "explanation": "Water helps us wash our hands.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-earth-q3",
+      "question": "What should you do after using a tap?",
+      "options": [
+        "Turn it off",
+        "Leave it running",
+        "Cover it with paper"
+      ],
+      "answer": "Turn it off",
+      "explanation": "Turning off a tap saves water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-earth-q4",
+      "question": "What can we usually see in the daytime sky?",
+      "options": [
+        "A street lamp instead of the Sun",
+        "A fish",
+        "The Sun"
+      ],
+      "answer": "The Sun",
+      "explanation": "The Sun is usually visible in the daytime sky. Never look directly at it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-earth-q5",
+      "question": "The ground is wet and rain is falling. What is the weather?",
+      "options": [
+        "Dry and sunny",
+        "Rainy",
+        "Only windy"
+      ],
+      "answer": "Rainy",
+      "explanation": "Falling rain means the weather is rainy.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-science-materials": [
+    {
+      "id": "c1-science-materials-q1",
+      "question": "Which can soak up a small water spill?",
+      "options": [
+        "A metal spoon",
+        "A marble",
+        "A cloth"
+      ],
+      "answer": "A cloth",
+      "explanation": "A cloth can absorb water.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-materials-q2",
+      "question": "Which can you use again for shopping?",
+      "options": [
+        "A broken glass piece",
+        "A reusable bag",
+        "A used tissue"
+      ],
+      "answer": "A reusable bag",
+      "explanation": "A reusable bag can be used many times.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-materials-q3",
+      "question": "What should you do with litter?",
+      "options": [
+        "Put it in the right bin",
+        "Drop it on the ground",
+        "Throw it in a pond"
+      ],
+      "answer": "Put it in the right bin",
+      "explanation": "Putting waste in the right bin helps keep places clean.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-materials-q4",
+      "question": "Which material is easy to bend?",
+      "options": [
+        "A stone",
+        "A glass marble",
+        "A soft rubber band"
+      ],
+      "answer": "A soft rubber band",
+      "explanation": "A soft rubber band is flexible.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-materials-q5",
+      "question": "A little water spills on a table. Which is a useful choice?",
+      "options": [
+        "A plastic toy",
+        "A dry cloth",
+        "A metal key"
+      ],
+      "answer": "A dry cloth",
+      "explanation": "A dry cloth can soak up the water.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-science-forces": [
+    {
+      "id": "c1-science-forces-q1",
+      "question": "Which sound is usually louder?",
+      "options": [
+        "A whisper",
+        "A feather falling",
+        "A drum hit hard"
+      ],
+      "answer": "A drum hit hard",
+      "explanation": "A drum hit hard is usually louder than a whisper.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-forces-q2",
+      "question": "What comes next: 🔴 🔵 🔴 🔵 ?",
+      "options": [
+        "🟩",
+        "🔴",
+        "🔵"
+      ],
+      "answer": "🔴",
+      "explanation": "The red-blue pattern repeats.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-science-forces-q3",
+      "question": "What helps you see in a dark room?",
+      "options": [
+        "A switched-on lamp",
+        "A closed box",
+        "A silent bell"
+      ],
+      "answer": "A switched-on lamp",
+      "explanation": "A lamp provides light.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-forces-q4",
+      "question": "What can make a shadow?",
+      "options": [
+        "A sound blocking air",
+        "A smell blocking a song",
+        "An object blocking light"
+      ],
+      "answer": "An object blocking light",
+      "explanation": "A shadow can form when an object blocks light.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-science-forces-q5",
+      "question": "Which is safer for your ears?",
+      "options": [
+        "Make the speaker louder",
+        "Move away from a very loud sound",
+        "Hold your ear next to a loud speaker"
+      ],
+      "answer": "Move away from a very loud sound",
+      "explanation": "Moving away reduces exposure to loud sound.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-science-plants": [
+    {
+      "id": "c2-science-plants-q1",
+      "question": "Which plant part holds leaves up?",
+      "options": [
+        "Root",
+        "Seed coat",
+        "Stem"
+      ],
+      "answer": "Stem",
+      "explanation": "The stem supports the leaves.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-plants-q2",
+      "question": "What carries some light seeds away?",
+      "options": [
+        "A rock",
+        "Wind",
+        "A closed jar"
+      ],
+      "answer": "Wind",
+      "explanation": "Wind can carry light seeds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-plants-q3",
+      "question": "Which part usually takes in water from soil?",
+      "options": [
+        "Roots",
+        "Petals",
+        "Fruit"
+      ],
+      "answer": "Roots",
+      "explanation": "Roots take in water from soil.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-plants-q4",
+      "question": "What do green leaves use to make food?",
+      "options": [
+        "Soil alone",
+        "Only darkness",
+        "Light, water and a gas from air"
+      ],
+      "answer": "Light, water and a gas from air",
+      "explanation": "Leaves use sunlight, water and carbon dioxide.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-plants-q5",
+      "question": "Two seedlings get water, but one is shut in darkness for weeks. Which may struggle?",
+      "options": [
+        "Both get more light",
+        "The one in darkness",
+        "Neither one needs light"
+      ],
+      "answer": "The one in darkness",
+      "explanation": "Most plants need light to grow well.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-science-animals": [
+    {
+      "id": "c2-science-animals-q1",
+      "question": "What is a habitat?",
+      "options": [
+        "A kind of shoe",
+        "A toy box",
+        "A place where a living thing lives"
+      ],
+      "answer": "A place where a living thing lives",
+      "explanation": "A habitat is the place where a living thing lives.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-animals-q2",
+      "question": "Which body covering do birds have?",
+      "options": [
+        "Shells made of glass",
+        "Feathers",
+        "Leaves"
+      ],
+      "answer": "Feathers",
+      "explanation": "Birds have feathers.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-animals-q3",
+      "question": "Which habitat suits a fish?",
+      "options": [
+        "A pond",
+        "A dry cupboard",
+        "A tree branch"
+      ],
+      "answer": "A pond",
+      "explanation": "A fish lives in water such as a pond.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-animals-q4",
+      "question": "A camel lives in a dry place. What might it find there?",
+      "options": [
+        "Snow everywhere",
+        "Only ocean water",
+        "Sand and little water"
+      ],
+      "answer": "Sand and little water",
+      "explanation": "Deserts are dry and can have sand.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-animals-q5",
+      "question": "A bird visits a tree for shelter and food. What role does the tree play?",
+      "options": [
+        "Its young",
+        "Part of its habitat",
+        "Its body covering"
+      ],
+      "answer": "Part of its habitat",
+      "explanation": "The tree can be part of the bird’s habitat.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-science-body": [
+    {
+      "id": "c2-science-body-q1",
+      "question": "Which part helps us chew?",
+      "options": [
+        "Ears",
+        "Elbows",
+        "Teeth"
+      ],
+      "answer": "Teeth",
+      "explanation": "Teeth help us bite and chew.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-body-q2",
+      "question": "Which body part helps us breathe?",
+      "options": [
+        "Hair",
+        "Lungs",
+        "Fingernails"
+      ],
+      "answer": "Lungs",
+      "explanation": "Lungs help us breathe.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-body-q3",
+      "question": "How can you feel that a towel is rough?",
+      "options": [
+        "Touch it with skin",
+        "Listen to it",
+        "Look only at its colour"
+      ],
+      "answer": "Touch it with skin",
+      "explanation": "Skin can feel texture.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-body-q4",
+      "question": "What should you do with an electrical socket?",
+      "options": [
+        "Put a pencil inside",
+        "Touch it with wet hands",
+        "Keep fingers and objects away"
+      ],
+      "answer": "Keep fingers and objects away",
+      "explanation": "Keep fingers and objects away from electrical sockets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-body-q5",
+      "question": "Why wash hands before a meal?",
+      "options": [
+        "It changes the colour of the plate",
+        "Soap and water remove germs",
+        "It makes food sweeter"
+      ],
+      "answer": "Soap and water remove germs",
+      "explanation": "Washing hands helps remove germs.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-science-earth": [
+    {
+      "id": "c2-science-earth-q1",
+      "question": "What can we do to save water?",
+      "options": [
+        "Let a tap run all day",
+        "Pour clean water away",
+        "Turn off a tap after use"
+      ],
+      "answer": "Turn off a tap after use",
+      "explanation": "Turning off a tap avoids wasting water.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-earth-q2",
+      "question": "What may fall from rain clouds?",
+      "options": [
+        "Plastic toys",
+        "Rain",
+        "Sandwiches"
+      ],
+      "answer": "Rain",
+      "explanation": "Rain is water falling from clouds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-earth-q3",
+      "question": "Which describes weather?",
+      "options": [
+        "Windy",
+        "Wooden",
+        "Square"
+      ],
+      "answer": "Windy",
+      "explanation": "Windy describes weather.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-earth-q4",
+      "question": "Why does a place have daytime?",
+      "options": [
+        "The Moon switches on",
+        "Earth stops spinning",
+        "It faces the Sun"
+      ],
+      "answer": "It faces the Sun",
+      "explanation": "The side of Earth facing the Sun experiences day.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-earth-q5",
+      "question": "A puddle gets smaller on a sunny day. Where can some water go?",
+      "options": [
+        "It stops existing",
+        "Into the air as water vapour",
+        "Into the Sun"
+      ],
+      "answer": "Into the air as water vapour",
+      "explanation": "Some liquid water evaporates into water vapour.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-science-materials": [
+    {
+      "id": "c2-science-materials-q1",
+      "question": "What does absorbent mean?",
+      "options": [
+        "Able to shine",
+        "Able to fly",
+        "Able to soak up liquid"
+      ],
+      "answer": "Able to soak up liquid",
+      "explanation": "An absorbent material soaks up liquid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-materials-q2",
+      "question": "Which object is flexible?",
+      "options": [
+        "A glass marble",
+        "A soft rubber band",
+        "A stone"
+      ],
+      "answer": "A soft rubber band",
+      "explanation": "A soft rubber band can bend and stretch.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-materials-q3",
+      "question": "What does reuse mean?",
+      "options": [
+        "Use an item again",
+        "Throw everything away",
+        "Leave a tap running"
+      ],
+      "answer": "Use an item again",
+      "explanation": "Reusing means using an item again.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-materials-q4",
+      "question": "Which is better for a small water spill?",
+      "options": [
+        "A metal spoon",
+        "A pebble",
+        "A dry cloth"
+      ],
+      "answer": "A dry cloth",
+      "explanation": "A dry cloth can absorb the spill.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-materials-q5",
+      "question": "Where should you learn how to sort waste?",
+      "options": [
+        "Put all waste into a pond",
+        "Ask an adult about local rules",
+        "Guess that every bin accepts everything"
+      ],
+      "answer": "Ask an adult about local rules",
+      "explanation": "Sorting rules depend on where you live.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-science-forces": [
+    {
+      "id": "c2-science-forces-q1",
+      "question": "What is a push?",
+      "options": [
+        "Pulling a drawer toward you",
+        "Watching a door",
+        "Moving a door away from you"
+      ],
+      "answer": "Moving a door away from you",
+      "explanation": "Pushing can move a door away from you.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-forces-q2",
+      "question": "How can a shadow form?",
+      "options": [
+        "A ruler gets longer",
+        "An object blocks light",
+        "A sound becomes quiet"
+      ],
+      "answer": "An object blocks light",
+      "explanation": "Blocking light can create a shadow.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-science-forces-q3",
+      "question": "What comes next: 🟨 🟦 🟨 🟦 ?",
+      "options": [
+        "🟨",
+        "🟦",
+        "🟢"
+      ],
+      "answer": "🟨",
+      "explanation": "The yellow-blue pair repeats.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-forces-q4",
+      "question": "Which sound is usually softer?",
+      "options": [
+        "A drum hit hard",
+        "A nearby fire alarm",
+        "A whisper"
+      ],
+      "answer": "A whisper",
+      "explanation": "A whisper is usually softer than a loud drum or alarm.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-science-forces-q5",
+      "question": "Two pencils start at the same point on a ruler. One reaches 8 cm and the other 5 cm. Which is longer?",
+      "options": [
+        "They are equal",
+        "The 8 cm pencil",
+        "The 5 cm pencil"
+      ],
+      "answer": "The 8 cm pencil",
+      "explanation": "8 cm is longer than 5 cm.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-science-plants": [
+    {
+      "id": "c3-science-plants-q1",
+      "question": "Which gas do plants use to make food?",
+      "options": [
+        "Oxygen only",
+        "Helium",
+        "Carbon dioxide"
+      ],
+      "answer": "Carbon dioxide",
+      "explanation": "Plants use carbon dioxide along with water and sunlight.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-plants-q2",
+      "question": "Which part takes in water and anchors many plants?",
+      "options": [
+        "Fruits",
+        "Roots",
+        "Flowers"
+      ],
+      "answer": "Roots",
+      "explanation": "Roots absorb water and often anchor plants.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-plants-q3",
+      "question": "A seed has tiny hooks that catch on fur. How might it travel?",
+      "options": [
+        "On an animal",
+        "By making its own wings",
+        "By turning into soil"
+      ],
+      "answer": "On an animal",
+      "explanation": "Hooks can catch on an animal and travel with it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-plants-q4",
+      "question": "What is photosynthesis?",
+      "options": [
+        "Taking food from soil",
+        "Sleeping in sunlight",
+        "Making food using light, water and carbon dioxide"
+      ],
+      "answer": "Making food using light, water and carbon dioxide",
+      "explanation": "Green plants use these ingredients to make sugars.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-plants-q5",
+      "question": "Two plants receive equal water. Only one receives suitable light. Which condition best explains a difference in growth?",
+      "options": [
+        "The day of the week",
+        "Amount of light",
+        "Colour of the pots alone"
+      ],
+      "answer": "Amount of light",
+      "explanation": "Light is needed for photosynthesis and healthy growth.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-science-animals": [
+    {
+      "id": "c3-science-animals-q1",
+      "question": "What must a suitable habitat provide?",
+      "options": [
+        "A television",
+        "A school bag",
+        "Food, water and shelter"
+      ],
+      "answer": "Food, water and shelter",
+      "explanation": "A habitat provides resources and shelter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-animals-q2",
+      "question": "What helps a fish move in water?",
+      "options": [
+        "Fur",
+        "Fins",
+        "Feathers"
+      ],
+      "answer": "Fins",
+      "explanation": "Fish use fins to move in water.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-animals-q3",
+      "question": "Which covering is found on birds?",
+      "options": [
+        "Feathers",
+        "Wool",
+        "Bark"
+      ],
+      "answer": "Feathers",
+      "explanation": "Birds have feathers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-animals-q4",
+      "question": "Why can an Arctic fox’s winter coat help it?",
+      "options": [
+        "It makes snow melt",
+        "It turns the fox into a plant",
+        "It can blend into snow"
+      ],
+      "answer": "It can blend into snow",
+      "explanation": "The white coat can help it blend into snowy surroundings.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-animals-q5",
+      "question": "A pond dries up. Which animal is most directly affected?",
+      "options": [
+        "A dog in a house",
+        "A fish in the pond",
+        "A bird flying overhead"
+      ],
+      "answer": "A fish in the pond",
+      "explanation": "The fish needs water as its habitat.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-science-body": [
+    {
+      "id": "c3-science-body-q1",
+      "question": "What do lungs help the body take in from air?",
+      "options": [
+        "Soil",
+        "Food crumbs",
+        "Oxygen"
+      ],
+      "answer": "Oxygen",
+      "explanation": "The lungs help take oxygen into the body.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-body-q2",
+      "question": "Which habit helps remove germs before eating?",
+      "options": [
+        "Blow on hands",
+        "Wash with soap and water",
+        "Wipe hands on clothes"
+      ],
+      "answer": "Wash with soap and water",
+      "explanation": "Soap and water remove germs from hands.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-body-q3",
+      "question": "What is a useful role of teeth?",
+      "options": [
+        "Biting and chewing",
+        "Pumping blood",
+        "Hearing music"
+      ],
+      "answer": "Biting and chewing",
+      "explanation": "Teeth help bite and chew food.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-body-q4",
+      "question": "Why eat a variety of foods?",
+      "options": [
+        "Every food has exactly the same nutrients",
+        "Only one food is ever needed",
+        "Different foods provide different nutrients"
+      ],
+      "answer": "Different foods provide different nutrients",
+      "explanation": "A variety of foods supplies different nutrients.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-body-q5",
+      "question": "You see a damaged wire. What is the safest response?",
+      "options": [
+        "Pour water on it",
+        "Keep away and tell an adult",
+        "Pick it up"
+      ],
+      "answer": "Keep away and tell an adult",
+      "explanation": "Stay away and ask a trusted adult for help.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-science-earth": [
+    {
+      "id": "c3-science-earth-q1",
+      "question": "What is evaporation?",
+      "options": [
+        "Rain falling",
+        "A cloud turning into stone",
+        "Liquid water changing into water vapour"
+      ],
+      "answer": "Liquid water changing into water vapour",
+      "explanation": "Evaporation changes liquid water into water vapour.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-earth-q2",
+      "question": "What forms clouds?",
+      "options": [
+        "Solid blocks of glass",
+        "Tiny water droplets or ice crystals",
+        "Only dust balls"
+      ],
+      "answer": "Tiny water droplets or ice crystals",
+      "explanation": "Clouds contain tiny droplets or ice crystals.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-earth-q3",
+      "question": "Why do we experience day and night?",
+      "options": [
+        "Earth spins",
+        "The Sun circles Earth each day",
+        "The Moon covers the Sun each night"
+      ],
+      "answer": "Earth spins",
+      "explanation": "Earth spins, so places turn toward and away from the Sun.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-earth-q4",
+      "question": "Which action saves water?",
+      "options": [
+        "Keep the tap open while away",
+        "Empty a full bottle into a drain",
+        "Turn the tap off after use"
+      ],
+      "answer": "Turn the tap off after use",
+      "explanation": "Turning off the tap prevents waste.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-earth-q5",
+      "question": "A puddle becomes smaller after sunshine. What most likely happened to some water?",
+      "options": [
+        "It disappeared from the water cycle",
+        "It evaporated into the air",
+        "It became a new rock"
+      ],
+      "answer": "It evaporated into the air",
+      "explanation": "Some water evaporated and became water vapour.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-science-materials": [
+    {
+      "id": "c3-science-materials-q1",
+      "question": "Which material can soak up water?",
+      "options": [
+        "A metal coin",
+        "A glass marble",
+        "A sponge"
+      ],
+      "answer": "A sponge",
+      "explanation": "A sponge is absorbent.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-materials-q2",
+      "question": "What is a flexible material able to do?",
+      "options": [
+        "Grow leaves",
+        "Bend",
+        "Turn into sunlight"
+      ],
+      "answer": "Bend",
+      "explanation": "Flexible means it can bend.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-materials-q3",
+      "question": "What is recycling?",
+      "options": [
+        "Making used materials into new products",
+        "Using a bag again without changing it",
+        "Leaving litter on the ground"
+      ],
+      "answer": "Making used materials into new products",
+      "explanation": "Recycling processes used materials into new products.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-materials-q4",
+      "question": "Which action is reuse?",
+      "options": [
+        "Throwing away a usable lunch box",
+        "Leaving it outside as litter",
+        "Using the same lunch box again"
+      ],
+      "answer": "Using the same lunch box again",
+      "explanation": "Using an item again is reuse.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-materials-q5",
+      "question": "You are unsure whether a wrapper belongs in recycling. What should you do?",
+      "options": [
+        "Throw it into a stream",
+        "Check local sorting rules with an adult",
+        "Assume all wrappers are accepted"
+      ],
+      "answer": "Check local sorting rules with an adult",
+      "explanation": "Recycling rules vary, so check the local guidance.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-science-forces": [
+    {
+      "id": "c3-science-forces-q1",
+      "question": "What is a force?",
+      "options": [
+        "A colour",
+        "A type of food",
+        "A push or pull"
+      ],
+      "answer": "A push or pull",
+      "explanation": "A force is a push or pull.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-forces-q2",
+      "question": "What can make a sound?",
+      "options": [
+        "A shadow by itself",
+        "A vibrating object",
+        "A colour by itself"
+      ],
+      "answer": "A vibrating object",
+      "explanation": "Vibrations can produce sound.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-science-forces-q3",
+      "question": "What can form when an opaque object blocks light?",
+      "options": [
+        "A shadow",
+        "A new lamp",
+        "A musical note"
+      ],
+      "answer": "A shadow",
+      "explanation": "An opaque object can block light and make a shadow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-forces-q4",
+      "question": "What comes next: ▲ ▲ ● ▲ ▲ ● ?",
+      "options": [
+        "●",
+        "■",
+        "▲"
+      ],
+      "answer": "▲",
+      "explanation": "The repeating group is two triangles followed by one circle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-science-forces-q5",
+      "question": "A toy car is still. You push it and it rolls. What changed its motion?",
+      "options": [
+        "The shape of the floor alone",
+        "The push",
+        "Its colour"
+      ],
+      "answer": "The push",
+      "explanation": "The push is a force that changed the car’s motion.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-english-words": [
+    {
+      "id": "c1-english-words-q1",
+      "question": "Which word is the opposite of tall?",
+      "options": [
+        "high",
+        "long",
+        "short"
+      ],
+      "answer": "short",
+      "explanation": "Short is the opposite of tall.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-words-q2",
+      "question": "Which word rhymes with hen?",
+      "options": [
+        "hop",
+        "pen",
+        "hat"
+      ],
+      "answer": "pen",
+      "explanation": "Hen and pen have the same ending sound.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-words-q3",
+      "question": "Which animal says moo?",
+      "options": [
+        "cow",
+        "cat",
+        "duck"
+      ],
+      "answer": "cow",
+      "explanation": "A cow says moo.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-words-q4",
+      "question": "What word can mean nearly the same as tiny?",
+      "options": [
+        "huge",
+        "loud",
+        "small"
+      ],
+      "answer": "small",
+      "explanation": "Tiny and small both describe something little.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-words-q5",
+      "question": "Which word comes first in the alphabet?",
+      "options": [
+        "cat",
+        "ball",
+        "apple"
+      ],
+      "answer": "apple",
+      "explanation": "A comes before B and C.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-english-naming": [
+    {
+      "id": "c1-english-naming-q1",
+      "question": "Which word names an animal?",
+      "options": [
+        "jump",
+        "red",
+        "rabbit"
+      ],
+      "answer": "rabbit",
+      "explanation": "Rabbit is a noun naming an animal.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-naming-q2",
+      "question": "One bird, two ___.",
+      "options": [
+        "birding",
+        "birds",
+        "bird"
+      ],
+      "answer": "birds",
+      "explanation": "Add s to bird to name more than one.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-naming-q3",
+      "question": "Tara has a kite. ___ flies it.",
+      "options": [
+        "She",
+        "It",
+        "We"
+      ],
+      "answer": "She",
+      "explanation": "She can stand for Tara.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-naming-q4",
+      "question": "Choose the missing word: ___ apple.",
+      "options": [
+        "a",
+        "the two",
+        "an"
+      ],
+      "answer": "an",
+      "explanation": "Apple starts with a vowel sound, so use an.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-naming-q5",
+      "question": "Mia has a cup. Give the cup to ___.",
+      "options": [
+        "they",
+        "her",
+        "she"
+      ],
+      "answer": "her",
+      "explanation": "Her fits after the word to.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-english-actions": [
+    {
+      "id": "c1-english-actions-q1",
+      "question": "Which word is an action?",
+      "options": [
+        "blue",
+        "ball",
+        "skip"
+      ],
+      "answer": "skip",
+      "explanation": "Skip tells an action.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-actions-q2",
+      "question": "Pick the describing word: a soft pillow.",
+      "options": [
+        "a",
+        "soft",
+        "pillow"
+      ],
+      "answer": "soft",
+      "explanation": "Soft tells us what the pillow is like.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-actions-q3",
+      "question": "The fish can ___.",
+      "options": [
+        "swim",
+        "water",
+        "green"
+      ],
+      "answer": "swim",
+      "explanation": "Swim is an action a fish can do.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-actions-q4",
+      "question": "Yesterday I ___.",
+      "options": [
+        "jump",
+        "jumping",
+        "jumped"
+      ],
+      "answer": "jumped",
+      "explanation": "Jumped tells that the action happened before.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-actions-q5",
+      "question": "Which word describes colour?",
+      "options": [
+        "sing",
+        "yellow",
+        "run"
+      ],
+      "answer": "yellow",
+      "explanation": "Yellow describes a colour.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-english-sentences": [
+    {
+      "id": "c1-english-sentences-q1",
+      "question": "Which mark ends a question?",
+      "options": [
+        ".",
+        "!",
+        "?"
+      ],
+      "answer": "?",
+      "explanation": "A question ends with a question mark.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-sentences-q2",
+      "question": "Which sentence is in a sensible order?",
+      "options": [
+        "Dog the runs.",
+        "The dog runs.",
+        "Runs dog the."
+      ],
+      "answer": "The dog runs.",
+      "explanation": "The words are arranged to make a clear sentence.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-sentences-q3",
+      "question": "A toy is inside a box. It is ___ the box.",
+      "options": [
+        "in",
+        "under",
+        "behind"
+      ],
+      "answer": "in",
+      "explanation": "Inside means in the box.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-sentences-q4",
+      "question": "Which word joins the two things? A pen ___ a pencil.",
+      "options": [
+        "where",
+        "under",
+        "and"
+      ],
+      "answer": "and",
+      "explanation": "And joins the two things.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-sentences-q5",
+      "question": "Which word asks about a place?",
+      "options": [
+        "and",
+        "where",
+        "who"
+      ],
+      "answer": "where",
+      "explanation": "Where asks about a place.",
+      "difficulty": "hard"
+    }
+  ],
+  "c1-english-reading": [
+    {
+      "id": "c1-english-reading-q1",
+      "question": "Avi wears boots and carries an umbrella. What might the weather be?",
+      "options": [
+        "very dry",
+        "snowing indoors",
+        "rainy"
+      ],
+      "answer": "rainy",
+      "explanation": "The boots and umbrella are clues that rain is possible.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-reading-q2",
+      "question": "You meet a friend. What can you say?",
+      "options": [
+        "Ouch!",
+        "Hello!",
+        "Go away!"
+      ],
+      "answer": "Hello!",
+      "explanation": "Hello is a friendly greeting.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c1-english-reading-q3",
+      "question": "A friend helps you. What can you say?",
+      "options": [
+        "Thank you.",
+        "Go away.",
+        "Oh no."
+      ],
+      "answer": "Thank you.",
+      "explanation": "Thank you shows that you are grateful.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-reading-q4",
+      "question": "A red ball is under a chair. What colour is the ball?",
+      "options": [
+        "green",
+        "blue",
+        "red"
+      ],
+      "answer": "red",
+      "explanation": "The sentence says the ball is red.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c1-english-reading-q5",
+      "question": "You bump into someone by mistake. What could you say?",
+      "options": [
+        "Good morning.",
+        "Sorry.",
+        "Hooray!"
+      ],
+      "answer": "Sorry.",
+      "explanation": "Sorry is a kind way to apologise.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-english-words": [
+    {
+      "id": "c2-english-words-q1",
+      "question": "Which word is opposite to empty?",
+      "options": [
+        "blank",
+        "hollow",
+        "full"
+      ],
+      "answer": "full",
+      "explanation": "Full is the opposite of empty.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-words-q2",
+      "question": "Which pair rhymes?",
+      "options": [
+        "cake and ball",
+        "cake and lake",
+        "cake and cook"
+      ],
+      "answer": "cake and lake",
+      "explanation": "Cake and lake have matching ending sounds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-words-q3",
+      "question": "How many syllables are in butterfly?",
+      "options": [
+        "three",
+        "one",
+        "two"
+      ],
+      "answer": "three",
+      "explanation": "But-ter-fly has three beats.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-words-q4",
+      "question": "Which word is made from rain and bow?",
+      "options": [
+        "rainy",
+        "bowling",
+        "rainbow"
+      ],
+      "answer": "rainbow",
+      "explanation": "Rain and bow combine to make rainbow.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-words-q5",
+      "question": "Which word comes first in alphabetical order?",
+      "options": [
+        "bee",
+        "ant",
+        "cat"
+      ],
+      "answer": "ant",
+      "explanation": "A comes before B and C.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-english-naming": [
+    {
+      "id": "c2-english-naming-q1",
+      "question": "The dog found a bone. ___ carried it home.",
+      "options": [
+        "They",
+        "We",
+        "It"
+      ],
+      "answer": "It",
+      "explanation": "It can stand for the dog.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-naming-q2",
+      "question": "One box, two ___.",
+      "options": [
+        "box",
+        "boxes",
+        "boxs"
+      ],
+      "answer": "boxes",
+      "explanation": "Box adds es to make boxes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-naming-q3",
+      "question": "Choose the article: ___ egg.",
+      "options": [
+        "an",
+        "a",
+        "two"
+      ],
+      "answer": "an",
+      "explanation": "Egg starts with a vowel sound.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-naming-q4",
+      "question": "A group of birds can be called a ___.",
+      "options": [
+        "school bag",
+        "pencil",
+        "flock"
+      ],
+      "answer": "flock",
+      "explanation": "Flock is a collective noun for a group of birds.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-naming-q5",
+      "question": "Whose bag is it? It is ___.",
+      "options": [
+        "Riya bag is",
+        "Riya’s bag",
+        "Riyas bag"
+      ],
+      "answer": "Riya’s bag",
+      "explanation": "Riya’s shows the bag belongs to Riya.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-english-actions": [
+    {
+      "id": "c2-english-actions-q1",
+      "question": "Yesterday we ___ to the park.",
+      "options": [
+        "go",
+        "going",
+        "went"
+      ],
+      "answer": "went",
+      "explanation": "Went is the past form of go.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-actions-q2",
+      "question": "Which word describes the kite? A bright kite flies.",
+      "options": [
+        "kite",
+        "bright",
+        "flies"
+      ],
+      "answer": "bright",
+      "explanation": "Bright describes the kite.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-actions-q3",
+      "question": "In ‘The snail moved slowly’, which word tells how it moved?",
+      "options": [
+        "slowly",
+        "snail",
+        "the"
+      ],
+      "answer": "slowly",
+      "explanation": "Slowly describes how the snail moved.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-actions-q4",
+      "question": "Today I walk. Yesterday I ___.",
+      "options": [
+        "walk",
+        "walking",
+        "walked"
+      ],
+      "answer": "walked",
+      "explanation": "Walked is the past form of walk.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-actions-q5",
+      "question": "Complete: Birds ___ in the sky.",
+      "options": [
+        "nest",
+        "fly",
+        "blue"
+      ],
+      "answer": "fly",
+      "explanation": "Fly is the action that fits.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-english-sentences": [
+    {
+      "id": "c2-english-sentences-q1",
+      "question": "What is the contraction of I am?",
+      "options": [
+        "Ive",
+        "I’t",
+        "I’m"
+      ],
+      "answer": "I’m",
+      "explanation": "I’m joins I and am; the apostrophe marks the missing a.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-sentences-q2",
+      "question": "Choose the word for a place below the table.",
+      "options": [
+        "in",
+        "under",
+        "on"
+      ],
+      "answer": "under",
+      "explanation": "Under tells us the place is below the table.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-sentences-q3",
+      "question": "Choose the sentence with a question mark.",
+      "options": [
+        "Where is my hat?",
+        "Where is my hat.",
+        "Where is my hat,"
+      ],
+      "answer": "Where is my hat?",
+      "explanation": "The sentence asks a question, so it ends with ?.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-sentences-q4",
+      "question": "Which word joins these ideas? It is tiny ___ strong.",
+      "options": [
+        "where",
+        "under",
+        "but"
+      ],
+      "answer": "but",
+      "explanation": "But joins two contrasting ideas.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-sentences-q5",
+      "question": "Which is a polite command?",
+      "options": [
+        "The door is green.",
+        "Please close the door.",
+        "Where is the door?"
+      ],
+      "answer": "Please close the door.",
+      "explanation": "It asks someone to do something.",
+      "difficulty": "hard"
+    }
+  ],
+  "c2-english-reading": [
+    {
+      "id": "c2-english-reading-q1",
+      "question": "Mina packed an umbrella as clouds gathered. What might she expect?",
+      "options": [
+        "a sunny room",
+        "a birthday cake",
+        "rain"
+      ],
+      "answer": "rain",
+      "explanation": "Clouds and an umbrella are clues that rain is possible.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-reading-q2",
+      "question": "A blue bird sat on a fence. Where was the bird?",
+      "options": [
+        "under a table",
+        "on a fence",
+        "in a box"
+      ],
+      "answer": "on a fence",
+      "explanation": "The passage says it sat on a fence.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c2-english-reading-q3",
+      "question": "What can you say to get someone’s attention politely?",
+      "options": [
+        "Excuse me.",
+        "Go away.",
+        "Oh no!"
+      ],
+      "answer": "Excuse me.",
+      "explanation": "Excuse me is a polite way to get attention.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-reading-q4",
+      "question": "A friend lends you a pencil. What could you say?",
+      "options": [
+        "Stop it.",
+        "Good night.",
+        "Thank you."
+      ],
+      "answer": "Thank you.",
+      "explanation": "Thank you shows gratitude.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c2-english-reading-q5",
+      "question": "Lena wore a coat because it was cold. Why did she wear it?",
+      "options": [
+        "She lost it.",
+        "It was cold.",
+        "It was raining inside."
+      ],
+      "answer": "It was cold.",
+      "explanation": "The passage directly gives the reason.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-english-words": [
+    {
+      "id": "c3-english-words-q1",
+      "question": "Choose a word close in meaning to silent.",
+      "options": [
+        "noisy",
+        "bright",
+        "quiet"
+      ],
+      "answer": "quiet",
+      "explanation": "Quiet and silent can have similar meanings.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-words-q2",
+      "question": "Which word is opposite to enter?",
+      "options": [
+        "come",
+        "leave",
+        "arrive"
+      ],
+      "answer": "leave",
+      "explanation": "Leave means to go out rather than enter.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-words-q3",
+      "question": "Which is a compound word?",
+      "options": [
+        "toothbrush",
+        "tooth",
+        "brush"
+      ],
+      "answer": "toothbrush",
+      "explanation": "Toothbrush joins tooth and brush into one word.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-words-q4",
+      "question": "Which word comes first alphabetically?",
+      "options": [
+        "apricot",
+        "banana",
+        "apple"
+      ],
+      "answer": "apple",
+      "explanation": "Compare the third letters: p comes before r.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-words-q5",
+      "question": "‘The path was slippery, so we walked carefully.’ What does slippery suggest?",
+      "options": [
+        "full of stars",
+        "easy to slide on",
+        "very loud"
+      ],
+      "answer": "easy to slide on",
+      "explanation": "Walking carefully is a clue that the path may be easy to slide on.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-english-naming": [
+    {
+      "id": "c3-english-naming-q1",
+      "question": "Which word is a proper noun?",
+      "options": [
+        "country",
+        "river",
+        "India"
+      ],
+      "answer": "India",
+      "explanation": "India is the name of a particular country.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-naming-q2",
+      "question": "One child, two ___.",
+      "options": [
+        "child",
+        "children",
+        "childs"
+      ],
+      "answer": "children",
+      "explanation": "Children is the plural of child.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-naming-q3",
+      "question": "Asha found a shell. She kept ___.",
+      "options": [
+        "it",
+        "she",
+        "we"
+      ],
+      "answer": "it",
+      "explanation": "It can refer to the shell.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-naming-q4",
+      "question": "Which phrase shows that the bag belongs to Arun?",
+      "options": [
+        "Aruns bag",
+        "Arun bag",
+        "Arun’s bag"
+      ],
+      "answer": "Arun’s bag",
+      "explanation": "The apostrophe and s show possession here.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-naming-q5",
+      "question": "Choose the article: ___ hour.",
+      "options": [
+        "the two",
+        "an",
+        "a"
+      ],
+      "answer": "an",
+      "explanation": "Hour begins with a vowel sound because its h is silent.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-english-actions": [
+    {
+      "id": "c3-english-actions-q1",
+      "question": "Yesterday, we ___ home.",
+      "options": [
+        "go",
+        "going",
+        "went"
+      ],
+      "answer": "went",
+      "explanation": "Went is the past form of go.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-actions-q2",
+      "question": "Which word describes the mouse? A brave mouse ran.",
+      "options": [
+        "ran",
+        "brave",
+        "mouse"
+      ],
+      "answer": "brave",
+      "explanation": "Brave describes the mouse.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-actions-q3",
+      "question": "Which word tells how the bird flew? The bird flew gracefully.",
+      "options": [
+        "gracefully",
+        "bird",
+        "the"
+      ],
+      "answer": "gracefully",
+      "explanation": "Gracefully describes how the bird flew.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-actions-q4",
+      "question": "Complete: Today she plays. Yesterday she ___.",
+      "options": [
+        "plays",
+        "playing",
+        "played"
+      ],
+      "answer": "played",
+      "explanation": "Played is the past form.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-actions-q5",
+      "question": "In ‘A fast train moves fast’, the second fast describes ___.",
+      "options": [
+        "where the train is",
+        "how the train moves",
+        "the colour of the train"
+      ],
+      "answer": "how the train moves",
+      "explanation": "The second fast describes the action moves.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-english-sentences": [
+    {
+      "id": "c3-english-sentences-q1",
+      "question": "Choose a word that gives a reason: I carried water ___ I was thirsty.",
+      "options": [
+        "but",
+        "under",
+        "because"
+      ],
+      "answer": "because",
+      "explanation": "Because introduces the reason.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-sentences-q2",
+      "question": "Choose the correct contraction for cannot.",
+      "options": [
+        "can,t",
+        "can’t",
+        "cant"
+      ],
+      "answer": "can’t",
+      "explanation": "Can’t is the short form of cannot; the apostrophe marks omitted letters.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-sentences-q3",
+      "question": "Which word asks for a reason?",
+      "options": [
+        "why",
+        "where",
+        "who"
+      ],
+      "answer": "why",
+      "explanation": "Why asks for a reason.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-sentences-q4",
+      "question": "The cat crawled ___ the table. It was below the table.",
+      "options": [
+        "on",
+        "over",
+        "under"
+      ],
+      "answer": "under",
+      "explanation": "Under means below.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-sentences-q5",
+      "question": "Which sentence is a question?",
+      "options": [
+        "Please watch the bird.",
+        "Where did the bird go?",
+        "The bird flew away."
+      ],
+      "answer": "Where did the bird go?",
+      "explanation": "It asks for information and ends in a question mark.",
+      "difficulty": "hard"
+    }
+  ],
+  "c3-english-reading": [
+    {
+      "id": "c3-english-reading-q1",
+      "question": "The sky darkened and thunder rumbled. Kiran took a raincoat. What might Kiran expect?",
+      "options": [
+        "snow inside the house",
+        "a pet fish",
+        "rain"
+      ],
+      "answer": "rain",
+      "explanation": "The darkening sky, thunder and raincoat suggest rain, though it is not certain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-reading-q2",
+      "question": "A yellow kite rested beside a tree. Where was the kite?",
+      "options": [
+        "in a cupboard",
+        "beside a tree",
+        "under the sea"
+      ],
+      "answer": "beside a tree",
+      "explanation": "The sentence directly says beside a tree.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c3-english-reading-q3",
+      "question": "You want to ask a teacher something. What is a polite start?",
+      "options": [
+        "Excuse me.",
+        "Be quiet.",
+        "Go away."
+      ],
+      "answer": "Excuse me.",
+      "explanation": "Excuse me can politely get attention.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-reading-q4",
+      "question": "‘Nila smiled when she opened her gift.’ What can you reasonably infer?",
+      "options": [
+        "She definitely lost it.",
+        "It was made of gold.",
+        "She may have liked it."
+      ],
+      "answer": "She may have liked it.",
+      "explanation": "Her smile is a clue, though it does not prove exactly how she felt.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c3-english-reading-q5",
+      "question": "A friend shows you how to solve a puzzle. What could you say?",
+      "options": [
+        "Good night.",
+        "Thank you.",
+        "I refuse."
+      ],
+      "answer": "Thank you.",
+      "explanation": "Thank you acknowledges the help.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -332,7 +332,7 @@
 }
 .practice-navigation {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 12px;
   margin-top: 32px;
 }
@@ -387,4 +387,38 @@
   align-items: center;
   gap: 12px;
   margin-top: 12px;
+}
+
+.practice-learn-link {
+  display: inline-block;
+  margin: 0 0 16px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Shared response colors for practice and lesson quizzes. */
+.question-feedback[data-state] {
+  padding: 10px 14px;
+  border-radius: 8px;
+  line-height: 1.45;
+}
+.question-feedback[data-state="correct"] {
+  color: #175b36;
+  background: #e6f5e9;
+}
+.question-feedback[data-state="try"] {
+  color: #7b2835;
+  background: #ffe8eb;
+}
+.question-feedback[data-state="hint"] {
+  color: #67470c;
+  background: #fff0c5;
+}
+.practice-board {
+  color: #39322e;
+}
+.practice-board h2,
+.practice-board h3 {
+  color: #39322e;
 }

@@ -1,0 +1,248 @@
+[
+  {
+    "id": "c1-english-words",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Word explorers",
+    "practiceTopics": [
+      "Opposites",
+      "Animal words",
+      "Spelling",
+      "Word meaning",
+      "Animal sounds",
+      "Word pairs",
+      "Antonyms",
+      "Vocabulary",
+      "Picture vocabulary",
+      "Alphabetical Order",
+      "Syllable Count",
+      "Compound Word",
+      "Meaning Context",
+      "Rhyme"
+    ],
+    "lesson": "c1-english-words.md"
+  },
+  {
+    "id": "c1-english-naming",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Naming words and pronouns",
+    "practiceTopics": [
+      "One and many",
+      "Nouns",
+      "Plurals",
+      "Pronouns",
+      "Pronoun Object",
+      "Articles"
+    ],
+    "lesson": "c1-english-naming.md"
+  },
+  {
+    "id": "c1-english-actions",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Actions and describing words",
+    "practiceTopics": [
+      "Verbs",
+      "Adjectives",
+      "Past tense",
+      "Verb Choice"
+    ],
+    "lesson": "c1-english-actions.md"
+  },
+  {
+    "id": "c1-english-sentences",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Building sentences",
+    "practiceTopics": [
+      "Word order",
+      "Prepositions",
+      "Punctuation",
+      "Conjunctions",
+      "Question Word",
+      "Sentence Command",
+      "Punctuation Exclamation",
+      "Preposition Direction"
+    ],
+    "lesson": "c1-english-sentences.md"
+  },
+  {
+    "id": "c1-english-reading",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Reading and conversation",
+    "practiceTopics": [
+      "Reading",
+      "Greetings",
+      "Reading Inference"
+    ],
+    "lesson": "c1-english-reading.md"
+  },
+  {
+    "id": "c2-english-words",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Word explorers",
+    "practiceTopics": [
+      "Opposites",
+      "Spelling",
+      "Antonyms",
+      "Vocabulary",
+      "Picture vocabulary",
+      "Alphabetical Order",
+      "Syllable Count",
+      "Compound Word",
+      "Meaning Context",
+      "Rhyme",
+      "Words"
+    ],
+    "lesson": "c2-english-words.md"
+  },
+  {
+    "id": "c2-english-naming",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Naming words and pronouns",
+    "practiceTopics": [
+      "Nouns",
+      "Plurals",
+      "Pronouns",
+      "Pronoun Object",
+      "Collective nouns",
+      "Possession",
+      "Articles"
+    ],
+    "lesson": "c2-english-naming.md"
+  },
+  {
+    "id": "c2-english-actions",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Actions and describing words",
+    "practiceTopics": [
+      "Verbs",
+      "Adjectives",
+      "Verb Choice",
+      "Tenses",
+      "Adverbs"
+    ],
+    "lesson": "c2-english-actions.md"
+  },
+  {
+    "id": "c2-english-sentences",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Building sentences",
+    "practiceTopics": [
+      "Word order",
+      "Prepositions",
+      "Punctuation",
+      "Conjunctions",
+      "Question Word",
+      "Sentence Command",
+      "Punctuation Exclamation",
+      "Preposition Direction",
+      "Connectors",
+      "Grammar",
+      "Contractions"
+    ],
+    "lesson": "c2-english-sentences.md"
+  },
+  {
+    "id": "c2-english-reading",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Reading and conversation",
+    "practiceTopics": [
+      "Reading",
+      "Reading Inference",
+      "Comprehension",
+      "Conversation",
+      "Communication"
+    ],
+    "lesson": "c2-english-reading.md"
+  },
+  {
+    "id": "c3-english-words",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Word explorers",
+    "practiceTopics": [
+      "Opposites",
+      "Spelling",
+      "Antonyms",
+      "Vocabulary",
+      "Picture vocabulary",
+      "Alphabetical Order",
+      "Syllable Count",
+      "Compound Word",
+      "Meaning Context",
+      "Rhyme",
+      "Words"
+    ],
+    "lesson": "c3-english-words.md"
+  },
+  {
+    "id": "c3-english-naming",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Naming words and pronouns",
+    "practiceTopics": [
+      "Nouns",
+      "Plurals",
+      "Pronouns",
+      "Pronoun Object",
+      "Collective nouns",
+      "Possession",
+      "Articles"
+    ],
+    "lesson": "c3-english-naming.md"
+  },
+  {
+    "id": "c3-english-actions",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Actions and describing words",
+    "practiceTopics": [
+      "Verbs",
+      "Adjectives",
+      "Past tense",
+      "Verb Choice",
+      "Tenses",
+      "Adverbs"
+    ],
+    "lesson": "c3-english-actions.md"
+  },
+  {
+    "id": "c3-english-sentences",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Building sentences",
+    "practiceTopics": [
+      "Word order",
+      "Prepositions",
+      "Punctuation",
+      "Conjunctions",
+      "Question Word",
+      "Sentence Command",
+      "Punctuation Exclamation",
+      "Preposition Direction",
+      "Connectors",
+      "Grammar"
+    ],
+    "lesson": "c3-english-sentences.md"
+  },
+  {
+    "id": "c3-english-reading",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Reading and conversation",
+    "practiceTopics": [
+      "Reading Inference",
+      "Comprehension",
+      "Communication"
+    ],
+    "lesson": "c3-english-reading.md"
+  }
+]

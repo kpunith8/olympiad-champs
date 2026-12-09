@@ -107,11 +107,29 @@ test("signed-in pages share navigation and show the selected page", async ({
     page.getByRole("link", { name: "Practice Maths" }),
   ).toHaveAttribute("href", "/practice/1?subject=maths");
   await nav.getByRole("link", { name: "Learning & tests" }).click();
-  await expect(page).toHaveURL(/\/dashboard\/learning$/);
+  await expect(page).toHaveURL(/\/learn$/);
   await expect(
     nav.getByRole("link", { name: "Learning & tests" }),
   ).toHaveAttribute("aria-current", "page");
   await expect(
-    page.getByRole("heading", { name: "Your learning journey" }),
+    page.getByRole("heading", { name: "Let’s learn something new" }),
   ).toBeVisible();
+});
+
+test("the whole practice subject card opens practice", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    {
+      name: "fixture-session",
+      value: "signed-in",
+      url: "http://127.0.0.1:3101",
+    },
+  ]);
+  await page.goto("/dashboard/practice");
+  const card = page.getByRole("link", { name: "Practice Maths" });
+  await expect(card).toHaveCSS("text-decoration-line", "none");
+  await card.click({ position: { x: 10, y: 10 } });
+  await expect(page).toHaveURL(/\/practice\/1\?subject=maths/);
 });

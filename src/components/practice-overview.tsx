@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, BookOpen, Calculator, FlaskConical } from "lucide-react";
+import { BookOpen, Calculator, FlaskConical } from "lucide-react";
 
 const subjects = [
   { name: "Maths", icon: Calculator, query: "maths" },
@@ -44,20 +44,18 @@ export function PracticeOverview({
         <div className="dashboard-subjects">
           {subjects.map(({ name: subject, icon: Icon, query }) => (
             <article className="dashboard-subject" key={query}>
-              <div className="dashboard-subject-title">
-                <span className="dashboard-subject-icon">
-                  <Icon size={24} aria-hidden="true" />
-                </span>
-                <h3>{subject}</h3>
-              </div>
-              <div className="dashboard-class-links">
-                <Link
-                  href={`/practice/${selectedClass}?subject=${query}`}
-                  aria-label={`Practice ${subject}`}
-                >
-                  Practice <ArrowRight size={16} aria-hidden="true" />
-                </Link>
-              </div>
+              <Link
+                className="dashboard-subject-link"
+                href={`/practice/${selectedClass}?subject=${query}`}
+                aria-label={`Practice ${subject}`}
+              >
+                <div className="dashboard-subject-title">
+                  <span className="dashboard-subject-icon">
+                    <Icon size={24} aria-hidden="true" />
+                  </span>
+                  <h3>{subject}</h3>
+                </div>
+              </Link>
             </article>
           ))}
         </div>

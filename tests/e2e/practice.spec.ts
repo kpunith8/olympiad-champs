@@ -45,9 +45,16 @@ test("class 1 practice offers feedback and a worked example", async ({
   await expect(
     page.getByRole("button", { name: "Next question" }),
   ).toBeDisabled();
+  await expect(
+    page.getByRole("button", { name: "Next question" }),
+  ).toContainText("2 of 2");
   await page.getByRole("radio", { name: "12", exact: true }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("status")).toContainText("Not quite");
+  await expect(page.locator(".practice-feedback")).toHaveAttribute(
+    "data-state",
+    "try",
+  );
   await expect(
     page.getByRole("radio", { name: "12", exact: true }).locator(".."),
   ).toHaveClass(/incorrect/);

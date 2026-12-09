@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { getKindeServerSession } from "@kinde-oss/kinde-auth-nextjs/server";
 import { getClass } from "@/server/learning/profile";
+import { topics } from "@/lib/learning-content";
 import { PracticeSession } from "@/components/practice-session";
 import { DashboardHeader } from "@/components/dashboard-header";
 import {
@@ -79,6 +80,17 @@ export default async function PracticePage({
           )}
           signedIn={signedIn}
           learnerId={learnerId}
+          topicLessons={Object.fromEntries(
+            topics
+              .filter(
+                (topic) =>
+                  topic.classNumber === Number(selectedClass) &&
+                  topic.subject === selectedSubject,
+              )
+              .flatMap((topic) =>
+                topic.practiceTopics.map((label) => [label, topic.id]),
+              ),
+          )}
         />
       </main>
     </>

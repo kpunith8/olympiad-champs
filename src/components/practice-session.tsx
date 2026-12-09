@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
+import Link from "next/link";
+import { Confetti } from "@/components/confetti";
 import { saveCheck } from "@/app/practice/actions";
 import type { PracticeQuestion } from "@/lib/practice-questions";
 import { selectPracticeQuestions } from "@/lib/select-practice-questions";
@@ -97,12 +99,14 @@ export function PracticeSession({
   questions,
   signedIn,
   learnerId,
+  topicLessons,
 }: {
   selectedClass: string;
   subject: string;
   questions: PracticeQuestion[];
   signedIn: boolean;
   learnerId: string | null;
+  topicLessons: Record<string, string>;
 }) {
   const router = useRouter();
   const [started, setStarted] = useState(false);
@@ -432,26 +436,23 @@ export function PracticeSession({
       <div className="practice-progress">
         Class {selectedClass} ·{" "}
         {subject.charAt(0).toUpperCase() + subject.slice(1)}{" "}
-        <span>
-          Question {index + 1} of {orderedQuestions.length}
-        </span>
       </div>
       <div className="practice-card">
         <div className="practice-question">
           {celebration > 0 &&
             response.checked &&
             response.selected === question.answer && (
-              <div
-                className="practice-confetti"
-                key={celebration}
-                aria-hidden="true"
-              >
-                {Array.from({ length: 12 }, (_, piece) => (
-                  <span key={piece} />
-                ))}
-              </div>
+              <Confetti key={celebration} />
             )}
           <p className="practice-topic">{question.topic}</p>
+          {topicLessons[question.topic] && (
+            <Link
+              className="practice-learn-link"
+              href={`/learn/${topicLessons[question.topic]}`}
+            >
+              Learn this topic →
+            </Link>
+          )}
           <h1 id="question-title">{question.prompt}</h1>
           {question.image && (
             <Image
@@ -588,7 +589,17 @@ export function PracticeSession({
               Show solution
             </button>
           </div>
-          <p className="practice-feedback" role="status">
+          <p
+            className="practice-feedback question-feedback"
+            role="status"
+            data-state={
+              response.checked
+                ? response.selected === question.answer
+                  ? "correct"
+                  : "try"
+                : undefined
+            }
+          >
             {response.checked
               ? response.selected === question.answer
                 ? "That’s right! Nice work."
@@ -699,7 +710,7 @@ export function PracticeSession({
               setIndex(index + 1);
             }}
           >
-            Next question →
+            Next question · {index + 2} of {orderedQuestions.length} →
           </button>
         ) : (
           <button

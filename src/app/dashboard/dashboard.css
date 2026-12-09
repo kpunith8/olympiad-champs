@@ -48,8 +48,7 @@
   text-underline-offset: 8px;
 }
 
-.dashboard-header nav a:hover,
-.dashboard-class-links a:hover {
+.dashboard-header nav a:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -220,11 +219,25 @@
 
 .dashboard-subject {
   background: #fffdf7;
-  border: 1px solid #09268d33;
   border-radius: 12px;
-  padding: 22px;
+  box-shadow: 0 4px 14px #09268d18;
 }
 
+.dashboard-subject:hover {
+  box-shadow: 0 6px 18px #09268d30;
+}
+
+.dashboard-subject-link {
+  display: block;
+  height: 100%;
+  padding: 16px 18px;
+  border-radius: inherit;
+  text-decoration: none;
+}
+.dashboard-subject-link:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
 .dashboard-subject-title {
   display: flex;
   align-items: center;
@@ -248,20 +261,6 @@
 .dashboard-journey h3 {
   font-size: 19px;
   margin: 0;
-}
-
-.dashboard-class-links {
-  display: flex;
-  gap: 18px;
-  margin-top: 24px;
-}
-
-.dashboard-class-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  min-height: 44px;
-  font-weight: 800;
 }
 
 .dashboard-journey-list {
@@ -288,6 +287,24 @@
 
 .dashboard-journey-list span {
   margin-left: auto;
+}
+
+.dashboard-journey-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-left: auto;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: var(--yellow);
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.dashboard-journey-action:hover {
+  box-shadow: 0 4px 14px #09268d25;
 }
 
 @media (max-width: 760px) {
