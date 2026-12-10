@@ -27,8 +27,8 @@ test("guests can learn, finish five questions and revisit their completion", asy
     await expect(page.getByText(/the answer is/i)).toBeVisible();
     if (index < 4)
       await expect(
-        page.getByRole("button", { name: /Next question/ }),
-      ).toContainText(`${index + 2} of 5`);
+        page.getByRole("button", { name: "Next question →" }),
+      ).toBeVisible();
     await page
       .getByRole("button", {
         name: index === 4 ? "Finish topic" : /Next question/,
@@ -123,7 +123,7 @@ test("correct answers reveal the working out and celebrate", async ({
   );
 });
 
-test("quiz is a separate view and learners can return to the lesson", async ({
+test("quiz is a separate view without a back-to-lesson control", async ({
   page,
 }) => {
   await page.goto("/learn/c1-maths-numbers");
@@ -134,15 +134,110 @@ test("quiz is a separate view and learners can return to the lesson", async ({
   await expect(
     page.getByRole("heading", { name: /quick quiz/i }),
   ).toBeVisible();
-  await page.getByRole("button", { name: "Show answer" }).click();
-  await page.getByRole("button", { name: /back to lesson/i }).click();
-  await expect(fact).toBeVisible();
   await expect(
-    page.getByRole("heading", { name: /quick quiz/i }),
-  ).not.toBeVisible();
+    page.getByRole("button", { name: /back to lesson/i }),
+  ).toHaveCount(0);
+});
+
+test("an interrupted quiz can be resumed in the same browser tab", async ({
+  page,
+}) => {
+  await page.goto("/learn/c1-maths-numbers");
   await page.getByRole("button", { name: /take a quiz/i }).click();
-  await expect(page.getByText(/the answer is/i)).toBeVisible();
+  await page.getByRole("button", { name: "Show answer" }).click();
+  await page.getByRole("button", { name: /next question/i }).click();
+  await page.getByRole("radio").first().check();
+  await page.reload();
   await expect(
-    page.getByRole("heading", { name: /let’s work it out/i }),
-  ).toBeFocused();
+    page.getByRole("button", { name: /resume quiz/i }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: /resume quiz/i }).click();
+  await expect(
+    page.getByRole("heading", { name: /question 2:/i }),
+  ).toBeVisible();
+  await expect(page.getByRole("radio").first()).toBeChecked();
+});
+
+test("quiz feedback survives reload and a completed quiz can be repeated", async ({
+  page,
+}) => {
+  await page.goto("/learn/c1-maths-numbers");
+  await page.getByRole("button", { name: /take a quiz/i }).click();
+  await page.getByRole("radio", { name: "24", exact: true }).check();
+  await page.getByRole("button", { name: "Check answer" }).click();
+  await page.reload();
+  await page.getByRole("button", { name: /resume quiz/i }).click();
+  await expect(page.locator(".learn-feedback")).toHaveAttribute(
+    "data-state",
+    "correct",
+  );
+  for (let i = 0; i < 4; i++) {
+    await page.getByRole("button", { name: /next question/i }).click();
+    await page.getByRole("button", { name: "Show answer" }).click();
+  }
+  await page.getByRole("button", { name: "Finish topic" }).click();
+  await page
+    .getByRole("link", { name: /all topics/i })
+    .last()
+    .click();
+  await page.getByRole("link", { name: /numbers and place value/i }).click();
+  await page.getByRole("button", { name: /take a quiz/i }).click();
+  await expect(
+    page.getByRole("heading", { name: /question 1:/i }),
+  ).toBeVisible();
+});
+
+test("an invalid saved quiz draft is ignored", async ({ page }) => {
+  await page.goto("/learn/c1-maths-numbers");
+  await page.evaluate(() =>
+    sessionStorage.setItem(
+      "learning-quiz-draft:v1:guest:c1-maths-numbers",
+      "{invalid",
+    ),
+  );
+  await page.reload();
+  await page.getByRole("button", { name: /take a quiz/i }).click();
+  await expect(
+    page.getByRole("heading", { name: /question 1:/i }),
+  ).toBeVisible();
+});
+
+test("completion explains when the tab draft could not be cleared", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    const originalRemove = Storage.prototype.removeItem;
+    Storage.prototype.removeItem = function (key: string) {
+      if (key.startsWith("learning-quiz-draft:v1:"))
+        throw new Error("unavailable");
+      originalRemove.call(this, key);
+    };
+  });
+  await page.goto("/learn/c1-maths-numbers");
+  await page.getByRole("button", { name: /take a quiz/i }).click();
+  for (let i = 0; i < 5; i++) {
+    await page.getByRole("button", { name: "Show answer" }).click();
+    await page
+      .getByRole("button", {
+        name: i === 4 ? "Finish topic" : /next question/i,
+      })
+      .click();
+  }
+  await expect(
+    page.getByText(/completion is saved, but this tab may not have cleared/i),
+  ).toBeVisible();
+});
+
+test("lesson ideas remain visible and readable on a narrow screen", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/learn/c1-maths-numbers");
+  await expect(page.getByText(/odd numbers leave one unpaired/i)).toBeVisible();
+  await expect(page.locator("main h1")).toHaveCount(1);
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= window.innerWidth,
+    ),
+  ).toBe(true);
 });

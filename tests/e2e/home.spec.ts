@@ -85,3 +85,22 @@ test("activity week uses India dates and fills days without checks", async () =>
   ]);
   expect(week.map(({ checks }) => checks)).toEqual([0, 0, 0, 0, 0, 0, 3]);
 });
+
+test("landing class and subject menus open the selected learning content", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByText("Classes", { exact: true }).click();
+  await page.getByRole("link", { name: "Class 2", exact: true }).click();
+  await expect(page).toHaveURL(/\/learn\?class=2/);
+  await expect(
+    page.getByRole("heading", { name: /class 2 · maths/i }),
+  ).toBeVisible();
+  await page.goto("/");
+  await page.getByText("Subjects", { exact: true }).click();
+  await page.getByRole("link", { name: "Science", exact: true }).click();
+  await expect(page).toHaveURL(/\/learn\?subject=science/);
+  await expect(
+    page.getByRole("heading", { name: /class 1 · science/i }),
+  ).toBeVisible();
+});

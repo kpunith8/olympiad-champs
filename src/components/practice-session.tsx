@@ -447,15 +447,17 @@ export function PracticeSession({
             response.selected === question.answer && (
               <Confetti key={celebration} />
             )}
-          <p className="practice-topic">{question.topic}</p>
-          {topicLessons[question.topic] && (
-            <Link
-              className="practice-learn-link"
-              href={`/learn/${topicLessons[question.topic]}`}
-            >
-              Learn this topic →
-            </Link>
-          )}
+          <div className="practice-topic-row">
+            <p className="practice-topic">{question.topic}</p>
+            {topicLessons[question.topic] && (
+              <Link
+                className="practice-learn-link"
+                href={`/learn/${topicLessons[question.topic]}`}
+              >
+                Learn this topic →
+              </Link>
+            )}
+          </div>
           <h1 id="question-title">{question.prompt}</h1>
           {question.image && (
             <Image
@@ -713,7 +715,7 @@ export function PracticeSession({
               setIndex(index + 1);
             }}
           >
-            Next question · {index + 2} of {orderedQuestions.length} →
+            Next question →
           </button>
         ) : (
           <button

@@ -50,7 +50,7 @@ test("class 1 practice offers feedback and a worked example", async ({
   ).toBeDisabled();
   await expect(
     page.getByRole("button", { name: "Next question" }),
-  ).toContainText("2 of 2");
+  ).not.toContainText("2 of 2");
   await page.getByRole("radio", { name: "12", exact: true }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("status")).toContainText("Not quite");
@@ -289,4 +289,29 @@ test("an interrupted preview resumes its question and checked answer in the same
   await expect(page.locator("#question-title")).toHaveText(prompt);
   await expect(page.getByRole("status")).toHaveText(feedback);
   await expect(page.getByRole("radio").first()).toBeChecked();
+});
+
+test("the lesson link aligns to the right of the practice topic on desktop and mobile", async ({
+  page,
+}) => {
+  for (const width of [1200, 390]) {
+    await page.setViewportSize({ width, height: 850 });
+    await page.goto("/practice/1");
+    await restoreQuestions(page, 1, "maths", ["c1-maths-01", "c1-maths-02"]);
+    await page.getByRole("button", { name: "Start practice" }).click();
+    const row = await page.locator(".practice-topic-row").boundingBox();
+    const link = page.getByRole("link", { name: /learn this topic/i });
+    const box = await link.boundingBox();
+    expect(row).not.toBeNull();
+    expect(box).not.toBeNull();
+    expect(Math.abs(row!.x + row!.width - (box!.x + box!.width))).toBeLessThan(
+      2,
+    );
+    expect(await link.getAttribute("href")).toMatch(/^\/learn\//);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
 });

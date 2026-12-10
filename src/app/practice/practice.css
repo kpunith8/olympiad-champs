@@ -389,9 +389,17 @@
   margin-top: 12px;
 }
 
+.practice-topic-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
 .practice-learn-link {
-  display: inline-block;
-  margin: 0 0 16px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: auto;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 4px;

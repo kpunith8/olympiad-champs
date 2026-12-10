@@ -44,11 +44,17 @@ export default async function Home() {
               Classes <ChevronDown size={16} />
             </summary>
             <div className="dropdown">
-              {classes.map((item) => (
-                <a href="#availability" key={item}>
-                  Class {item}
-                </a>
-              ))}
+              {classes.map((item) =>
+                item <= 3 ? (
+                  <Link href={`/learn?class=${item}`} key={item}>
+                    Class {item}
+                  </Link>
+                ) : (
+                  <a href="#availability" key={item}>
+                    Class {item} · coming soon
+                  </a>
+                ),
+              )}
             </div>
           </details>
           <details className="nav-menu">
@@ -56,9 +62,9 @@ export default async function Home() {
               Subjects <ChevronDown size={16} />
             </summary>
             <div className="dropdown">
-              <a href="#subjects">Maths</a>
-              <a href="#subjects">Science</a>
-              <a href="#subjects">English</a>
+              <Link href="/learn?subject=maths">Maths</Link>
+              <Link href="/learn?subject=science">Science</Link>
+              <Link href="/learn?subject=english">English</Link>
             </div>
           </details>
           <a href="#how-it-works">How It Works</a>

@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import ReactMarkdown, { type Components } from "react-markdown";
+import { LessonMarkdown } from "@/components/lesson-markdown";
+import "katex/dist/katex.min.css";
 import { LearningDiagram } from "@/components/learning-diagram";
 import { LearningExperience } from "@/components/learning-experience";
-import { splitLessonFact } from "@/lib/learning-lesson";
+import { splitLessonFact, splitLessonReading } from "@/lib/learning-lesson";
 import { findTopic } from "@/lib/learning-content";
 import { quizBank } from "@/lib/learning-quizzes";
 import { readLesson } from "@/server/learning/lesson-file";
@@ -13,22 +14,6 @@ import "../../practice/practice.css";
 import "../learning.css";
 
 export const dynamic = "force-dynamic";
-
-const externalLink = /^https?:\/\//;
-const markdownComponents: Components = {
-  a({ href, children, ...rest }) {
-    const external = typeof href === "string" && externalLink.test(href);
-    return (
-      <a
-        href={href}
-        {...rest}
-        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-      >
-        {children}
-      </a>
-    );
-  },
-};
 
 export async function generateMetadata({
   params,
@@ -58,6 +43,7 @@ export default async function LessonPage({
   if (viewer.signedIn && viewer.selectedClass !== topic.classNumber)
     redirect("/learn");
   const { lessonBody, fact } = splitLessonFact(await lessonPromise);
+  const { opening, more } = splitLessonReading(lessonBody);
   const back = `/learn?class=${topic.classNumber}&subject=${topic.subject}`;
   return (
     <main className="learn-main">
@@ -81,22 +67,24 @@ export default async function LessonPage({
         topicId={topic.id}
         questions={quizBank[topic.id]}
         signedIn={viewer.signedIn}
+        learnerId={viewer.signedIn ? viewer.owner : null}
         backHref={back}
       >
         <article className="learn-lesson">
           <LearningDiagram id={topic.id} />
-          <ReactMarkdown components={markdownComponents} skipHtml>
-            {lessonBody}
-          </ReactMarkdown>
+          <LessonMarkdown content={opening} />
+          {more && (
+            <section className="learn-more-ideas" aria-label="More ideas">
+              <LessonMarkdown content={more} />
+            </section>
+          )}
         </article>
         {fact && (
           <aside className="learn-fact" aria-labelledby="learn-fact-title">
             <h2 id="learn-fact-title">
               <span aria-hidden="true">💡</span> Did you know?
             </h2>
-            <ReactMarkdown components={markdownComponents} skipHtml>
-              {fact}
-            </ReactMarkdown>
+            <LessonMarkdown content={fact} />
           </aside>
         )}
       </LearningExperience>
