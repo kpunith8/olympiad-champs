@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { getKindeServerSession } from "@kinde-oss/kinde-auth-nextjs/server";
 import { getClass } from "@/server/learning/profile";
+import { topics } from "@/lib/learning-content";
 import { PracticeSession } from "@/components/practice-session";
 import { DashboardHeader } from "@/components/dashboard-header";
 import {
@@ -26,32 +27,41 @@ export default async function PracticePage({
   const { class: selectedClass } = await params;
   let signedIn = false;
   let learnerId: string | null = null;
+
   if (
     process.env.KINDE_CLIENT_ID &&
     process.env.KINDE_CLIENT_SECRET &&
     process.env.KINDE_ISSUER_URL
   ) {
     const auth = getKindeServerSession();
+
     if (await auth.isAuthenticated()) {
       const user = await auth.getUser();
+
       if (!user?.id) redirect("/api/auth/login");
       signedIn = true;
       learnerId = user.id;
       let learnerClass: number | null;
+
       try {
         learnerClass = await getClass(user.id);
       } catch {
         redirect("/dashboard");
       }
+
       if (!learnerClass) redirect("/settings");
       if (String(learnerClass) !== selectedClass) redirect("/dashboard");
     }
   }
+
   if (selectedClass !== "1" && selectedClass !== "2" && selectedClass !== "3")
     notFound();
   const subject = (await searchParams).subject ?? "maths";
+
   if (!subjects.includes(subject as Subject)) notFound();
   const selectedSubject = subject as Subject;
+  const questions = await loadPracticeQuestions(selectedClass, selectedSubject);
+  const sessionTopics = new Set(questions.map((item) => item.topic));
 
   return (
     <>
@@ -73,12 +83,22 @@ export default async function PracticePage({
           key={`${selectedClass}-${selectedSubject}`}
           selectedClass={selectedClass}
           subject={selectedSubject}
-          questions={await loadPracticeQuestions(
-            selectedClass,
-            selectedSubject,
-          )}
+          questions={questions}
           signedIn={signedIn}
           learnerId={learnerId}
+          topicLessons={Object.fromEntries(
+            topics
+              .filter(
+                (topic) =>
+                  topic.classNumber === Number(selectedClass) &&
+                  topic.subject === selectedSubject,
+              )
+              .flatMap((topic) =>
+                topic.practiceTopics
+                  .filter((label) => sessionTopics.has(label))
+                  .map((label) => [label, topic.id]),
+              ),
+          )}
         />
       </main>
     </>

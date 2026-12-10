@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { goto } from "./goto";
 
 test("signed-in visitors land on the dashboard and cannot navigate to home", async ({
   page,
@@ -11,7 +12,7 @@ test("signed-in visitors land on the dashboard and cannot navigate to home", asy
       url: "http://127.0.0.1:3101",
     },
   ]);
-  await page.goto("/");
+  await goto(page, "/");
   await expect(page).toHaveURL(/\/dashboard$/);
   await expect(
     page
@@ -42,7 +43,7 @@ test("signed-in visitors land on the dashboard and cannot navigate to home", asy
 test("guests stay on the landing page with sign-in and sign-up", async ({
   page,
 }) => {
-  await page.goto("/");
+  await goto(page, "/");
   await expect(page).toHaveURL("http://127.0.0.1:3101/");
   await expect(page.getByRole("link", { name: "Log In" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Sign Up" })).toBeVisible();
@@ -59,7 +60,7 @@ test("logout from settings returns to the landing page", async ({
       url: "http://127.0.0.1:3101",
     },
   ]);
-  await page.goto("/settings");
+  await goto(page, "/settings");
   await expect(
     page.getByRole("link", { name: "Olympiad Champs dashboard", exact: true }),
   ).toHaveAttribute("href", "/dashboard");
@@ -83,8 +84,9 @@ test("signed-in pages share navigation and show the selected page", async ({
       url: "http://127.0.0.1:3101",
     },
   ]);
-  await page.goto("/settings");
+  await goto(page, "/settings");
   const nav = page.getByRole("navigation", { name: "Dashboard navigation" });
+
   for (const label of ["Dashboard", "Practice", "Learning & tests", "Settings"])
     await expect(
       nav.getByRole("link", { name: label, exact: true }),
@@ -94,6 +96,7 @@ test("signed-in pages share navigation and show the selected page", async ({
     "page",
   );
   const picker = page.getByRole("combobox", { name: "Your class" });
+
   expect((await picker.boundingBox())?.width).toBeLessThanOrEqual(240);
   await nav.getByRole("link", { name: "Practice", exact: true }).click();
   await expect(page).toHaveURL(/\/dashboard\/practice$/);
@@ -107,11 +110,30 @@ test("signed-in pages share navigation and show the selected page", async ({
     page.getByRole("link", { name: "Practice Maths" }),
   ).toHaveAttribute("href", "/practice/1?subject=maths");
   await nav.getByRole("link", { name: "Learning & tests" }).click();
-  await expect(page).toHaveURL(/\/dashboard\/learning$/);
+  await expect(page).toHaveURL(/\/learn$/);
   await expect(
     nav.getByRole("link", { name: "Learning & tests" }),
   ).toHaveAttribute("aria-current", "page");
   await expect(
-    page.getByRole("heading", { name: "Your learning journey" }),
+    page.getByRole("heading", { name: "Let’s learn something new" }),
   ).toBeVisible();
+});
+
+test("the whole practice subject card opens practice", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    {
+      name: "fixture-session",
+      value: "signed-in",
+      url: "http://127.0.0.1:3101",
+    },
+  ]);
+  await goto(page, "/dashboard/practice");
+  const card = page.getByRole("link", { name: "Practice Maths" });
+
+  await expect(card).toHaveCSS("text-decoration-line", "none");
+  await card.click({ position: { x: 10, y: 10 } });
+  await expect(page).toHaveURL(/\/practice\/1\?subject=maths/);
 });

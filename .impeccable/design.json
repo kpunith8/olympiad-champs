@@ -1,23 +1,65 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-21T00:00:00+05:30",
+  "generatedAt": "2026-12-09T18:24:14+05:30",
   "title": "Design System: Olympiad Champs",
   "extensions": {
     "breakpoints": [
-      { "name": "mobile", "value": "760px" },
-      { "name": "stacked", "value": "1100px" }
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "compact",
+        "value": "600px"
+      },
+      {
+        "name": "stacked",
+        "value": "1100px"
+      }
     ],
     "shadows": [
-      { "name": "puzzle", "value": "0 8px 20px #c6366e20", "purpose": "Separate the sample from the illustration." }
+      {
+        "name": "puzzle",
+        "value": "0 8px 20px #c6366e20",
+        "purpose": "Separate the landing sample from the illustration."
+      },
+      {
+        "name": "topic-card",
+        "value": "0 4px 14px #09268d18",
+        "purpose": "Gently lift selectable learning topics."
+      }
+    ],
+    "motion": [
+      {
+        "name": "confetti",
+        "value": "1.2s ease-out",
+        "purpose": "Celebrate a correct answer; suppressed for reduced motion."
+      }
     ]
   },
-  "components": [],
+  "components": [
+    {
+      "name": "Learning topic card",
+      "kind": "card",
+      "description": "A single linked topic with a recognisable visual and completion state.",
+      "html": "<a class=\"topic\" href=\"#\"><span aria-hidden=\"true\">🌱</span><span><strong>Plants and living things</strong><br>Explore the idea, then try five questions.</span></a>",
+      "css": ".topic { display:flex; align-items:center; gap:16px; padding:20px; background:#fffdf7; color:#09268d; border-radius:12px; box-shadow:0 4px 14px #09268d18; font:16px/1.5 sans-serif; text-decoration:none; } .topic span:nth-child(2) { flex:1; } .topic strong { font-size:21px; } .topic:focus-visible { outline:3px solid #09268d; outline-offset:3px; }"
+    }
+  ],
   "narrative": {
     "northStar": "The Idea Press",
-    "overview": "A bright, print-inspired learning experience with clear working controls.",
-    "keyCharacteristics": ["Cobalt and warm paper", "Coral and yellow accents", "Accessible examples"],
+    "overview": "A bright, print-inspired learning experience. Clear working controls, warm surfaces and accessible explanations support children exploring ideas.",
+    "keyCharacteristics": [
+      "Cobalt and warm paper",
+      "Pink and yellow accents",
+      "Legible, accessible learning and practice"
+    ],
     "rules": [],
-    "dos": ["Keep diagrams and answer controls understandable."],
-    "donts": ["Do not present planned features as already available."]
+    "dos": [
+      "Keep diagrams and answer controls understandable."
+    ],
+    "donts": [
+      "Do not present planned features as already available."
+    ]
   }
 }

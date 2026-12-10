@@ -5,11 +5,13 @@ export async function getClass(owner: string): Promise<number | null> {
   const sql = database();
   const rows =
     await sql`SELECT class_number FROM learner_profiles WHERE kinde_subject = ${owner}`;
+
   return rows.length ? Number(rows[0].class_number) : null;
 }
 
 export async function setClass(owner: string, selectedClass: number) {
   const sql = database();
+
   await sql`INSERT INTO learner_profiles (kinde_subject, class_number) VALUES (${owner}, ${selectedClass})
     ON CONFLICT (kinde_subject) DO UPDATE SET class_number = EXCLUDED.class_number, updated_at = now()`;
 }
@@ -27,6 +29,7 @@ export async function getActivity(owner: string, selectedClass: number) {
       AND checked_at >= (((CURRENT_TIMESTAMP AT TIME ZONE 'Asia/Kolkata')::date - 6)::timestamp AT TIME ZONE 'Asia/Kolkata')
     GROUP BY 1 ORDER BY 1`,
   ]);
+
   return {
     totals: {
       attempted: Number(totals[0].attempted),

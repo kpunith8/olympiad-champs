@@ -26,7 +26,9 @@ export default async function Home() {
   const signedIn = configured
     ? await getKindeServerSession().isAuthenticated()
     : false;
+
   if (signedIn) redirect("/dashboard");
+
   return (
     <>
       <header className="site-header">
@@ -44,11 +46,17 @@ export default async function Home() {
               Classes <ChevronDown size={16} />
             </summary>
             <div className="dropdown">
-              {classes.map((item) => (
-                <a href="#availability" key={item}>
-                  Class {item}
-                </a>
-              ))}
+              {classes.map((item) =>
+                item <= 3 ? (
+                  <Link href={`/learn?class=${item}`} key={item}>
+                    Class {item}
+                  </Link>
+                ) : (
+                  <a href="#availability" key={item}>
+                    Class {item} · coming soon
+                  </a>
+                ),
+              )}
             </div>
           </details>
           <details className="nav-menu">
@@ -56,9 +64,9 @@ export default async function Home() {
               Subjects <ChevronDown size={16} />
             </summary>
             <div className="dropdown">
-              <a href="#subjects">Maths</a>
-              <a href="#subjects">Science</a>
-              <a href="#subjects">English</a>
+              <Link href="/learn?subject=maths">Maths</Link>
+              <Link href="/learn?subject=science">Science</Link>
+              <Link href="/learn?subject=english">English</Link>
             </div>
           </details>
           <a href="#how-it-works">How It Works</a>
@@ -78,7 +86,7 @@ export default async function Home() {
               <Link href="/practice/3?subject=english">Class 3 English</Link>
             </div>
           </details>
-          <a href="#availability">Resources</a>
+          <Link href="/learn">Learn</Link>
           <a href="#for-families">For Parents</a>
         </nav>
         <div className="header-actions">
@@ -218,8 +226,8 @@ export default async function Home() {
         <section className="availability" id="availability">
           <h2>More to explore, coming soon.</h2>
           <p>
-            Class 1 to 3 practice is available as a preview. Learning, tests and
-            saved progress are being built.
+            Class 1 to 3 lessons and practice are available. Sample tests are
+            being built.
           </p>
         </section>
       </main>

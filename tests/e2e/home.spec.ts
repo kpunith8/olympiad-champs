@@ -19,6 +19,7 @@ test("visitors can explore the sample and navigate the page", async ({
     page.getByRole("img", { name: /a grid with three rows/i }),
   ).toBeVisible();
   const check = page.getByRole("button", { name: "Check answer" });
+
   await expect(check).toBeDisabled();
   await page.getByRole("radio", { name: "Triangle" }).check();
   await check.click();
@@ -53,6 +54,7 @@ test("landing content remains centered on a wide screen", async ({ page }) => {
   await page.setViewportSize({ width: 1920, height: 1080 });
   await page.goto("/");
   const main = await page.locator("main.landing-page").boundingBox();
+
   expect(main).not.toBeNull();
   expect(main!.width).toBeLessThanOrEqual(1200);
   expect(Math.abs(main!.x - (1920 - main!.width) / 2)).toBeLessThan(1);
@@ -74,6 +76,7 @@ test("activity week uses India dates and fills days without checks", async () =>
     [{ day: "2026-12-02", checks: 3 }],
     new Date("2026-12-01T20:00:00Z"),
   );
+
   expect(week.map(({ day }) => day)).toEqual([
     "2026-11-26",
     "2026-11-27",
@@ -84,4 +87,23 @@ test("activity week uses India dates and fills days without checks", async () =>
     "2026-12-02",
   ]);
   expect(week.map(({ checks }) => checks)).toEqual([0, 0, 0, 0, 0, 0, 3]);
+});
+
+test("landing class and subject menus open the selected learning content", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByText("Classes", { exact: true }).click();
+  await page.getByRole("link", { name: "Class 2", exact: true }).click();
+  await expect(page).toHaveURL(/\/learn\?class=2/);
+  await expect(
+    page.getByRole("heading", { name: /class 2 · maths/i }),
+  ).toBeVisible();
+  await page.goto("/");
+  await page.getByText("Subjects", { exact: true }).click();
+  await page.getByRole("link", { name: "Science", exact: true }).click();
+  await expect(page).toHaveURL(/\/learn\?subject=science/);
+  await expect(
+    page.getByRole("heading", { name: /class 1 · science/i }),
+  ).toBeVisible();
 });

@@ -1,0 +1,360 @@
+[
+  {
+    "id": "c1-maths-numbers",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Numbers and place value",
+    "practiceTopics": [
+      "Comparison",
+      "Number sense",
+      "Place value",
+      "Ordering",
+      "Number comparison",
+      "Number ordering",
+      "Expanded form",
+      "Odd and even",
+      "Skip counting",
+      "Estimate",
+      "Picture counting",
+      "Picture comparison"
+    ],
+    "lesson": "c1-maths-numbers.md"
+  },
+  {
+    "id": "c1-maths-add-subtract",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Adding and subtracting",
+    "practiceTopics": [
+      "Addition",
+      "Subtraction",
+      "Missing addend",
+      "Number bonds",
+      "Compare differences",
+      "Multi-step problem",
+      "Everyday mathematics"
+    ],
+    "lesson": "c1-maths-add-subtract.md"
+  },
+  {
+    "id": "c1-maths-groups-fractions",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Groups and fractions",
+    "practiceTopics": [
+      "Equal groups",
+      "Multiplication",
+      "Division",
+      "Fractions of a set",
+      "Fractions"
+    ],
+    "lesson": "c1-maths-groups-fractions.md"
+  },
+  {
+    "id": "c1-maths-shapes",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Shapes and position",
+    "practiceTopics": [
+      "Shapes",
+      "Shapes and solids",
+      "Shape properties",
+      "Solid shapes",
+      "Symmetry",
+      "Geometry",
+      "Position",
+      "Direction turns",
+      "Logical reasoning: position"
+    ],
+    "lesson": "c1-maths-shapes.md"
+  },
+  {
+    "id": "c1-maths-patterns",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Patterns and reasoning",
+    "practiceTopics": [
+      "Number patterns",
+      "Logical reasoning: shape pattern",
+      "Logical reasoning: odd one out",
+      "Logical reasoning: letter pattern",
+      "Logical reasoning: analogy",
+      "Shape patterns",
+      "Number sequence",
+      "Number analogy",
+      "Letter sequence",
+      "Alphabet code",
+      "Ranking",
+      "Relationship",
+      "Combinations",
+      "Logical deduction",
+      "Shape sequence",
+      "Logical reasoning: figures"
+    ],
+    "lesson": "c1-maths-patterns.md"
+  },
+  {
+    "id": "c1-maths-measure",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Measuring, time and money",
+    "practiceTopics": [
+      "Time",
+      "Money",
+      "Length",
+      "Money total",
+      "Money change",
+      "Measurement units",
+      "Calendar",
+      "Elapsed time",
+      "Days of week"
+    ],
+    "lesson": "c1-maths-measure.md"
+  },
+  {
+    "id": "c1-maths-data",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Pictures and data",
+    "practiceTopics": [
+      "Data table",
+      "Picture graph"
+    ],
+    "lesson": "c1-maths-data.md"
+  },
+  {
+    "id": "c2-maths-numbers",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Numbers and place value",
+    "practiceTopics": [
+      "Number sense",
+      "Place value",
+      "Ordering",
+      "Number comparison",
+      "Number ordering",
+      "Expanded form",
+      "Odd and even",
+      "Skip counting",
+      "Estimate",
+      "Picture counting",
+      "Picture comparison"
+    ],
+    "lesson": "c2-maths-numbers.md"
+  },
+  {
+    "id": "c2-maths-add-subtract",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Adding and subtracting",
+    "practiceTopics": [
+      "Addition",
+      "Subtraction",
+      "Missing addend",
+      "Number bonds",
+      "Compare differences",
+      "Multi-step problem",
+      "Everyday mathematics"
+    ],
+    "lesson": "c2-maths-add-subtract.md"
+  },
+  {
+    "id": "c2-maths-groups-fractions",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Groups and fractions",
+    "practiceTopics": [
+      "Equal groups",
+      "Grouping",
+      "Multiplication",
+      "Division",
+      "Fractions of a set",
+      "Fractions"
+    ],
+    "lesson": "c2-maths-groups-fractions.md"
+  },
+  {
+    "id": "c2-maths-shapes",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Shapes and position",
+    "practiceTopics": [
+      "Shapes",
+      "Shape properties",
+      "Solid shapes",
+      "Symmetry",
+      "Geometry",
+      "Direction turns"
+    ],
+    "lesson": "c2-maths-shapes.md"
+  },
+  {
+    "id": "c2-maths-patterns",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Patterns and reasoning",
+    "practiceTopics": [
+      "Number patterns",
+      "Logical reasoning: odd one out",
+      "Number sequence",
+      "Number analogy",
+      "Letter sequence",
+      "Alphabet code",
+      "Ranking",
+      "Relationship",
+      "Combinations",
+      "Logical deduction",
+      "Shape sequence",
+      "Logical reasoning: figures",
+      "Logical reasoning: number pattern",
+      "Logical reasoning: coding",
+      "Logical reasoning: ranking",
+      "Logical reasoning: shape analogy"
+    ],
+    "lesson": "c2-maths-patterns.md"
+  },
+  {
+    "id": "c2-maths-measure",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Measuring, time and money",
+    "practiceTopics": [
+      "Time",
+      "Money",
+      "Length",
+      "Money total",
+      "Money change",
+      "Measurement units",
+      "Calendar",
+      "Elapsed time",
+      "Days of week",
+      "Measurement: length",
+      "Measurement: capacity"
+    ],
+    "lesson": "c2-maths-measure.md"
+  },
+  {
+    "id": "c2-maths-data",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Pictures and data",
+    "practiceTopics": [
+      "Data table",
+      "Picture graph",
+      "Pictographs"
+    ],
+    "lesson": "c2-maths-data.md"
+  },
+  {
+    "id": "c3-maths-numbers",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Numbers and place value",
+    "practiceTopics": [
+      "Place value",
+      "Ordering",
+      "Number comparison",
+      "Number ordering",
+      "Expanded form",
+      "Odd and even",
+      "Skip counting",
+      "Estimate",
+      "Picture counting",
+      "Picture comparison"
+    ],
+    "lesson": "c3-maths-numbers.md"
+  },
+  {
+    "id": "c3-maths-add-subtract",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Adding and subtracting",
+    "practiceTopics": [
+      "Addition",
+      "Subtraction",
+      "Missing addend",
+      "Number bonds",
+      "Compare differences",
+      "Multi-step problem"
+    ],
+    "lesson": "c3-maths-add-subtract.md"
+  },
+  {
+    "id": "c3-maths-groups-fractions",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Groups and fractions",
+    "practiceTopics": [
+      "Equal groups",
+      "Multiplication",
+      "Division",
+      "Fractions of a set",
+      "Fractions"
+    ],
+    "lesson": "c3-maths-groups-fractions.md"
+  },
+  {
+    "id": "c3-maths-shapes",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Shapes and position",
+    "practiceTopics": [
+      "Shape properties",
+      "Solid shapes",
+      "Symmetry",
+      "Geometry",
+      "Direction",
+      "Direction turns"
+    ],
+    "lesson": "c3-maths-shapes.md"
+  },
+  {
+    "id": "c3-maths-patterns",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Patterns and reasoning",
+    "practiceTopics": [
+      "Number patterns",
+      "Number sequence",
+      "Number analogy",
+      "Letter sequence",
+      "Alphabet code",
+      "Ranking",
+      "Relationship",
+      "Combinations",
+      "Logical deduction",
+      "Shape sequence",
+      "Logical reasoning: figures",
+      "Coding"
+    ],
+    "lesson": "c3-maths-patterns.md"
+  },
+  {
+    "id": "c3-maths-measure",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Measuring, time and money",
+    "practiceTopics": [
+      "Time",
+      "Length",
+      "Money total",
+      "Money change",
+      "Measurement units",
+      "Calendar",
+      "Elapsed time",
+      "Days of week"
+    ],
+    "lesson": "c3-maths-measure.md"
+  },
+  {
+    "id": "c3-maths-data",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Pictures and data",
+    "practiceTopics": [
+      "Data table",
+      "Picture graph"
+    ],
+    "lesson": "c3-maths-data.md"
+  }
+]

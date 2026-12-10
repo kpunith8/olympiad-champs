@@ -4,6 +4,7 @@ export function ActivityChart({ days }: { days: ActivityDay[] }) {
   const week = activityWeek(days);
   const max = Math.max(...week.map((day) => day.checks), 1);
   const total = week.reduce((sum, day) => sum + day.checks, 0);
+
   return (
     <div className="dashboard-activity">
       <div className="activity-heading">

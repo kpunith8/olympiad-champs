@@ -1,0 +1,273 @@
+[
+  {
+    "id": "c1-science-plants",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Plants and living things",
+    "practiceTopics": [
+      "Plants",
+      "Living things",
+      "Needs",
+      "Plant observation",
+      "Plant Seed Dispersal",
+      "Plant Needs Light"
+    ],
+    "lesson": "c1-science-plants.md"
+  },
+  {
+    "id": "c1-science-animals",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Animals and their homes",
+    "practiceTopics": [
+      "Animals",
+      "Animal Body Covering",
+      "animal-movement",
+      "animal-young"
+    ],
+    "lesson": "c1-science-animals.md"
+  },
+  {
+    "id": "c1-science-body",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Our body, food and safety",
+    "practiceTopics": [
+      "Body",
+      "Good habits",
+      "Safety",
+      "Senses",
+      "Food",
+      "Hygiene",
+      "Sense Touch",
+      "Food Variety",
+      "Safety Electrical",
+      "Body Lungs",
+      "safety-fire"
+    ],
+    "lesson": "c1-science-body.md"
+  },
+  {
+    "id": "c1-science-earth",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Water, weather and the sky",
+    "practiceTopics": [
+      "Water",
+      "Weather",
+      "Sky",
+      "Day and night",
+      "Weather observation",
+      "Water observation",
+      "Water Use",
+      "sky-weather"
+    ],
+    "lesson": "c1-science-earth.md"
+  },
+  {
+    "id": "c1-science-materials",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Materials and caring for Earth",
+    "practiceTopics": [
+      "Materials",
+      "Materials Flexibility",
+      "Materials Absorbency",
+      "Waste Segregation"
+    ],
+    "lesson": "c1-science-materials.md"
+  },
+  {
+    "id": "c1-science-forces",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Light, sound and looking closely",
+    "practiceTopics": [
+      "Sound Loudness",
+      "Logical reasoning: figures"
+    ],
+    "lesson": "c1-science-forces.md"
+  },
+  {
+    "id": "c2-science-plants",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Plants and living things",
+    "practiceTopics": [
+      "Plants",
+      "Plant observation",
+      "Plant Seed Dispersal",
+      "Plant Needs Light"
+    ],
+    "lesson": "c2-science-plants.md"
+  },
+  {
+    "id": "c2-science-animals",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Animals and their homes",
+    "practiceTopics": [
+      "Animals",
+      "Habitats",
+      "Animal Body Covering"
+    ],
+    "lesson": "c2-science-animals.md"
+  },
+  {
+    "id": "c2-science-body",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Our body, food and safety",
+    "practiceTopics": [
+      "Body",
+      "Safety",
+      "Food",
+      "Sense Touch",
+      "Food Variety",
+      "Safety Electrical",
+      "Body Lungs",
+      "Teeth"
+    ],
+    "lesson": "c2-science-body.md"
+  },
+  {
+    "id": "c2-science-earth",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Water, weather and the sky",
+    "practiceTopics": [
+      "Water",
+      "Weather",
+      "Weather observation",
+      "Water observation",
+      "Water Use",
+      "Earth and sky",
+      "Time and sky",
+      "Earth"
+    ],
+    "lesson": "c2-science-earth.md"
+  },
+  {
+    "id": "c2-science-materials",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Materials and caring for Earth",
+    "practiceTopics": [
+      "Materials",
+      "Materials Flexibility",
+      "Materials Absorbency",
+      "Waste Segregation",
+      "Environment"
+    ],
+    "lesson": "c2-science-materials.md"
+  },
+  {
+    "id": "c2-science-forces",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Light, sound and looking closely",
+    "practiceTopics": [
+      "Sound Loudness",
+      "Force",
+      "Light",
+      "Forces",
+      "Sound",
+      "Shadows",
+      "Energy",
+      "Measurement",
+      "Logical reasoning: figures"
+    ],
+    "lesson": "c2-science-forces.md"
+  },
+  {
+    "id": "c3-science-plants",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Plants and living things",
+    "practiceTopics": [
+      "Plants",
+      "Living things",
+      "Plant observation",
+      "Plant Seed Dispersal",
+      "Plant Needs Light"
+    ],
+    "lesson": "c3-science-plants.md"
+  },
+  {
+    "id": "c3-science-animals",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Animals and their homes",
+    "practiceTopics": [
+      "Animals",
+      "Habitats",
+      "Animal Body Covering"
+    ],
+    "lesson": "c3-science-animals.md"
+  },
+  {
+    "id": "c3-science-body",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Our body, food and safety",
+    "practiceTopics": [
+      "Body",
+      "Safety",
+      "Senses",
+      "Food",
+      "Hygiene",
+      "Sense Touch",
+      "Food Variety",
+      "Safety Electrical",
+      "Body Lungs",
+      "Teeth"
+    ],
+    "lesson": "c3-science-body.md"
+  },
+  {
+    "id": "c3-science-earth",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Water, weather and the sky",
+    "practiceTopics": [
+      "Water",
+      "Weather",
+      "Day and night",
+      "Weather observation",
+      "Water observation",
+      "Water Use",
+      "Earth"
+    ],
+    "lesson": "c3-science-earth.md"
+  },
+  {
+    "id": "c3-science-materials",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Materials and caring for Earth",
+    "practiceTopics": [
+      "Materials",
+      "Materials Flexibility",
+      "Materials Absorbency",
+      "Waste Segregation",
+      "Environment"
+    ],
+    "lesson": "c3-science-materials.md"
+  },
+  {
+    "id": "c3-science-forces",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Light, sound and looking closely",
+    "practiceTopics": [
+      "Sound Loudness",
+      "Forces",
+      "Sound",
+      "Shadows",
+      "Energy",
+      "Measurement",
+      "Logical reasoning: figures"
+    ],
+    "lesson": "c3-science-forces.md"
+  }
+]

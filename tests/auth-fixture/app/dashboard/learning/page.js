@@ -1,1 +1,1 @@
-export { default, dynamic } from "../../../../../src/app/dashboard/learning/page";
+export { default } from "../../../../../src/app/dashboard/learning/page";

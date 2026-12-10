@@ -29,8 +29,11 @@ export type PracticeQuestion = {
 };
 
 export const subjects = ["maths", "science", "english"] as const;
+
 export type Subject = (typeof subjects)[number];
+
 export type PracticeClass = "1" | "2" | "3";
+
 const questionLoaders: Record<
   PracticeClass,
   Record<Subject, () => Promise<{ default: { questions: PracticeQuestion[] } }>>

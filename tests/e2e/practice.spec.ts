@@ -42,12 +42,22 @@ test("class 1 practice offers feedback and a worked example", async ({
   await restoreQuestions(page, 1, "maths", ["c1-maths-01", "c1-maths-02"]);
   await page.getByRole("button", { name: "Start practice" }).click();
   await expect(page.getByText(/8 red counters/i)).toBeVisible();
+  await expect(page.locator(".practice-progress")).toContainText(
+    "Question 1 of 2",
+  );
   await expect(
     page.getByRole("button", { name: "Next question" }),
   ).toBeDisabled();
+  await expect(
+    page.getByRole("button", { name: "Next question" }),
+  ).not.toContainText("2 of 2");
   await page.getByRole("radio", { name: "12", exact: true }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByRole("status")).toContainText("Not quite");
+  await expect(page.locator(".practice-feedback")).toHaveAttribute(
+    "data-state",
+    "try",
+  );
   await expect(
     page.getByRole("radio", { name: "12", exact: true }).locator(".."),
   ).toHaveClass(/incorrect/);
@@ -134,6 +144,7 @@ test("a new session displays a visible picture with an accessible description", 
   await page.goto("/practice/3");
   await page.getByRole("button", { name: "Start practice" }).click();
   const picture = page.locator(".practice-question img");
+
   await expect(picture).toBeVisible();
   await expect(picture).toHaveAttribute("alt", /.+/);
   expect(
@@ -172,15 +183,18 @@ test("solution unlocks navigation and the last question must be opened before fi
 }) => {
   await page.goto("/practice/1");
   await page.getByRole("button", { name: "Start practice" }).click();
+
   for (let i = 1; i <= 35; i++) {
     const next = page.getByRole("button", {
       name: i === 35 ? "Finish practice" : "Next question",
     });
+
     await expect(next).toBeDisabled();
     await page.getByRole("button", { name: "Show solution" }).click();
     await expect(next).toBeEnabled();
     if (i < 35) await next.click();
   }
+
   await page.getByRole("button", { name: "Finish practice" }).click();
   await expect(
     page.getByRole("heading", { name: "Practice complete!" }),
@@ -194,10 +208,12 @@ test("Class 2 visual analogy has accessible choices and a worked solution", asyn
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/practice/2");
   await page.getByRole("button", { name: "Start practice" }).click();
+
   for (let i = 0; i < 2; i++) {
     await page.getByRole("button", { name: "Show solution" }).click();
     await page.getByRole("button", { name: "Next question" }).click();
   }
+
   await expect(
     page.getByRole("heading", { name: /same change to the triangle/i }),
   ).toBeVisible();
@@ -222,6 +238,7 @@ test("each session shuffles its order while keeping the visual example near the 
   page,
 }) => {
   const questionOrders: string[][] = [];
+
   for (const random of [0, 0.999999]) {
     await page.goto("/practice/2");
     await page.evaluate((value) => {
@@ -241,11 +258,13 @@ test("each session shuffles its order while keeping the visual example near the 
         const draft = JSON.parse(
           sessionStorage.getItem("practice-draft:v1:guest:2:maths")!,
         );
+
         return draft.order.map((item: { id: string }) => item.id);
       }),
     );
     await page.getByRole("button", { name: "Show solution" }).click();
     await page.getByRole("button", { name: "Next question" }).click();
+
     if (
       !(await page
         .getByRole("heading", { name: /same change to the triangle/i })
@@ -254,10 +273,12 @@ test("each session shuffles its order while keeping the visual example near the 
       await page.getByRole("button", { name: "Show solution" }).click();
       await page.getByRole("button", { name: "Next question" }).click();
     }
+
     await expect(
       page.getByRole("heading", { name: /same change to the triangle/i }),
     ).toBeVisible();
   }
+
   expect(questionOrders[0]).toHaveLength(35);
   expect(questionOrders[1]).toHaveLength(35);
   expect(questionOrders[0]).not.toEqual(questionOrders[1]);
@@ -271,12 +292,40 @@ test("an interrupted preview resumes its question and checked answer in the same
   await page.getByRole("button", { name: "Show solution" }).click();
   await page.getByRole("button", { name: "Next question" }).click();
   const prompt = await page.locator("#question-title").innerText();
+
   await page.getByRole("radio").first().check();
   await page.getByRole("button", { name: "Check answer" }).click();
   const feedback = await page.getByRole("status").innerText();
+
   await page.reload();
   await page.getByRole("button", { name: "Start practice" }).click();
   await expect(page.locator("#question-title")).toHaveText(prompt);
   await expect(page.getByRole("status")).toHaveText(feedback);
   await expect(page.getByRole("radio").first()).toBeChecked();
+});
+
+test("the lesson link aligns to the right of the practice topic on desktop and mobile", async ({
+  page,
+}) => {
+  for (const width of [1200, 390]) {
+    await page.setViewportSize({ width, height: 850 });
+    await page.goto("/practice/1");
+    await restoreQuestions(page, 1, "maths", ["c1-maths-01", "c1-maths-02"]);
+    await page.getByRole("button", { name: "Start practice" }).click();
+    const row = await page.locator(".practice-topic-row").boundingBox();
+    const link = page.getByRole("link", { name: /learn this topic/i });
+    const box = await link.boundingBox();
+
+    expect(row).not.toBeNull();
+    expect(box).not.toBeNull();
+    expect(Math.abs(row!.x + row!.width - (box!.x + box!.width))).toBeLessThan(
+      2,
+    );
+    expect(await link.getAttribute("href")).toMatch(/^\/learn\//);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  }
 });

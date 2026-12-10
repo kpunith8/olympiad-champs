@@ -5,22 +5,27 @@
   --yellow: #ffd72e;
   color-scheme: light;
 }
+
 * {
   box-sizing: border-box;
 }
+
 html {
   scroll-behavior: smooth;
 }
+
 body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
   font-family: "Outfit Variable", sans-serif;
 }
+
 a {
   color: inherit;
   text-decoration: none;
 }
+
 a:focus-visible,
 button:focus-visible,
 summary:focus-visible,
@@ -28,10 +33,12 @@ input:focus-visible + span {
   outline: 3px solid #091b6f;
   outline-offset: 4px;
 }
+
 ::selection {
   background: var(--yellow);
   color: var(--ink);
 }
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -43,6 +50,7 @@ input:focus-visible + span {
   white-space: nowrap;
   border: 0;
 }
+
 .site-header {
   display: flex;
   align-items: center;
@@ -50,12 +58,14 @@ input:focus-visible + span {
   min-height: 95px;
   padding: 16px 3%;
 }
+
 .site-header,
 .landing-page,
 .site-footer {
   max-width: 1200px;
   margin-inline: auto;
 }
+
 .brand {
   display: flex;
   align-items: center;
@@ -67,6 +77,7 @@ input:focus-visible + span {
   padding-right: 25px;
   flex-shrink: 0;
 }
+
 .brand-mark {
   width: 52px;
   height: 52px;
@@ -75,6 +86,7 @@ input:focus-visible + span {
   stroke-width: 2.3;
   margin-right: 8px;
 }
+
 .site-header nav {
   display: flex;
   align-items: center;
@@ -83,14 +95,17 @@ input:focus-visible + span {
   font-size: 15px;
   font-weight: 800;
 }
+
 .site-header nav a:hover,
 .nav-menu summary:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
 .nav-menu {
   position: relative;
 }
+
 .nav-menu summary {
   cursor: pointer;
   display: flex;
@@ -100,13 +115,16 @@ input:focus-visible + span {
   white-space: nowrap;
   min-height: 44px;
 }
+
 .nav-menu summary::-webkit-details-marker {
   display: none;
 }
+
 .nav-menu summary svg {
   flex: none;
   margin-left: 2px;
 }
+
 .dropdown {
   position: absolute;
   top: 100%;
@@ -121,10 +139,12 @@ input:focus-visible + span {
   box-shadow: 0 10px 20px #10268222;
   padding: 8px;
 }
+
 .dropdown a {
   display: block;
   padding: 8px;
 }
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -133,6 +153,7 @@ input:focus-visible + span {
   font-weight: 800;
   font-size: 14px;
 }
+
 .login-button,
 .start-button {
   display: inline-flex;
@@ -143,10 +164,12 @@ input:focus-visible + span {
   border: 2px solid var(--ink);
   border-radius: 14px;
 }
+
 .start-button {
   background: var(--ink);
   color: white;
 }
+
 .hero {
   display: grid;
   grid-template-columns: 32% 34% 34%;
@@ -154,15 +177,18 @@ input:focus-visible + span {
   padding: 0 3% 14px;
   min-height: 525px;
 }
+
 h1,
 h2,
 h3,
 p {
   margin-top: 0;
 }
+
 .hero-copy {
   z-index: 1;
 }
+
 h1 {
   font-size: clamp(49px, 5.1vw, 78px);
   font-weight: 1000;
@@ -171,9 +197,11 @@ h1 {
   text-transform: uppercase;
   margin-bottom: 13px;
 }
+
 .hero h1 {
   font-size: clamp(49px, 5.1vw, 61px);
 }
+
 .class-band {
   display: inline-block;
   background: var(--yellow);
@@ -185,6 +213,7 @@ h1 {
   text-transform: uppercase;
   margin: 0 0 14px;
 }
+
 .hero-description {
   max-width: 36ch;
   font-size: clamp(16px, 1.5vw, 21px);
@@ -192,6 +221,7 @@ h1 {
   line-height: 1.25;
   margin-bottom: 18px;
 }
+
 .primary-button {
   display: inline-flex;
   align-items: center;
@@ -204,9 +234,11 @@ h1 {
   font-size: 18px;
   font-weight: 800;
 }
+
 .primary-button:hover {
   background: #a31942;
 }
+
 .hero-art {
   align-self: end;
   margin: 0 -17% -15px -10%;
@@ -215,15 +247,18 @@ h1 {
   transform: scale(1.16);
   transform-origin: center bottom;
 }
+
 .hero-art img {
   display: block;
   width: 100%;
   height: auto;
 }
+
 .puzzle-wrap {
   position: relative;
   z-index: 1;
 }
+
 .puzzle {
   padding: 24px;
   border: 8px solid var(--pink);
@@ -232,6 +267,7 @@ h1 {
   transform: rotate(-1.5deg);
   box-shadow: 0 8px 20px #c6366e20;
 }
+
 .puzzle-title {
   display: inline-block;
   padding: 5px 12px;
@@ -242,28 +278,33 @@ h1 {
   text-transform: uppercase;
   transform: rotate(-2deg);
 }
+
 .puzzle h2 {
   margin: 14px 0 3px;
   font-size: clamp(20px, 1.7vw, 26px);
   line-height: 1.1;
 }
+
 .sample-label {
   margin: 0 0 13px;
   font-size: 12px;
   font-weight: 700;
 }
+
 .puzzle-content {
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 16px;
   align-items: center;
 }
+
 .pattern {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   border-top: 2px solid var(--ink);
   border-left: 2px solid var(--ink);
 }
+
 .pattern span {
   display: grid;
   place-items: center;
@@ -273,25 +314,30 @@ h1 {
   font-size: clamp(26px, 3vw, 43px);
   line-height: 1;
 }
+
 .pattern .missing {
   background: #ffc0d1;
   font-weight: 900;
 }
+
 fieldset {
   border: 0;
   margin: 0;
   padding: 0;
 }
+
 legend {
   font-size: 12px;
   font-weight: 700;
   margin-bottom: 5px;
   max-width: 100px;
 }
+
 .choices {
   display: grid;
   gap: 4px;
 }
+
 .choice {
   display: flex;
   align-items: center;
@@ -299,10 +345,12 @@ legend {
   cursor: pointer;
   min-height: 44px;
 }
+
 .choice input {
   position: absolute;
   opacity: 0;
 }
+
 .choice-letter {
   display: grid;
   place-items: center;
@@ -313,14 +361,17 @@ legend {
   color: white;
   font-weight: 800;
 }
+
 .choice-shape {
   font-size: 34px;
   line-height: 1;
 }
+
 .choice input:checked + .choice-letter {
   outline: 3px solid var(--ink);
   outline-offset: 2px;
 }
+
 .check-button {
   border: 0;
   background: var(--ink);
@@ -333,20 +384,24 @@ legend {
   margin-top: 12px;
   cursor: pointer;
 }
+
 .check-button:disabled {
   background: #dcdde4;
   color: #4c5062;
   cursor: not-allowed;
 }
+
 .feedback {
   margin-top: 8px;
   font-size: 14px;
   line-height: 1.35;
   font-weight: 700;
 }
+
 .feedback:empty {
   display: none;
 }
+
 .subject-row,
 .journey {
   display: grid;
@@ -355,11 +410,13 @@ legend {
   gap: 3%;
   padding: 15px 3%;
 }
+
 .landing-page .subject-row,
 .landing-page .journey {
   background: var(--paper) url("/images/landing-paper.webp") repeat;
   background-size: 768px auto;
 }
+
 .paint-label {
   font-size: clamp(25px, 3vw, 43px);
   font-weight: 1000;
@@ -374,6 +431,7 @@ legend {
   position: relative;
   isolation: isolate;
 }
+
 .landing-page .pink-label::before,
 .landing-page .yellow-label::before {
   content: "";
@@ -385,15 +443,18 @@ legend {
     no-repeat;
   mask: url("/images/landing-ink-stroke.webp") center / 100% 100% no-repeat;
 }
+
 .landing-page .yellow-label::before {
   background-color: var(--yellow);
 }
+
 .subject-list {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 15px;
 }
+
 .subject {
   display: flex;
   align-items: center;
@@ -401,10 +462,12 @@ legend {
   font-size: clamp(17px, 2vw, 30px);
   font-weight: 900;
 }
+
 .subject + .subject {
   border-left: 1px solid var(--ink);
   padding-left: 3%;
 }
+
 .icon-disc {
   display: grid;
   place-items: center;
@@ -414,6 +477,7 @@ legend {
   position: relative;
   isolation: isolate;
 }
+
 .landing-page .subject-row .icon-disc::before,
 .landing-page .journey .icon-disc::before {
   content: "";
@@ -424,20 +488,25 @@ legend {
   -webkit-mask: url("/images/landing-ink-stamp.webp") center / contain no-repeat;
   mask: url("/images/landing-ink-stamp.webp") center / contain no-repeat;
 }
+
 .landing-page .subject-row .icon-disc.yellow::before {
   background-color: var(--yellow);
 }
+
 .icon-disc svg {
   width: 60%;
   height: 60%;
   stroke-width: 2.3;
 }
+
 .icon-disc.pink {
   background: transparent;
 }
+
 .icon-disc.yellow {
   background: transparent;
 }
+
 .journey-list {
   list-style: none;
   display: grid;
@@ -446,6 +515,7 @@ legend {
   margin: 0;
   gap: 30px;
 }
+
 .journey-list li {
   position: relative;
   text-align: center;
@@ -456,6 +526,7 @@ legend {
   line-height: 1.1;
   font-weight: 900;
 }
+
 .journey-list li:not(:last-child)::after {
   content: "→";
   position: absolute;
@@ -463,35 +534,42 @@ legend {
   top: 20%;
   font-size: 35px;
 }
+
 .why-section {
   background: #ffb0c4;
   margin-top: 45px;
   padding: 65px 4%;
 }
+
 .why-section div,
 .availability {
   max-width: 1200px;
   margin: auto;
 }
+
 .why-section svg {
   width: 45px;
   height: 45px;
 }
+
 .why-section h2,
 .availability h2 {
   font-size: clamp(36px, 4vw, 58px);
   letter-spacing: -0.03em;
   margin: 8px 0 15px;
 }
+
 .why-section p,
 .availability p {
   max-width: 60ch;
   font-size: 19px;
   line-height: 1.5;
 }
+
 .availability {
   padding: 65px 4%;
 }
+
 .site-footer {
   display: flex;
   justify-content: space-between;
@@ -501,96 +579,119 @@ legend {
   padding: 32px 4%;
   font-weight: 700;
 }
+
 @media (max-width: 1100px) {
   .site-header {
     flex-wrap: wrap;
   }
+
   .site-header nav {
     order: 3;
     width: 100%;
     justify-content: space-between;
   }
+
   .header-actions {
     margin-left: auto;
   }
+
   .hero {
     grid-template-columns: 32% 30% 38%;
   }
+
   .puzzle {
     padding: 15px;
   }
 }
+
 @media (max-width: 760px) {
   .site-header nav {
     overflow-x: auto;
     justify-content: flex-start;
     padding-bottom: 4px;
   }
+
   .nav-menu[open] .dropdown {
     position: fixed;
     top: 120px;
     left: 4%;
   }
+
   .hero {
     display: flex;
     flex-direction: column;
     align-items: stretch;
     gap: 12px;
   }
+
   .hero-copy {
     padding-top: 30px;
   }
+
   h1 {
     font-size: clamp(50px, 12vw, 75px);
   }
+
   .hero h1 {
     font-size: clamp(50px, 12vw, 75px);
   }
+
   .hero-art {
     width: 100%;
     margin: 0 auto -55px;
     transform: none;
   }
+
   .puzzle-wrap {
     width: min(100%, 500px);
     margin: 0 auto;
   }
+
   .subject-row,
   .journey {
     display: block;
     padding: 28px 4%;
   }
+
   .paint-label {
     font-size: 30px;
     margin-bottom: 25px;
   }
+
   .subject-list {
     flex-wrap: wrap;
     justify-content: flex-start;
     gap: 20px;
   }
+
   .subject {
     font-size: 19px;
   }
+
   .subject + .subject {
     border: 0;
     padding: 0;
   }
+
   .icon-disc {
     width: 65px;
     height: 65px;
   }
+
   .journey-list {
     grid-template-columns: repeat(2, 1fr);
     row-gap: 26px;
   }
+
   .journey-list li:nth-child(2)::after {
     display: none;
   }
+
   .site-footer {
     flex-wrap: wrap;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

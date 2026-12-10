@@ -11,9 +11,11 @@ for (const config of ["playwright.config.ts", "playwright.auth.config.ts"]) {
     [playwright, "test", "--config", config, ...forwardedArgs],
     { stdio: "inherit" },
   );
+
   if (result.error) {
     console.error(`Could not run ${config}:`, result.error.message);
     process.exit(1);
   }
+
   if (result.status !== 0) process.exit(result.status ?? 1);
 }

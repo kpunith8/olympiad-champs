@@ -11,6 +11,7 @@ function Shape({ shape, x = 0 }: { shape: DiagramShape; x?: number }) {
     strokeWidth: 3,
     strokeLinejoin: "round" as const,
   };
+
   return (
     <g transform={`translate(${x} 0)`}>
       {shape.shape === "square" ? (
