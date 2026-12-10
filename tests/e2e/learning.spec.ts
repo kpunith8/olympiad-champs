@@ -45,6 +45,25 @@ test("guests can learn, finish five questions and revisit their completion", asy
   ).toBeVisible();
 });
 
+test("lesson pages use the topic title in the browser tab", async ({
+  page,
+}) => {
+  await page.goto("/learn/c1-maths-numbers");
+  await expect(page).toHaveTitle(/Numbers and place value · Olympiad Champs/);
+});
+
+test("an invalid class in the address falls back to class 1", async ({
+  page,
+}) => {
+  await page.goto("/learn?class=abc&subject=maths");
+  await expect(
+    page.getByRole("heading", { name: "Class 1 · Maths" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: /numbers and place value/i }),
+  ).toBeVisible();
+});
+
 test("guest progress is separated by class", async ({ page }) => {
   await page.goto("/learn?class=1&subject=maths");
   await page.evaluate(() =>

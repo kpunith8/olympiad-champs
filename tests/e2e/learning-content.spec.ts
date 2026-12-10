@@ -2,10 +2,22 @@ import { expect, test } from "@playwright/test";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { splitLessonFact } from "../../src/lib/learning-lesson";
-import { topics, quizBank } from "../../src/lib/learning-content";
+import { topics } from "../../src/lib/learning-content";
 
 const root = path.join(process.cwd(), "src/content");
 test("each practice topic has one lesson and each lesson has five answerable questions", async () => {
+  const quizBank: Record<
+    string,
+    {
+      id: string;
+      options: string[];
+      answer: string;
+      explanation: string;
+      difficulty: string;
+    }[]
+  > = JSON.parse(
+    await readFile(path.join(root, "learning/quizzes.json"), "utf8"),
+  );
   const ids = new Set<string>();
   for (const topic of topics) {
     expect(ids.has(topic.id)).toBe(false);

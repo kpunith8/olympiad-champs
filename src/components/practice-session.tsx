@@ -436,6 +436,9 @@ export function PracticeSession({
       <div className="practice-progress">
         Class {selectedClass} ·{" "}
         {subject.charAt(0).toUpperCase() + subject.slice(1)}{" "}
+        <span>
+          Question {index + 1} of {orderedQuestions.length}
+        </span>
       </div>
       <div className="practice-card">
         <div className="practice-question">

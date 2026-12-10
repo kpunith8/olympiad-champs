@@ -3,6 +3,14 @@
   margin: 0 auto;
   padding: 48px 24px 80px;
 }
+.learn-loading {
+  display: grid;
+  place-items: center;
+  min-height: max(200px, calc(100vh - 260px));
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
 .learn-guest-header {
   display: flex;
   justify-content: space-between;
@@ -262,12 +270,6 @@
   margin-top: 8px;
 }
 
-.learn-lesson .katex-display {
-  max-width: 100%;
-  overflow-x: auto;
-  overflow-y: hidden;
-  padding-bottom: 4px;
-}
 .learn-diagram details {
   margin-top: 12px;
   font-size: 17px;
@@ -389,6 +391,16 @@
 }
 .learn-feedback {
   font-weight: 700;
+}
+/* Keep the empty live region in the accessibility tree without taking space. */
+.learn-feedback:empty {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 .learn-quiz-next {
   display: flex;

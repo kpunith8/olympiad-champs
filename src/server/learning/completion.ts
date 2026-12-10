@@ -1,11 +1,14 @@
 import "server-only";
 import { database } from "@/server/db/database";
 
-export async function getCompletions(owner: string, classNumber: number) {
+export async function getCompletions(owner: string) {
   const sql = database();
   const rows =
-    await sql`SELECT topic_id FROM learner_topic_completions WHERE kinde_subject = ${owner} AND class_number = ${classNumber}`;
-  return rows.map((row) => String(row.topic_id));
+    await sql`SELECT topic_id, class_number FROM learner_topic_completions WHERE kinde_subject = ${owner}`;
+  return rows.map((row) => ({
+    topicId: String(row.topic_id),
+    classNumber: Number(row.class_number),
+  }));
 }
 
 export async function completeTopic(

@@ -1,23 +1,9 @@
-"use client";
 import Link from "next/link";
-import { useSyncExternalStore } from "react";
-
 import type { LearningTopic } from "@/lib/learning-content";
-
-function subscribe(onChange: () => void) {
-  window.addEventListener("storage", onChange);
-  return () => window.removeEventListener("storage", onChange);
-}
-function guestSnapshot() {
-  try {
-    return localStorage.getItem("learning-completions:v1") || "[]";
-  } catch {
-    return "unavailable";
-  }
-}
-function serverSnapshot() {
-  return "[]";
-}
+import {
+  GuestCompletionBadge,
+  GuestProgressNotice,
+} from "@/components/guest-progress";
 
 const topicEmoji: Record<string, string> = {
   numbers: "🔢",
@@ -42,33 +28,16 @@ const topicEmoji: Record<string, string> = {
 
 export function LearningTopics({
   topics,
-  signedIn,
   saved,
+  signedIn,
   unavailable,
 }: {
   topics: LearningTopic[];
-  signedIn: boolean;
   saved: string[];
+  signedIn: boolean;
   unavailable: boolean;
 }) {
-  const rawGuest = useSyncExternalStore(
-    subscribe,
-    guestSnapshot,
-    serverSnapshot,
-  );
-  let completed = saved;
-  let guestUnavailable = false;
-  if (!signedIn) {
-    try {
-      const value: unknown = JSON.parse(rawGuest);
-      if (!Array.isArray(value) || value.some((v) => typeof v !== "string"))
-        throw new Error();
-      completed = value;
-    } catch {
-      completed = [];
-      guestUnavailable = true;
-    }
-  }
+  const completed = new Set(saved);
   return (
     <>
       {!signedIn && (
@@ -80,10 +49,12 @@ export function LearningTopics({
           Guest progress is not transferred automatically.
         </p>
       )}
-      {(unavailable || guestUnavailable) && (
+      {unavailable ? (
         <p role="status" className="learn-notice">
           Saved progress is unavailable right now. Please try again later.
         </p>
+      ) : (
+        !signedIn && <GuestProgressNotice />
       )}
       <div className="learn-topic-list">
         {topics.map((topic) => (
@@ -97,8 +68,12 @@ export function LearningTopics({
               <div className="learn-topic-copy">
                 <h2>{topic.title}</h2>
                 <p>Explore the idea, then try five questions.</p>
-                {completed.includes(topic.id) && (
-                  <span className="learn-completed">✓ Completed</span>
+                {signedIn ? (
+                  completed.has(topic.id) && (
+                    <span className="learn-completed">✓ Completed</span>
+                  )
+                ) : (
+                  <GuestCompletionBadge topicId={topic.id} />
                 )}
               </div>
             </Link>

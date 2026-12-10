@@ -7,12 +7,13 @@ export function neon() {
       if ((await cookies()).get("fixture-db-fail")?.value === "yes")
         throw new Error("Database unavailable");
       if (query.includes("SELECT topic_id")) {
-        const [owner, classNumber] = values;
+        const [owner] = values;
         return [...state.values()]
-          .filter(
-            (row) => row.owner === owner && row.classNumber === classNumber,
-          )
-          .map((row) => ({ topic_id: row.topicId }));
+          .filter((row) => row.owner === owner)
+          .map((row) => ({
+            topic_id: row.topicId,
+            class_number: row.classNumber,
+          }));
       }
       if (query.includes("INSERT INTO learner_topic_completions")) {
         const [subject, topicId, owner, classNumber] = values;

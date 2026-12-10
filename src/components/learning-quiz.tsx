@@ -6,6 +6,8 @@ import { saveGuestCompletion } from "@/lib/learning-storage";
 import { saveTopic } from "@/app/learn/actions";
 import { Confetti } from "@/components/confetti";
 
+type Phase = "answering" | "checked" | "hint";
+
 export function LearningQuiz({
   topicId,
   questions,
@@ -23,12 +25,13 @@ export function LearningQuiz({
 }) {
   const [index, setIndex] = useState(0);
   const [choice, setChoice] = useState("");
-  const [revealed, setRevealed] = useState(false);
-  const [checked, setChecked] = useState(false);
+  const [phase, setPhase] = useState<Phase>("answering");
   const [done, setDone] = useState(false);
   const [error, setError] = useState("");
   const [pending, startTransition] = useTransition();
   const question = questions[index];
+  const revealed = phase !== "answering";
+  const checked = phase === "checked";
   const questionRef = useRef<HTMLHeadingElement>(null);
   const feedbackRef = useRef<HTMLHeadingElement>(null);
   const completionRef = useRef<HTMLHeadingElement>(null);
@@ -45,8 +48,7 @@ export function LearningQuiz({
     if (index < questions.length - 1) {
       setIndex(index + 1);
       setChoice("");
-      setRevealed(false);
-      setChecked(false);
+      setPhase("answering");
       return;
     }
     startTransition(async () => {
@@ -98,6 +100,9 @@ export function LearningQuiz({
           <h2>Quick quiz</h2>
           <p>Try each question. There’s no passing score.</p>
         </div>
+        <span>
+          Question {index + 1} of {questions.length}
+        </span>
       </div>
       <div className="practice-card learn-quiz-card">
         <div className="practice-question learn-quiz-question">
@@ -143,41 +148,41 @@ export function LearningQuiz({
                 type="button"
                 className="dashboard-primary"
                 disabled={!choice}
-                onClick={() => {
-                  setChecked(true);
-                  setRevealed(true);
-                }}
+                onClick={() => setPhase("checked")}
               >
                 Check answer
               </button>
               <button
                 type="button"
                 className="learn-secondary"
-                onClick={() => setRevealed(true)}
+                onClick={() => setPhase("hint")}
               >
                 Show answer
               </button>
             </div>
           )}
-          {revealed && (
-            <p
-              className="learn-feedback question-feedback"
-              role="status"
-              data-state={
-                checked
+          {/* Kept mounted so the live region exists before its text changes. */}
+          <p
+            className="learn-feedback question-feedback"
+            role="status"
+            data-state={
+              !revealed
+                ? undefined
+                : checked
                   ? choice === question.answer
                     ? "correct"
                     : "try"
                   : "hint"
-              }
-            >
-              {checked
+            }
+          >
+            {!revealed
+              ? ""
+              : checked
                 ? choice === question.answer
                   ? "That’s right! Nice work."
                   : "Good try! Let’s work it out together."
                 : "Let’s work it out together."}
-            </p>
-          )}
+          </p>
         </div>
         <aside
           className="practice-board learn-quiz-board"

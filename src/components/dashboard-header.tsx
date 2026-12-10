@@ -5,7 +5,7 @@ import { Trophy } from "lucide-react";
 const links = [
   { label: "Dashboard", href: "/dashboard", key: "dashboard" },
   { label: "Practice", href: "/dashboard/practice", key: "practice" },
-  { label: "Learning & tests", href: "/dashboard/learning", key: "learning" },
+  { label: "Learning & tests", href: "/learn", key: "learning" },
   { label: "Settings", href: "/settings", key: "settings" },
 ] as const;
 

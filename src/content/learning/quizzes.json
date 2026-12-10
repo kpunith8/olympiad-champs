@@ -1,6 +1,7 @@
 {
   "c1-maths-numbers": [
     {
+      "id": "c1-maths-numbers-q1",
       "question": "Which is greater: 23 or 24?",
       "options": [
         "23",
@@ -9,10 +10,10 @@
       ],
       "answer": "24",
       "explanation": "24 comes after 23.",
-      "difficulty": "easy",
-      "id": "c1-maths-numbers-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-numbers-q2",
       "question": "What is the value of 3 in 34?",
       "options": [
         "4",
@@ -21,10 +22,10 @@
       ],
       "answer": "30",
       "explanation": "The 3 is in the tens place: 3 tens make 30.",
-      "difficulty": "easy",
-      "id": "c1-maths-numbers-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-numbers-q3",
       "question": "Which number is even?",
       "options": [
         "8",
@@ -33,10 +34,10 @@
       ],
       "answer": "8",
       "explanation": "Eight can be split into pairs with none left.",
-      "difficulty": "easy",
-      "id": "c1-maths-numbers-q3"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-numbers-q4",
       "question": "Count by twos: 2, 4, 6, __",
       "options": [
         "7",
@@ -45,10 +46,10 @@
       ],
       "answer": "8",
       "explanation": "Add 2 each time: 6 + 2 = 8.",
-      "difficulty": "medium",
-      "id": "c1-maths-numbers-q4"
+      "difficulty": "medium"
     },
     {
+      "id": "c1-maths-numbers-q5",
       "question": "What number comes just before 23?",
       "options": [
         "25",
@@ -57,12 +58,12 @@
       ],
       "answer": "22",
       "explanation": "Counting backwards one step from 23 gives 22.",
-      "difficulty": "hard",
-      "id": "c1-maths-numbers-q5"
+      "difficulty": "hard"
     }
   ],
   "c1-maths-add-subtract": [
     {
+      "id": "c1-maths-add-subtract-q1",
       "question": "5 + 3 = ?",
       "options": [
         "9",
@@ -71,10 +72,10 @@
       ],
       "answer": "8",
       "explanation": "Combine 5 and 3 to make 8.",
-      "difficulty": "easy",
-      "id": "c1-maths-add-subtract-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-add-subtract-q2",
       "question": "8 − 3 = ?",
       "options": [
         "3",
@@ -83,10 +84,10 @@
       ],
       "answer": "5",
       "explanation": "Start at 8 and take away 3; 5 remain.",
-      "difficulty": "easy",
-      "id": "c1-maths-add-subtract-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-add-subtract-q3",
       "question": "3 + __ = 7",
       "options": [
         "4",
@@ -95,10 +96,10 @@
       ],
       "answer": "4",
       "explanation": "Four more than 3 makes 7.",
-      "difficulty": "medium",
-      "id": "c1-maths-add-subtract-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c1-maths-add-subtract-q4",
       "question": "There are 8 balloons. 3 float away. How many remain?",
       "options": [
         "4",
@@ -107,10 +108,10 @@
       ],
       "answer": "5",
       "explanation": "8 − 3 = 5 balloons.",
-      "difficulty": "easy",
-      "id": "c1-maths-add-subtract-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-add-subtract-q5",
       "question": "Mia has 6 beads. She gets 3, then gives away 2. How many remain?",
       "options": [
         "11",
@@ -119,12 +120,12 @@
       ],
       "answer": "7",
       "explanation": "First 6 + 3 = 9, then 9 − 2 = 7.",
-      "difficulty": "hard",
-      "id": "c1-maths-add-subtract-q5"
+      "difficulty": "hard"
     }
   ],
   "c1-maths-groups-fractions": [
     {
+      "id": "c1-maths-groups-fractions-q1",
       "question": "2 groups of 3 make how many?",
       "options": [
         "7",
@@ -133,10 +134,10 @@
       ],
       "answer": "6",
       "explanation": "Add 3, 2 times to get 6.",
-      "difficulty": "easy",
-      "id": "c1-maths-groups-fractions-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-groups-fractions-q2",
       "question": "Share 6 apples equally between 2 children. How many each?",
       "options": [
         "4",
@@ -145,10 +146,10 @@
       ],
       "answer": "3",
       "explanation": "Give one apple at a time to each child: each gets 3.",
-      "difficulty": "easy",
-      "id": "c1-maths-groups-fractions-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-groups-fractions-q3",
       "question": "A circle is cut into 2 equal pieces. What is one piece called?",
       "options": [
         "A half",
@@ -157,10 +158,10 @@
       ],
       "answer": "A half",
       "explanation": "One of two equal parts is one half.",
-      "difficulty": "medium",
-      "id": "c1-maths-groups-fractions-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c1-maths-groups-fractions-q4",
       "question": "Which groups are equal?",
       "options": [
         "2 and 3",
@@ -169,10 +170,10 @@
       ],
       "answer": "2 and 2",
       "explanation": "Both groups have 2.",
-      "difficulty": "easy",
-      "id": "c1-maths-groups-fractions-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-groups-fractions-q5",
       "question": "What is one half of 8?",
       "options": [
         "6",
@@ -181,12 +182,12 @@
       ],
       "answer": "4",
       "explanation": "Split 8 into two equal groups of 4.",
-      "difficulty": "hard",
-      "id": "c1-maths-groups-fractions-q5"
+      "difficulty": "hard"
     }
   ],
   "c1-maths-shapes": [
     {
+      "id": "c1-maths-shapes-q1",
       "question": "How many sides does a triangle have?",
       "options": [
         "2",
@@ -195,10 +196,10 @@
       ],
       "answer": "3",
       "explanation": "Count its three straight sides.",
-      "difficulty": "easy",
-      "id": "c1-maths-shapes-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-shapes-q2",
       "question": "Which shape has no corners?",
       "options": [
         "Square",
@@ -207,10 +208,10 @@
       ],
       "answer": "Circle",
       "explanation": "A circle has no corners.",
-      "difficulty": "easy",
-      "id": "c1-maths-shapes-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-shapes-q3",
       "question": "Which is a solid object?",
       "options": [
         "A ball",
@@ -219,10 +220,10 @@
       ],
       "answer": "A ball",
       "explanation": "A ball takes up space; the drawings are flat.",
-      "difficulty": "medium",
-      "id": "c1-maths-shapes-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c1-maths-shapes-q4",
       "question": "How many corners does a rectangle have?",
       "options": [
         "3",
@@ -231,10 +232,10 @@
       ],
       "answer": "4",
       "explanation": "A rectangle has four corners.",
-      "difficulty": "easy",
-      "id": "c1-maths-shapes-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-shapes-q5",
       "question": "A square is folded along a line of symmetry. How do the two halves match?",
       "options": [
         "They have no corners",
@@ -243,12 +244,12 @@
       ],
       "answer": "They have the same shape and size",
       "explanation": "A line of symmetry divides a shape into halves that match when folded.",
-      "difficulty": "hard",
-      "id": "c1-maths-shapes-q5"
+      "difficulty": "hard"
     }
   ],
   "c1-maths-patterns": [
     {
+      "id": "c1-maths-patterns-q1",
       "question": "🔴 🔵 🔴 🔵 __ What comes next?",
       "options": [
         "🔵",
@@ -257,10 +258,10 @@
       ],
       "answer": "🔴",
       "explanation": "The colours repeat red, blue.",
-      "difficulty": "easy",
-      "id": "c1-maths-patterns-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-patterns-q2",
       "question": "What comes next: 2, 4, 6, __?",
       "options": [
         "9",
@@ -269,10 +270,10 @@
       ],
       "answer": "8",
       "explanation": "Add 2 each time.",
-      "difficulty": "easy",
-      "id": "c1-maths-patterns-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-patterns-q3",
       "question": "What comes next: A, B, A, B, __?",
       "options": [
         "A",
@@ -281,10 +282,10 @@
       ],
       "answer": "A",
       "explanation": "A and B repeat in order.",
-      "difficulty": "medium",
-      "id": "c1-maths-patterns-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c1-maths-patterns-q4",
       "question": "Sam is first and Lee is next. What place is Lee?",
       "options": [
         "First",
@@ -293,10 +294,10 @@
       ],
       "answer": "Second",
       "explanation": "The person immediately after first is second.",
-      "difficulty": "easy",
-      "id": "c1-maths-patterns-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-patterns-q5",
       "question": "A code changes A to B and B to C. What does C become?",
       "options": [
         "B",
@@ -305,12 +306,12 @@
       ],
       "answer": "D",
       "explanation": "Move each letter one place forward.",
-      "difficulty": "hard",
-      "id": "c1-maths-patterns-q5"
+      "difficulty": "hard"
     }
   ],
   "c1-maths-measure": [
     {
+      "id": "c1-maths-measure-q1",
       "question": "How many days are in one week?",
       "options": [
         "5",
@@ -319,10 +320,10 @@
       ],
       "answer": "7",
       "explanation": "A week has seven days.",
-      "difficulty": "easy",
-      "id": "c1-maths-measure-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-measure-q2",
       "question": "Which would you use to measure a pencil?",
       "options": [
         "Cup",
@@ -331,10 +332,10 @@
       ],
       "answer": "Ruler",
       "explanation": "A ruler measures length.",
-      "difficulty": "easy",
-      "id": "c1-maths-measure-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-measure-q3",
       "question": "A toy costs ₹5. You pay ₹10. How much change?",
       "options": [
         "₹5",
@@ -343,10 +344,10 @@
       ],
       "answer": "₹5",
       "explanation": "₹10 − ₹5 = ₹5.",
-      "difficulty": "medium",
-      "id": "c1-maths-measure-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c1-maths-measure-q4",
       "question": "Which holds more water?",
       "options": [
         "A spoon",
@@ -355,10 +356,10 @@
       ],
       "answer": "A bucket",
       "explanation": "A bucket has a greater capacity.",
-      "difficulty": "easy",
-      "id": "c1-maths-measure-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-measure-q5",
       "question": "School starts at 9 o’clock. One hour later is?",
       "options": [
         "11 o’clock",
@@ -367,12 +368,12 @@
       ],
       "answer": "10 o’clock",
       "explanation": "Move forward one hour from 9 to 10.",
-      "difficulty": "hard",
-      "id": "c1-maths-measure-q5"
+      "difficulty": "hard"
     }
   ],
   "c1-maths-data": [
     {
+      "id": "c1-maths-data-q1",
       "question": "Each ⭐ means 1 book. How many books are ⭐ ⭐ ⭐?",
       "options": [
         "2",
@@ -381,10 +382,10 @@
       ],
       "answer": "3",
       "explanation": "Three stars mean three books.",
-      "difficulty": "easy",
-      "id": "c1-maths-data-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-data-q2",
       "question": "Each 🍎 means 1 apple. How many apples are 🍎 🍎?",
       "options": [
         "3",
@@ -393,10 +394,10 @@
       ],
       "answer": "2",
       "explanation": "Count the two apples.",
-      "difficulty": "easy",
-      "id": "c1-maths-data-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-data-q3",
       "question": "Each ⭐ means 2 books. How many books are ⭐ ⭐?",
       "options": [
         "4",
@@ -405,10 +406,10 @@
       ],
       "answer": "4",
       "explanation": "There are two groups of 2: 2 + 2 = 4.",
-      "difficulty": "medium",
-      "id": "c1-maths-data-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c1-maths-data-q4",
       "question": "A graph shows 3 cats and 5 dogs. Which is greater?",
       "options": [
         "Cats",
@@ -417,10 +418,10 @@
       ],
       "answer": "Dogs",
       "explanation": "Five is greater than three.",
-      "difficulty": "easy",
-      "id": "c1-maths-data-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c1-maths-data-q5",
       "question": "Each dot means 2 votes. How many votes are shown by 3 dots?",
       "options": [
         "5",
@@ -429,12 +430,12 @@
       ],
       "answer": "6",
       "explanation": "Three groups of 2 make 6 votes.",
-      "difficulty": "hard",
-      "id": "c1-maths-data-q5"
+      "difficulty": "hard"
     }
   ],
   "c2-maths-numbers": [
     {
+      "id": "c2-maths-numbers-q1",
       "question": "Which is greater: 123 or 124?",
       "options": [
         "123",
@@ -443,10 +444,10 @@
       ],
       "answer": "124",
       "explanation": "124 comes after 123.",
-      "difficulty": "easy",
-      "id": "c2-maths-numbers-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-numbers-q2",
       "question": "What is the value of 4 in 245?",
       "options": [
         "400",
@@ -455,10 +456,10 @@
       ],
       "answer": "40",
       "explanation": "The digit 4 is in the tens place, so it stands for 40.",
-      "difficulty": "easy",
-      "id": "c2-maths-numbers-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-numbers-q3",
       "question": "Which number is even?",
       "options": [
         "8",
@@ -467,10 +468,10 @@
       ],
       "answer": "8",
       "explanation": "Eight can be split into pairs with none left.",
-      "difficulty": "easy",
-      "id": "c2-maths-numbers-q3"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-numbers-q4",
       "question": "Count by twos: 2, 4, 6, __",
       "options": [
         "7",
@@ -479,10 +480,10 @@
       ],
       "answer": "8",
       "explanation": "Add 2 each time: 6 + 2 = 8.",
-      "difficulty": "medium",
-      "id": "c2-maths-numbers-q4"
+      "difficulty": "medium"
     },
     {
+      "id": "c2-maths-numbers-q5",
       "question": "What number comes just before 123?",
       "options": [
         "125",
@@ -491,12 +492,12 @@
       ],
       "answer": "122",
       "explanation": "Counting backwards one step from 123 gives 122.",
-      "difficulty": "hard",
-      "id": "c2-maths-numbers-q5"
+      "difficulty": "hard"
     }
   ],
   "c2-maths-add-subtract": [
     {
+      "id": "c2-maths-add-subtract-q1",
       "question": "23 + 12 = ?",
       "options": [
         "36",
@@ -505,10 +506,10 @@
       ],
       "answer": "35",
       "explanation": "Combine 23 and 12 to make 35.",
-      "difficulty": "easy",
-      "id": "c2-maths-add-subtract-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-add-subtract-q2",
       "question": "35 − 12 = ?",
       "options": [
         "12",
@@ -517,10 +518,10 @@
       ],
       "answer": "23",
       "explanation": "Start at 35 and take away 12; 23 remain.",
-      "difficulty": "easy",
-      "id": "c2-maths-add-subtract-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-add-subtract-q3",
       "question": "46 + □ = 60",
       "options": [
         "14",
@@ -529,10 +530,10 @@
       ],
       "answer": "14",
       "explanation": "Count on from 46 to 60, or subtract: 60 − 46 = 14.",
-      "difficulty": "medium",
-      "id": "c2-maths-add-subtract-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c2-maths-add-subtract-q4",
       "question": "There are 8 balloons. 3 float away. How many remain?",
       "options": [
         "4",
@@ -541,10 +542,10 @@
       ],
       "answer": "5",
       "explanation": "8 − 3 = 5 balloons.",
-      "difficulty": "easy",
-      "id": "c2-maths-add-subtract-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-add-subtract-q5",
       "question": "Mia has 6 beads. She gets 3, then gives away 2. How many remain?",
       "options": [
         "11",
@@ -553,12 +554,12 @@
       ],
       "answer": "7",
       "explanation": "First 6 + 3 = 9, then 9 − 2 = 7.",
-      "difficulty": "hard",
-      "id": "c2-maths-add-subtract-q5"
+      "difficulty": "hard"
     }
   ],
   "c2-maths-groups-fractions": [
     {
+      "id": "c2-maths-groups-fractions-q1",
       "question": "3 groups of 4 make how many?",
       "options": [
         "13",
@@ -567,10 +568,10 @@
       ],
       "answer": "12",
       "explanation": "Add 4, 3 times to get 12.",
-      "difficulty": "easy",
-      "id": "c2-maths-groups-fractions-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-groups-fractions-q2",
       "question": "Share 12 stickers equally among 3 children. How many does each get?",
       "options": [
         "6",
@@ -579,10 +580,10 @@
       ],
       "answer": "4",
       "explanation": "12 divided into 3 equal groups gives 4 in each group.",
-      "difficulty": "easy",
-      "id": "c2-maths-groups-fractions-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-groups-fractions-q3",
       "question": "A circle is cut into 2 equal pieces. What is one piece called?",
       "options": [
         "A half",
@@ -591,10 +592,10 @@
       ],
       "answer": "A half",
       "explanation": "One of two equal parts is one half.",
-      "difficulty": "medium",
-      "id": "c2-maths-groups-fractions-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c2-maths-groups-fractions-q4",
       "question": "Which groups are equal?",
       "options": [
         "2 and 3",
@@ -603,10 +604,10 @@
       ],
       "answer": "2 and 2",
       "explanation": "Both groups have 2.",
-      "difficulty": "easy",
-      "id": "c2-maths-groups-fractions-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-groups-fractions-q5",
       "question": "What is one half of 8?",
       "options": [
         "6",
@@ -615,12 +616,12 @@
       ],
       "answer": "4",
       "explanation": "Split 8 into two equal groups of 4.",
-      "difficulty": "hard",
-      "id": "c2-maths-groups-fractions-q5"
+      "difficulty": "hard"
     }
   ],
   "c2-maths-shapes": [
     {
+      "id": "c2-maths-shapes-q1",
       "question": "How many sides does a triangle have?",
       "options": [
         "2",
@@ -629,10 +630,10 @@
       ],
       "answer": "3",
       "explanation": "Count its three straight sides.",
-      "difficulty": "easy",
-      "id": "c2-maths-shapes-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-shapes-q2",
       "question": "Which shape has no corners?",
       "options": [
         "Square",
@@ -641,10 +642,10 @@
       ],
       "answer": "Circle",
       "explanation": "A circle has no corners.",
-      "difficulty": "easy",
-      "id": "c2-maths-shapes-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-shapes-q3",
       "question": "Which is a solid object?",
       "options": [
         "A ball",
@@ -653,10 +654,10 @@
       ],
       "answer": "A ball",
       "explanation": "A ball takes up space; the drawings are flat.",
-      "difficulty": "medium",
-      "id": "c2-maths-shapes-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c2-maths-shapes-q4",
       "question": "How many sides do 2 separate squares have altogether?",
       "options": [
         "6",
@@ -665,10 +666,10 @@
       ],
       "answer": "8",
       "explanation": "Each square has 4 sides, so 4 + 4 = 8.",
-      "difficulty": "easy",
-      "id": "c2-maths-shapes-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-shapes-q5",
       "question": "A square is folded along a line of symmetry. How do the two halves match?",
       "options": [
         "They have no corners",
@@ -677,12 +678,12 @@
       ],
       "answer": "They have the same shape and size",
       "explanation": "A line of symmetry divides a shape into halves that match when folded.",
-      "difficulty": "hard",
-      "id": "c2-maths-shapes-q5"
+      "difficulty": "hard"
     }
   ],
   "c2-maths-patterns": [
     {
+      "id": "c2-maths-patterns-q1",
       "question": "🔴 🔵 🔴 🔵 __ What comes next?",
       "options": [
         "🔵",
@@ -691,10 +692,10 @@
       ],
       "answer": "🔴",
       "explanation": "The colours repeat red, blue.",
-      "difficulty": "easy",
-      "id": "c2-maths-patterns-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-patterns-q2",
       "question": "What comes next: 5, 10, 15, __?",
       "options": [
         "25",
@@ -703,10 +704,10 @@
       ],
       "answer": "20",
       "explanation": "Each number is 5 more than the one before.",
-      "difficulty": "easy",
-      "id": "c2-maths-patterns-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-patterns-q3",
       "question": "What comes next: A, B, A, B, __?",
       "options": [
         "A",
@@ -715,10 +716,10 @@
       ],
       "answer": "A",
       "explanation": "A and B repeat in order.",
-      "difficulty": "medium",
-      "id": "c2-maths-patterns-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c2-maths-patterns-q4",
       "question": "Sam is first and Lee is next. What place is Lee?",
       "options": [
         "First",
@@ -727,10 +728,10 @@
       ],
       "answer": "Second",
       "explanation": "The person immediately after first is second.",
-      "difficulty": "easy",
-      "id": "c2-maths-patterns-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-patterns-q5",
       "question": "A code changes A to B and B to C. What does C become?",
       "options": [
         "B",
@@ -739,12 +740,12 @@
       ],
       "answer": "D",
       "explanation": "Move each letter one place forward.",
-      "difficulty": "hard",
-      "id": "c2-maths-patterns-q5"
+      "difficulty": "hard"
     }
   ],
   "c2-maths-measure": [
     {
+      "id": "c2-maths-measure-q1",
       "question": "How many days are in two weeks?",
       "options": [
         "7",
@@ -753,10 +754,10 @@
       ],
       "answer": "14",
       "explanation": "Each week has 7 days, so 7 + 7 = 14.",
-      "difficulty": "easy",
-      "id": "c2-maths-measure-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-measure-q2",
       "question": "Which would you use to measure a pencil?",
       "options": [
         "Cup",
@@ -765,10 +766,10 @@
       ],
       "answer": "Ruler",
       "explanation": "A ruler measures length.",
-      "difficulty": "easy",
-      "id": "c2-maths-measure-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-measure-q3",
       "question": "A toy costs ₹5. You pay ₹10. How much change?",
       "options": [
         "₹5",
@@ -777,10 +778,10 @@
       ],
       "answer": "₹5",
       "explanation": "₹10 − ₹5 = ₹5.",
-      "difficulty": "medium",
-      "id": "c2-maths-measure-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c2-maths-measure-q4",
       "question": "Which holds more water?",
       "options": [
         "A spoon",
@@ -789,10 +790,10 @@
       ],
       "answer": "A bucket",
       "explanation": "A bucket has a greater capacity.",
-      "difficulty": "easy",
-      "id": "c2-maths-measure-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-measure-q5",
       "question": "School starts at 9 o’clock. One hour later is?",
       "options": [
         "11 o’clock",
@@ -801,12 +802,12 @@
       ],
       "answer": "10 o’clock",
       "explanation": "Move forward one hour from 9 to 10.",
-      "difficulty": "hard",
-      "id": "c2-maths-measure-q5"
+      "difficulty": "hard"
     }
   ],
   "c2-maths-data": [
     {
+      "id": "c2-maths-data-q1",
       "question": "Each star means 2 books. How many books are ⭐ ⭐ ⭐?",
       "options": [
         "3",
@@ -815,10 +816,10 @@
       ],
       "answer": "6",
       "explanation": "Three groups of 2 books make 6 books.",
-      "difficulty": "easy",
-      "id": "c2-maths-data-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-data-q2",
       "question": "Each 🍎 means 1 apple. How many apples are 🍎 🍎?",
       "options": [
         "3",
@@ -827,10 +828,10 @@
       ],
       "answer": "2",
       "explanation": "Count the two apples.",
-      "difficulty": "easy",
-      "id": "c2-maths-data-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-data-q3",
       "question": "Each ⭐ means 2 books. How many books are ⭐ ⭐?",
       "options": [
         "4",
@@ -839,10 +840,10 @@
       ],
       "answer": "4",
       "explanation": "There are two groups of 2: 2 + 2 = 4.",
-      "difficulty": "medium",
-      "id": "c2-maths-data-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c2-maths-data-q4",
       "question": "A graph shows 3 cats and 5 dogs. Which is greater?",
       "options": [
         "Cats",
@@ -851,10 +852,10 @@
       ],
       "answer": "Dogs",
       "explanation": "Five is greater than three.",
-      "difficulty": "easy",
-      "id": "c2-maths-data-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c2-maths-data-q5",
       "question": "Each dot means 2 votes. How many votes are shown by 3 dots?",
       "options": [
         "5",
@@ -863,12 +864,12 @@
       ],
       "answer": "6",
       "explanation": "Three groups of 2 make 6 votes.",
-      "difficulty": "hard",
-      "id": "c2-maths-data-q5"
+      "difficulty": "hard"
     }
   ],
   "c3-maths-numbers": [
     {
+      "id": "c3-maths-numbers-q1",
       "question": "Which is greater: 1023 or 1024?",
       "options": [
         "1023",
@@ -877,10 +878,10 @@
       ],
       "answer": "1024",
       "explanation": "1024 comes after 1023.",
-      "difficulty": "easy",
-      "id": "c3-maths-numbers-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-numbers-q2",
       "question": "What is the value of 4 in 245?",
       "options": [
         "400",
@@ -889,10 +890,10 @@
       ],
       "answer": "40",
       "explanation": "The digit 4 is in the tens place, so it stands for 40.",
-      "difficulty": "easy",
-      "id": "c3-maths-numbers-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-numbers-q3",
       "question": "Which number is odd?",
       "options": [
         "125",
@@ -901,10 +902,10 @@
       ],
       "answer": "125",
       "explanation": "125 ends in 5, so it is odd.",
-      "difficulty": "easy",
-      "id": "c3-maths-numbers-q3"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-numbers-q4",
       "question": "Count by hundreds: 1,200, 1,300, 1,400, __",
       "options": [
         "1,410",
@@ -913,10 +914,10 @@
       ],
       "answer": "1,500",
       "explanation": "Add 100 each time: 1,400 + 100 = 1,500.",
-      "difficulty": "medium",
-      "id": "c3-maths-numbers-q4"
+      "difficulty": "medium"
     },
     {
+      "id": "c3-maths-numbers-q5",
       "question": "What number comes just before 1023?",
       "options": [
         "1025",
@@ -925,12 +926,12 @@
       ],
       "answer": "1022",
       "explanation": "Counting backwards one step from 1023 gives 1022.",
-      "difficulty": "hard",
-      "id": "c3-maths-numbers-q5"
+      "difficulty": "hard"
     }
   ],
   "c3-maths-add-subtract": [
     {
+      "id": "c3-maths-add-subtract-q1",
       "question": "123 + 24 = ?",
       "options": [
         "148",
@@ -939,10 +940,10 @@
       ],
       "answer": "147",
       "explanation": "Combine 123 and 24 to make 147.",
-      "difficulty": "easy",
-      "id": "c3-maths-add-subtract-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-add-subtract-q2",
       "question": "147 − 24 = ?",
       "options": [
         "24",
@@ -951,10 +952,10 @@
       ],
       "answer": "123",
       "explanation": "Start at 147 and take away 24; 123 remain.",
-      "difficulty": "easy",
-      "id": "c3-maths-add-subtract-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-add-subtract-q3",
       "question": "46 + □ = 60",
       "options": [
         "14",
@@ -963,10 +964,10 @@
       ],
       "answer": "14",
       "explanation": "Count on from 46 to 60, or subtract: 60 − 46 = 14.",
-      "difficulty": "medium",
-      "id": "c3-maths-add-subtract-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c3-maths-add-subtract-q4",
       "question": "A shop has 86 notebooks and sells 29. How many remain?",
       "options": [
         "67",
@@ -975,10 +976,10 @@
       ],
       "answer": "57",
       "explanation": "Subtract 29 from 86: 86 − 20 − 9 = 57.",
-      "difficulty": "easy",
-      "id": "c3-maths-add-subtract-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-add-subtract-q5",
       "question": "A library has 120 books. It receives 25 and lends 10. How many remain?",
       "options": [
         "155",
@@ -987,12 +988,12 @@
       ],
       "answer": "135",
       "explanation": "120 + 25 = 145, then 145 − 10 = 135.",
-      "difficulty": "hard",
-      "id": "c3-maths-add-subtract-q5"
+      "difficulty": "hard"
     }
   ],
   "c3-maths-groups-fractions": [
     {
+      "id": "c3-maths-groups-fractions-q1",
       "question": "4 groups of 5 make how many?",
       "options": [
         "21",
@@ -1001,10 +1002,10 @@
       ],
       "answer": "20",
       "explanation": "Add 5, 4 times to get 20.",
-      "difficulty": "easy",
-      "id": "c3-maths-groups-fractions-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-groups-fractions-q2",
       "question": "Share 12 stickers equally among 3 children. How many does each get?",
       "options": [
         "6",
@@ -1013,10 +1014,10 @@
       ],
       "answer": "4",
       "explanation": "12 divided into 3 equal groups gives 4 in each group.",
-      "difficulty": "easy",
-      "id": "c3-maths-groups-fractions-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-groups-fractions-q3",
       "question": "What is one half of 18?",
       "options": [
         "9",
@@ -1025,10 +1026,10 @@
       ],
       "answer": "9",
       "explanation": "Split 18 into two equal groups of 9.",
-      "difficulty": "medium",
-      "id": "c3-maths-groups-fractions-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c3-maths-groups-fractions-q4",
       "question": "Which number sentence shows 3 groups of 4?",
       "options": [
         "3 + 4 = 7",
@@ -1037,10 +1038,10 @@
       ],
       "answer": "3 × 4 = 12",
       "explanation": "Three groups of four are 4 + 4 + 4, which is 12.",
-      "difficulty": "easy",
-      "id": "c3-maths-groups-fractions-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-groups-fractions-q5",
       "question": "What is one quarter of 12?",
       "options": [
         "6",
@@ -1049,12 +1050,12 @@
       ],
       "answer": "3",
       "explanation": "Split 12 into four equal groups: each group has 3.",
-      "difficulty": "hard",
-      "id": "c3-maths-groups-fractions-q5"
+      "difficulty": "hard"
     }
   ],
   "c3-maths-shapes": [
     {
+      "id": "c3-maths-shapes-q1",
       "question": "How many sides do 3 separate triangles have altogether?",
       "options": [
         "6",
@@ -1063,10 +1064,10 @@
       ],
       "answer": "9",
       "explanation": "Each triangle has three sides, so 3 + 3 + 3 = 9.",
-      "difficulty": "easy",
-      "id": "c3-maths-shapes-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-shapes-q2",
       "question": "Which is a solid shape with 6 square faces?",
       "options": [
         "Triangle",
@@ -1075,10 +1076,10 @@
       ],
       "answer": "Cube",
       "explanation": "A cube has six square faces; a circle and triangle are flat shapes.",
-      "difficulty": "easy",
-      "id": "c3-maths-shapes-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-shapes-q3",
       "question": "How many square faces does a cube have?",
       "options": [
         "6",
@@ -1087,10 +1088,10 @@
       ],
       "answer": "6",
       "explanation": "A cube has six square faces.",
-      "difficulty": "medium",
-      "id": "c3-maths-shapes-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c3-maths-shapes-q4",
       "question": "How many sides do 2 separate squares have altogether?",
       "options": [
         "6",
@@ -1099,10 +1100,10 @@
       ],
       "answer": "8",
       "explanation": "Each square has 4 sides, so 4 + 4 = 8.",
-      "difficulty": "easy",
-      "id": "c3-maths-shapes-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-shapes-q5",
       "question": "A square is folded along a line of symmetry. How do the two halves match?",
       "options": [
         "They have no corners",
@@ -1111,12 +1112,12 @@
       ],
       "answer": "They have the same shape and size",
       "explanation": "A line of symmetry divides a shape into halves that match when folded.",
-      "difficulty": "hard",
-      "id": "c3-maths-shapes-q5"
+      "difficulty": "hard"
     }
   ],
   "c3-maths-patterns": [
     {
+      "id": "c3-maths-patterns-q1",
       "question": "What comes next: 12, 16, 20, __?",
       "options": [
         "22",
@@ -1125,10 +1126,10 @@
       ],
       "answer": "24",
       "explanation": "Add 4 each time: 20 + 4 = 24.",
-      "difficulty": "easy",
-      "id": "c3-maths-patterns-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-patterns-q2",
       "question": "Which number completes the analogy: 3 → 6 and 5 → __?",
       "options": [
         "15",
@@ -1137,10 +1138,10 @@
       ],
       "answer": "10",
       "explanation": "Both numbers double: 3 × 2 = 6 and 5 × 2 = 10.",
-      "difficulty": "easy",
-      "id": "c3-maths-patterns-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-patterns-q3",
       "question": "There are 2 shirts and 2 hats. How many different shirt-and-hat pairs are possible?",
       "options": [
         "4",
@@ -1149,10 +1150,10 @@
       ],
       "answer": "4",
       "explanation": "Each of the 2 shirts can be paired with either hat, giving 2 + 2 = 4 pairs.",
-      "difficulty": "medium",
-      "id": "c3-maths-patterns-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c3-maths-patterns-q4",
       "question": "Ava is taller than Bea, and Bea is taller than Chen. Who is tallest?",
       "options": [
         "Bea",
@@ -1161,10 +1162,10 @@
       ],
       "answer": "Ava",
       "explanation": "Ava is taller than Bea, who is taller than Chen.",
-      "difficulty": "easy",
-      "id": "c3-maths-patterns-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-patterns-q5",
       "question": "A code moves each letter one place forward. What does DOG become?",
       "options": [
         "DOG",
@@ -1173,12 +1174,12 @@
       ],
       "answer": "EPH",
       "explanation": "D becomes E, O becomes P, and G becomes H.",
-      "difficulty": "hard",
-      "id": "c3-maths-patterns-q5"
+      "difficulty": "hard"
     }
   ],
   "c3-maths-measure": [
     {
+      "id": "c3-maths-measure-q1",
       "question": "How many days are in two weeks?",
       "options": [
         "7",
@@ -1187,10 +1188,10 @@
       ],
       "answer": "14",
       "explanation": "Each week has 7 days, so 7 + 7 = 14.",
-      "difficulty": "easy",
-      "id": "c3-maths-measure-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-measure-q2",
       "question": "Which unit is suitable for measuring the length of a pencil?",
       "options": [
         "Hours",
@@ -1199,10 +1200,10 @@
       ],
       "answer": "Centimetres",
       "explanation": "Centimetres measure length; litres measure capacity and hours measure time.",
-      "difficulty": "easy",
-      "id": "c3-maths-measure-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-measure-q3",
       "question": "A notebook costs ₹37. You pay ₹50. How much change do you receive?",
       "options": [
         "₹13",
@@ -1211,10 +1212,10 @@
       ],
       "answer": "₹13",
       "explanation": "Subtract the cost from the amount paid: ₹50 − ₹37 = ₹13.",
-      "difficulty": "medium",
-      "id": "c3-maths-measure-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c3-maths-measure-q4",
       "question": "Which holds more water?",
       "options": [
         "A spoon",
@@ -1223,10 +1224,10 @@
       ],
       "answer": "A bucket",
       "explanation": "A bucket has a greater capacity.",
-      "difficulty": "easy",
-      "id": "c3-maths-measure-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-measure-q5",
       "question": "A lesson starts at 2 o’clock and lasts 2 hours. When does it finish?",
       "options": [
         "5 o’clock",
@@ -1235,12 +1236,12 @@
       ],
       "answer": "4 o’clock",
       "explanation": "Count two hours forward from 2 to 4.",
-      "difficulty": "hard",
-      "id": "c3-maths-measure-q5"
+      "difficulty": "hard"
     }
   ],
   "c3-maths-data": [
     {
+      "id": "c3-maths-data-q1",
       "question": "Each star means 2 books. How many books are ⭐ ⭐ ⭐?",
       "options": [
         "3",
@@ -1249,10 +1250,10 @@
       ],
       "answer": "6",
       "explanation": "Three groups of 2 books make 6 books.",
-      "difficulty": "easy",
-      "id": "c3-maths-data-q1"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-data-q2",
       "question": "Each symbol represents 3 apples. How many apples do 4 symbols represent?",
       "options": [
         "9",
@@ -1261,10 +1262,10 @@
       ],
       "answer": "12",
       "explanation": "Four groups of 3 make 12 apples.",
-      "difficulty": "easy",
-      "id": "c3-maths-data-q2"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-data-q3",
       "question": "A chart shows 16 mangoes and 9 guavas. How many more mangoes?",
       "options": [
         "7",
@@ -1273,10 +1274,10 @@
       ],
       "answer": "7",
       "explanation": "Subtract: 16 − 9 = 7 more mangoes.",
-      "difficulty": "medium",
-      "id": "c3-maths-data-q3"
+      "difficulty": "medium"
     },
     {
+      "id": "c3-maths-data-q4",
       "question": "A graph shows 3 cats and 5 dogs. Which is greater?",
       "options": [
         "Cats",
@@ -1285,10 +1286,10 @@
       ],
       "answer": "Dogs",
       "explanation": "Five is greater than three.",
-      "difficulty": "easy",
-      "id": "c3-maths-data-q4"
+      "difficulty": "easy"
     },
     {
+      "id": "c3-maths-data-q5",
       "question": "A picture graph uses one symbol for 5 votes. How many votes do 4 symbols show?",
       "options": [
         "15",
@@ -1297,8 +1298,7 @@
       ],
       "answer": "20",
       "explanation": "Four groups of 5 make 20.",
-      "difficulty": "hard",
-      "id": "c3-maths-data-q5"
+      "difficulty": "hard"
     }
   ],
   "c1-science-plants": [

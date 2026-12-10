@@ -53,6 +53,8 @@ export default async function PracticePage({
   const subject = (await searchParams).subject ?? "maths";
   if (!subjects.includes(subject as Subject)) notFound();
   const selectedSubject = subject as Subject;
+  const questions = await loadPracticeQuestions(selectedClass, selectedSubject);
+  const sessionTopics = new Set(questions.map((item) => item.topic));
 
   return (
     <>
@@ -74,10 +76,7 @@ export default async function PracticePage({
           key={`${selectedClass}-${selectedSubject}`}
           selectedClass={selectedClass}
           subject={selectedSubject}
-          questions={await loadPracticeQuestions(
-            selectedClass,
-            selectedSubject,
-          )}
+          questions={questions}
           signedIn={signedIn}
           learnerId={learnerId}
           topicLessons={Object.fromEntries(
@@ -88,7 +87,9 @@ export default async function PracticePage({
                   topic.subject === selectedSubject,
               )
               .flatMap((topic) =>
-                topic.practiceTopics.map((label) => [label, topic.id]),
+                topic.practiceTopics
+                  .filter((label) => sessionTopics.has(label))
+                  .map((label) => [label, topic.id]),
               ),
           )}
         />

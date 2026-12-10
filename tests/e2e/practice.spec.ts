@@ -42,6 +42,9 @@ test("class 1 practice offers feedback and a worked example", async ({
   await restoreQuestions(page, 1, "maths", ["c1-maths-01", "c1-maths-02"]);
   await page.getByRole("button", { name: "Start practice" }).click();
   await expect(page.getByText(/8 red counters/i)).toBeVisible();
+  await expect(page.locator(".practice-progress")).toContainText(
+    "Question 1 of 2",
+  );
   await expect(
     page.getByRole("button", { name: "Next question" }),
   ).toBeDisabled();
