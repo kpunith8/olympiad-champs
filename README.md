@@ -17,8 +17,13 @@ For authentication, set `KINDE_CLIENT_ID`, `KINDE_CLIENT_SECRET`, `KINDE_ISSUER_
 | `npm run dev` / `npm run build` / `npm run start` | Develop, build or serve the production app |
 | `npm run lint` / `npm run typecheck` / `npm run format:check` | Check lint, TypeScript and formatting |
 | `npm run format` | Format application and configuration files |
+| `npm run lint:css` | Check CSS blank-line and block formatting |
 | `npm run test:e2e` | Run Playwright browser tests against a production build |
 | `npm run test:auth` | Run navigation tests with isolated Kinde and database fixtures |
+
+Formatting is split by what each tool can express: Prettier handles layout, ESLint's `padding-line-between-statements` requires a blank line between JavaScript/TypeScript logical blocks (imports, declarations, control flow, functions and returns), and Stylelint requires a blank line between CSS rule and at-rule blocks. `npm run format` runs all three fixers; `npm run format:check` verifies Prettier and Stylelint (ESLint runs in `npm run lint`).
+
+A Husky pre-commit hook runs `lint-staged`, which formats only the staged JavaScript, TypeScript, CSS and JSON files and re-stages the result. Install the hook with `npm ci` or `npm run prepare`. Use `git commit --no-verify` only for an emergency.
 
 For browser tests, run `npx playwright install chromium` once, then `npm run build` and `npm test`. The production-preview tests use port 3100; the isolated authentication fixtures use port 3101. Neither reuses an existing server. Run a focused test with `npm run test:e2e -- tests/e2e/home.spec.ts`. The authentication fixtures simulate sessions and logout; real Kinde authentication, Neon persistence and deployment require separate integration testing. GitHub Actions runs lint, formatting, types, build and Chromium tests on pushes and pull requests.
 

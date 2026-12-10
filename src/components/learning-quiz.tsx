@@ -49,6 +49,7 @@ export function LearningQuiz({
   const questionRef = useRef<HTMLHeadingElement>(null);
   const feedbackRef = useRef<HTMLHeadingElement>(null);
   const completionRef = useRef<HTMLHeadingElement>(null);
+
   useEffect(() => {
     if (started && !revealed && !done) questionRef.current?.focus();
   }, [index, started, revealed, done]);
@@ -68,8 +69,10 @@ export function LearningQuiz({
         setStorageUnavailable(true);
       }
     }, 0);
+
     return () => window.clearTimeout(timer);
   }, [storageKey, questions]);
+
   function saveDraft(nextIndex: number, nextChoice: string, nextPhase: Phase) {
     const draft: QuizDraft = {
       version: 1,
@@ -79,6 +82,7 @@ export function LearningQuiz({
       choice: nextChoice,
       phase: nextPhase,
     };
+
     try {
       sessionStorage.setItem(storageKey, JSON.stringify(draft));
       setHasDraft(true);
@@ -86,6 +90,7 @@ export function LearningQuiz({
       setStorageUnavailable(true);
     }
   }
+
   function beginQuiz() {
     if (done) {
       setDone(false);
@@ -95,14 +100,17 @@ export function LearningQuiz({
       setError("");
       saveDraft(0, "", "answering");
       onStart();
+
       return;
     }
+
     if (!didStart.current) {
       try {
         const draft = validateQuizDraft(
           sessionStorage.getItem(storageKey),
           questions,
         );
+
         if (draft) {
           setIndex(draft.index);
           setChoice(draft.choice);
@@ -111,21 +119,28 @@ export function LearningQuiz({
       } catch {
         setStorageUnavailable(true);
       }
+
       didStart.current = true;
     }
+
     onStart();
   }
+
   function next() {
     if (!revealed) return;
+
     if (index < questions.length - 1) {
       saveDraft(index + 1, "", "answering");
       setIndex(index + 1);
       setChoice("");
       setPhase("answering");
+
       return;
     }
+
     startTransition(async () => {
       let saved = false;
+
       try {
         saved = signedIn
           ? (await saveTopic(topicId)).ok
@@ -133,20 +148,26 @@ export function LearningQuiz({
       } catch {
         saved = false;
       }
+
       if (!saved) {
         setError("We couldn’t save your completion. Please try again.");
+
         return;
       }
+
       setError("");
+
       try {
         sessionStorage.removeItem(storageKey);
       } catch {
         setStorageUnavailable(true);
       }
+
       setHasDraft(false);
       setDone(true);
     });
   }
+
   if (!started)
     return (
       <section className="learn-quiz-intro">
@@ -190,6 +211,7 @@ export function LearningQuiz({
         </Link>
       </section>
     );
+
   return (
     <section className="learn-quiz" aria-label="Quick quiz">
       <div className="learn-quiz-header">

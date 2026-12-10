@@ -38,6 +38,7 @@ export function LearningTopics({
   unavailable: boolean;
 }) {
   const completed = new Set(saved);
+
   return (
     <>
       {!signedIn && (

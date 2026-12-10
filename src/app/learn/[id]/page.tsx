@@ -21,6 +21,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }) {
   const topic = findTopic((await params).id);
+
   return {
     title: topic
       ? `${topic.title} · Olympiad Champs`
@@ -34,17 +35,20 @@ export default async function LessonPage({
   params: Promise<{ id: string }>;
 }) {
   const topic = findTopic((await params).id);
+
   if (!topic || !quizBank[topic.id] || !/^[a-z0-9-]+\.md$/.test(topic.lesson))
     notFound();
   const folder = topic.subject === "maths" ? "math" : topic.subject;
   // Start the cached file read before auth so it overlaps with the viewer lookup.
   const lessonPromise = readLesson(folder, topic.lesson);
   const viewer = await learningViewer();
+
   if (viewer.signedIn && viewer.selectedClass !== topic.classNumber)
     redirect("/learn");
   const { lessonBody, fact } = splitLessonFact(await lessonPromise);
   const { opening, more } = splitLessonReading(lessonBody);
   const back = `/learn?class=${topic.classNumber}&subject=${topic.subject}`;
+
   return (
     <main className="learn-main">
       <Link className="learn-back" href={back}>

@@ -234,10 +234,12 @@
   border-radius: inherit;
   text-decoration: none;
 }
+
 .dashboard-subject-link:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
+
 .dashboard-subject-title {
   display: flex;
   align-items: center;
@@ -303,6 +305,7 @@
   font-weight: 700;
   white-space: nowrap;
 }
+
 .dashboard-journey-action:hover {
   box-shadow: 0 4px 14px #09268d25;
 }

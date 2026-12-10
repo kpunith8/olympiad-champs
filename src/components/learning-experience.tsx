@@ -19,6 +19,7 @@ export function LearningExperience({
   backHref: string;
 }) {
   const [started, setStarted] = useState(false);
+
   return (
     <>
       <div hidden={started}>{children}</div>

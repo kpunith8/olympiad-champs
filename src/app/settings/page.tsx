@@ -7,25 +7,31 @@ import { ChoiceSelect } from "@/components/ui/choice-select";
 import "../dashboard/dashboard.css";
 
 export const dynamic = "force-dynamic";
+
 export default async function SettingsPage({
   searchParams,
 }: {
   searchParams: Promise<{ error?: string }>;
 }) {
   let owner: string;
+
   try {
     owner = await subject();
   } catch {
     redirect("/api/auth/login");
   }
+
   let selectedClass: number | null = null;
   let unavailable = false;
+
   try {
     selectedClass = await getClass(owner);
   } catch {
     unavailable = true;
   }
+
   const { error } = await searchParams;
+
   return (
     <div className="dashboard-shell">
       <DashboardHeader active="settings" />

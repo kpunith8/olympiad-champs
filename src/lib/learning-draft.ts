@@ -8,22 +8,29 @@ export type QuizDraft = {
   choice: string;
   phase: "answering" | "checked" | "hint";
 };
+
 export function quizFingerprint(questions: QuizQuestion[]): string {
   let hash = 2166136261;
   const content = JSON.stringify(questions);
+
   for (let i = 0; i < content.length; i++)
     hash = Math.imul(hash ^ content.charCodeAt(i), 16777619);
+
   return (hash >>> 0).toString(16);
 }
+
 export function validateQuizDraft(
   raw: string | null,
   questions: QuizQuestion[],
 ): QuizDraft | null {
   if (!raw) return null;
+
   try {
     const draft: unknown = JSON.parse(raw);
+
     if (!draft || typeof draft !== "object") return null;
     const value = draft as Partial<QuizDraft>;
+
     if (
       value.version !== 1 ||
       value.fingerprint !== quizFingerprint(questions) ||
@@ -40,6 +47,7 @@ export function validateQuizDraft(
       (value.phase === "checked" && !value.choice)
     )
       return null;
+
     return value as QuizDraft;
   } catch {
     return null;

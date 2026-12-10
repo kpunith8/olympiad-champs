@@ -12,6 +12,7 @@ let cachedProgress: GuestProgress = { available: true, completed: [] };
 
 export function subscribeGuestProgress(onChange: () => void) {
   window.addEventListener("storage", onChange);
+
   return () => window.removeEventListener("storage", onChange);
 }
 
@@ -21,19 +22,25 @@ export function subscribeGuestProgress(onChange: () => void) {
  */
 export function guestProgressSnapshot(): GuestProgress {
   let raw: string;
+
   try {
     raw = localStorage.getItem(key) ?? "[]";
   } catch {
     raw = unavailable;
   }
+
   if (raw === cachedRaw) return cachedProgress;
   cachedRaw = raw;
+
   if (raw === unavailable) {
     cachedProgress = { available: false, completed: [] };
+
     return cachedProgress;
   }
+
   try {
     const parsed: unknown = JSON.parse(raw);
+
     if (
       !Array.isArray(parsed) ||
       parsed.some((value) => typeof value !== "string")
@@ -43,6 +50,7 @@ export function guestProgressSnapshot(): GuestProgress {
   } catch {
     cachedProgress = { available: false, completed: [] };
   }
+
   return cachedProgress;
 }
 
@@ -55,9 +63,11 @@ export function guestServerSnapshot() {
 export function saveGuestCompletion(id: string): boolean {
   try {
     const data: unknown = JSON.parse(localStorage.getItem(key) || "[]");
+
     if (!Array.isArray(data) || data.some((value) => typeof value !== "string"))
       return false;
     localStorage.setItem(key, JSON.stringify([...new Set([...data, id])]));
+
     return true;
   } catch {
     return false;

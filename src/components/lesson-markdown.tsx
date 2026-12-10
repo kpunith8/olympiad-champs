@@ -9,6 +9,7 @@ const components: Components = {
   },
   a({ href, children, ...rest }) {
     const external = typeof href === "string" && externalLink.test(href);
+
     return (
       <a
         href={href}
@@ -22,6 +23,7 @@ const components: Components = {
 };
 const remarkPlugins = [remarkMath];
 const rehypePlugins = [rehypeKatex];
+
 export function LessonMarkdown({ content }: { content: string }) {
   return (
     <ReactMarkdown

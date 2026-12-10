@@ -7,11 +7,13 @@ export function checkQuestionVersion(
   answer: string,
 ) {
   const question = questions.find((item) => item.id === id);
+
   if (
     !question ||
     question.version !== version ||
     !question.options.includes(answer)
   )
     return null;
+
   return question;
 }

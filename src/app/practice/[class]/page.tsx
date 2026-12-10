@@ -27,30 +27,37 @@ export default async function PracticePage({
   const { class: selectedClass } = await params;
   let signedIn = false;
   let learnerId: string | null = null;
+
   if (
     process.env.KINDE_CLIENT_ID &&
     process.env.KINDE_CLIENT_SECRET &&
     process.env.KINDE_ISSUER_URL
   ) {
     const auth = getKindeServerSession();
+
     if (await auth.isAuthenticated()) {
       const user = await auth.getUser();
+
       if (!user?.id) redirect("/api/auth/login");
       signedIn = true;
       learnerId = user.id;
       let learnerClass: number | null;
+
       try {
         learnerClass = await getClass(user.id);
       } catch {
         redirect("/dashboard");
       }
+
       if (!learnerClass) redirect("/settings");
       if (String(learnerClass) !== selectedClass) redirect("/dashboard");
     }
   }
+
   if (selectedClass !== "1" && selectedClass !== "2" && selectedClass !== "3")
     notFound();
   const subject = (await searchParams).subject ?? "maths";
+
   if (!subjects.includes(subject as Subject)) notFound();
   const selectedSubject = subject as Subject;
   const questions = await loadPracticeQuestions(selectedClass, selectedSubject);

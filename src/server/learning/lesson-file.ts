@@ -12,6 +12,7 @@ const lessons = new Map<string, Promise<string>>();
 export function readLesson(folder: string, file: string) {
   const key = `${folder}/${file}`;
   const cached = lessons.get(key);
+
   if (cached) return cached;
   const pending = readFile(
     path.join(process.cwd(), "src/content/learning", folder, file),
@@ -20,8 +21,10 @@ export function readLesson(folder: string, file: string) {
     lessons.delete(key);
     throw error;
   });
+
   // Keep the cached promise handled even when a caller redirects before awaiting it.
   pending.catch(() => undefined);
   lessons.set(key, pending);
+
   return pending;
 }

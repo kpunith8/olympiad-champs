@@ -2,11 +2,14 @@ import { expect, test, type BrowserContext, type Page } from "@playwright/test";
 import { goto } from "./goto";
 
 const baseURL = "http://127.0.0.1:3101";
+
 async function cookie(context: BrowserContext, name: string, value: string) {
   await context.addCookies([{ name, value, url: baseURL }]);
 }
+
 async function showAllAnswers(page: Page) {
   await page.getByRole("button", { name: /take a quiz/i }).click();
+
   for (let i = 0; i < 5; i++) {
     await page.getByRole("button", { name: "Show answer" }).click();
     if (i < 4)
@@ -23,6 +26,7 @@ test("completion belongs to the signed-in learner and remains separate by class"
   const owner = (await context.cookies()).find(
     (item) => item.name === "fixture-owner",
   )!.value;
+
   await cookie(context, "fixture-class", "1");
   await goto(page, "/learn/c1-maths-numbers");
   await showAllAnswers(page);

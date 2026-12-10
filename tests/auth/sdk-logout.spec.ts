@@ -5,8 +5,10 @@ import path from "node:path";
 test("the installed Kinde handler uses the configured logout URL without a trailing slash", async () => {
   const previousSite = process.env.KINDE_SITE_URL;
   const previousLogout = process.env.KINDE_POST_LOGOUT_REDIRECT_URL;
+
   process.env.KINDE_SITE_URL = "http://localhost:3000/";
   process.env.KINDE_POST_LOGOUT_REDIRECT_URL = "http://localhost:3000/";
+
   try {
     const require = createRequire(path.resolve("package.json"));
     const { logout } = require(
@@ -23,6 +25,7 @@ test("the installed Kinde handler uses the configured logout URL without a trail
       getSearchParam: () => null,
       redirect: (url: string) => url,
     });
+
     expect(new URL(destination).searchParams.get("redirect")).toBe(
       "http://localhost:3000",
     );

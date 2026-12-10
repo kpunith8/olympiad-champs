@@ -28,9 +28,11 @@ export function activityWeek(days: ActivityDay[], now = new Date()) {
     year: "numeric",
     timeZone: "UTC",
   });
+
   return Array.from({ length: 7 }, (_, index) => {
     const date = new Date(today - (6 - index) * 86_400_000);
     const day = date.toISOString().slice(0, 10);
+
     return {
       day,
       weekday: weekday.format(date),

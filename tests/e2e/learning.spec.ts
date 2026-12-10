@@ -18,6 +18,7 @@ test("guests can learn, finish five questions and revisit their completion", asy
   await expect(
     page.getByRole("heading", { name: /quick quiz/i }),
   ).toBeVisible();
+
   for (let index = 0; index < 5; index++) {
     await page.getByRole("button", { name: "Show answer" }).click();
     await expect(page.locator(".learn-feedback")).toHaveAttribute(
@@ -35,6 +36,7 @@ test("guests can learn, finish five questions and revisit their completion", asy
       })
       .click();
   }
+
   await expect(page.getByText(/topic completed/i)).toBeVisible();
   await page
     .getByRole("link", { name: /all topics/i })
@@ -89,6 +91,7 @@ test("unavailable browser storage shows a retryable error", async ({
   await page.goto("/learn?class=1&subject=maths");
   await page.getByRole("link", { name: /numbers and place value/i }).click();
   await page.getByRole("button", { name: /take a quiz/i }).click();
+
   for (let index = 0; index < 5; index++) {
     await page.getByRole("button", { name: "Show answer" }).click();
     await page
@@ -97,6 +100,7 @@ test("unavailable browser storage shows a retryable error", async ({
       })
       .click();
   }
+
   await expect(page.locator("p[role=alert]")).toContainText("couldn’t save");
   await expect(
     page.getByRole("button", { name: "Finish topic" }),
@@ -128,6 +132,7 @@ test("quiz is a separate view without a back-to-lesson control", async ({
 }) => {
   await page.goto("/learn/c1-maths-numbers");
   const fact = page.getByRole("heading", { name: /did you know/i });
+
   await expect(fact).toBeVisible();
   await page.getByRole("button", { name: /take a quiz/i }).click();
   await expect(fact).not.toBeVisible();
@@ -171,10 +176,12 @@ test("quiz feedback survives reload and a completed quiz can be repeated", async
     "data-state",
     "correct",
   );
+
   for (let i = 0; i < 4; i++) {
     await page.getByRole("button", { name: /next question/i }).click();
     await page.getByRole("button", { name: "Show answer" }).click();
   }
+
   await page.getByRole("button", { name: "Finish topic" }).click();
   await page
     .getByRole("link", { name: /all topics/i })
@@ -207,6 +214,7 @@ test("completion explains when the tab draft could not be cleared", async ({
 }) => {
   await page.addInitScript(() => {
     const originalRemove = Storage.prototype.removeItem;
+
     Storage.prototype.removeItem = function (key: string) {
       if (key.startsWith("learning-quiz-draft:v1:"))
         throw new Error("unavailable");
@@ -215,6 +223,7 @@ test("completion explains when the tab draft could not be cleared", async ({
   });
   await page.goto("/learn/c1-maths-numbers");
   await page.getByRole("button", { name: /take a quiz/i }).click();
+
   for (let i = 0; i < 5; i++) {
     await page.getByRole("button", { name: "Show answer" }).click();
     await page
@@ -223,6 +232,7 @@ test("completion explains when the tab draft could not be cleared", async ({
       })
       .click();
   }
+
   await expect(
     page.getByText(/completion is saved, but this tab may not have cleared/i),
   ).toBeVisible();

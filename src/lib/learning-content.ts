@@ -10,6 +10,7 @@ export type LearningTopic = {
   practiceTopics: string[];
   lesson: string;
 };
+
 export type QuizQuestion = {
   id: string;
   question: string;
@@ -18,7 +19,9 @@ export type QuizQuestion = {
   explanation: string;
   difficulty: string;
 };
+
 export const topics: LearningTopic[] = [...maths, ...science, ...english];
+
 export function findTopic(id: string) {
   return topics.find((topic) => topic.id === id);
 }

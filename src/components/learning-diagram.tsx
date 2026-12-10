@@ -110,5 +110,6 @@ export function LearningDiagram({ id }: { id: string }) {
         </details>
       </figure>
     );
+
   return null;
 }

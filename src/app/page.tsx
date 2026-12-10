@@ -26,7 +26,9 @@ export default async function Home() {
   const signedIn = configured
     ? await getKindeServerSession().isAuthenticated()
     : false;
+
   if (signedIn) redirect("/dashboard");
+
   return (
     <>
       <header className="site-header">

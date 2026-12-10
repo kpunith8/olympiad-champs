@@ -17,6 +17,7 @@ export function PracticeOverview({
   standalone?: boolean;
 }) {
   const Heading = standalone ? "h1" : "h2";
+
   return (
     <section className="dashboard-practice" aria-labelledby="practice-heading">
       <div className="dashboard-section-heading">

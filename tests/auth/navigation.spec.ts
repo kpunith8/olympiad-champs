@@ -86,6 +86,7 @@ test("signed-in pages share navigation and show the selected page", async ({
   ]);
   await goto(page, "/settings");
   const nav = page.getByRole("navigation", { name: "Dashboard navigation" });
+
   for (const label of ["Dashboard", "Practice", "Learning & tests", "Settings"])
     await expect(
       nav.getByRole("link", { name: label, exact: true }),
@@ -95,6 +96,7 @@ test("signed-in pages share navigation and show the selected page", async ({
     "page",
   );
   const picker = page.getByRole("combobox", { name: "Your class" });
+
   expect((await picker.boundingBox())?.width).toBeLessThanOrEqual(240);
   await nav.getByRole("link", { name: "Practice", exact: true }).click();
   await expect(page).toHaveURL(/\/dashboard\/practice$/);
@@ -130,6 +132,7 @@ test("the whole practice subject card opens practice", async ({
   ]);
   await goto(page, "/dashboard/practice");
   const card = page.getByRole("link", { name: "Practice Maths" });
+
   await expect(card).toHaveCSS("text-decoration-line", "none");
   await card.click({ position: { x: 10, y: 10 } });
   await expect(page).toHaveURL(/\/practice\/1\?subject=maths/);

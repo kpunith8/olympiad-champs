@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Trophy } from "lucide-react";
+
 export function LearningOverview({
   standalone = false,
 }: {
   standalone?: boolean;
 }) {
   const Heading = standalone ? "h1" : "h2";
+
   return (
     <section className="dashboard-journey" aria-labelledby="journey-heading">
       <div className="dashboard-section-heading">

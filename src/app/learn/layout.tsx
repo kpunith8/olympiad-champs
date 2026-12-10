@@ -7,6 +7,7 @@ import "./learning.css";
 
 async function LearnHeader() {
   const identity = await learningIdentity();
+
   return identity.signedIn ? (
     <DashboardHeader active="learning" />
   ) : (

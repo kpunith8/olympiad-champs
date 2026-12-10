@@ -19,19 +19,23 @@ export default async function DashboardPage() {
   )
     redirect("/");
   const auth = getKindeServerSession();
+
   if (!(await auth.isAuthenticated())) redirect("/api/auth/login");
   const user = await auth.getUser();
+
   if (!user?.id) redirect("/api/auth/login");
   const name = user.given_name?.trim() || "learner";
   let selectedClass: number | null = null;
   let activity: Awaited<ReturnType<typeof getActivity>> | null = null;
   let databaseUnavailable = false;
   let progressUnavailable = false;
+
   try {
     selectedClass = await getClass(user.id);
   } catch {
     databaseUnavailable = true;
   }
+
   if (selectedClass) {
     try {
       activity = await getActivity(user.id, selectedClass);

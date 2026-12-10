@@ -10,6 +10,7 @@ const classes = [1, 2, 3];
 const subjects = ["maths", "science", "english"];
 
 export const dynamic = "force-dynamic";
+
 export default async function LearnPage({
   searchParams,
 }: {
@@ -25,12 +26,14 @@ export default async function LearnPage({
   let selectedClass: number | null = identity.signedIn ? null : guestClass;
   let saved: string[] = [];
   let unavailable = false;
+
   if (identity.signedIn && identity.owner) {
     // The class and the completions are independent reads; start both at once.
     const [classResult, completionsResult] = await Promise.allSettled([
       getClass(identity.owner),
       getCompletions(identity.owner),
     ]);
+
     if (classResult.status === "fulfilled") selectedClass = classResult.value;
     if (completionsResult.status === "fulfilled")
       saved = completionsResult.value
@@ -38,6 +41,7 @@ export default async function LearnPage({
         .map((row) => row.topicId);
     else unavailable = true;
   }
+
   return (
     <main className="learn-main">
       <div className="learn-intro">

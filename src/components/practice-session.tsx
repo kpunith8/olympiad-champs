@@ -42,6 +42,7 @@ function PracticeClock({
     x2: 50 + length * Math.sin((angle * Math.PI) / 180),
     y2: 50 - length * Math.cos((angle * Math.PI) / 180),
   });
+
   return (
     <svg
       viewBox="0 0 100 100"
@@ -60,6 +61,7 @@ function PracticeClock({
       />
       {Array.from({ length: 12 }, (_, index) => {
         const angle = (index * Math.PI) / 6;
+
         return (
           <text
             key={index}
@@ -125,8 +127,10 @@ export function PracticeSession({
   const [finished, setFinished] = useState(false);
   const [celebration, setCelebration] = useState(0);
   const storageKey = `practice-draft:v1:${encodeURIComponent(learnerId ?? "guest")}:${selectedClass}:${subject}`;
+
   useEffect(() => {
     if (!started || finished) return;
+
     try {
       sessionStorage.setItem(
         storageKey,
@@ -153,15 +157,18 @@ export function PracticeSession({
     pending,
   ]);
   const question = orderedQuestions[index];
+
   const startSession = () => {
     try {
       const raw = sessionStorage.getItem(storageKey);
+
       if (raw) {
         const draft = JSON.parse(raw);
         const byId = new Map(questions.map((item) => [item.id, item]));
         const order = Array.isArray(draft.order)
           ? draft.order.map((entry: { id: string; version: number }) => {
               const item = byId.get(entry?.id);
+
               return item?.version === entry?.version ? item : undefined;
             })
           : [];
@@ -174,8 +181,10 @@ export function PracticeSession({
           !Array.isArray(draft.responses) &&
           Object.entries(draft.responses).every(([id, value]) => {
             const item = byId.get(id);
+
             if (!item || !value || typeof value !== "object") return false;
             const response = value as Response;
+
             return (
               typeof response.selected === "string" &&
               (response.selected === "" ||
@@ -210,6 +219,7 @@ export function PracticeSession({
             pendingCheck.questionVersion === pendingQuestion.version &&
             typeof pendingCheck.answer === "string" &&
             pendingQuestion.options.includes(pendingCheck.answer));
+
         if (
           draft.version === 1 &&
           order.length > 0 &&
@@ -228,15 +238,19 @@ export function PracticeSession({
           setIndex(draft.index);
           setResponses(draft.responses);
           setSessionId(draft.sessionId);
+
           if (pendingCheck) {
             setPending(pendingCheck);
             setSaveStatus(
               "A previous check is not confirmed saved. Retry saving it before checking another answer.",
             );
           }
+
           setStarted(true);
+
           return;
         }
+
         if (draft.pending != null) {
           const pendingVersion = Array.isArray(draft.order)
             ? draft.order.find(
@@ -247,23 +261,28 @@ export function PracticeSession({
             validPending &&
             pendingQuestion &&
             pendingVersion === pendingQuestion.version;
+
           setRecovery({
             operation: safeToRetry ? pendingCheck : null,
             message: safeToRetry
               ? "Your previous session changed, but an answer check still needs to be saved. Retry it before starting again."
               : "Your previous session contains an unsaved check for an unavailable question version. It has been kept in this browser tab, but cannot safely be saved automatically.",
           });
+
           return;
         }
+
         sessionStorage.removeItem(storageKey);
       }
     } catch {
       // Start fresh if storage is unavailable or the draft is invalid.
     }
+
     if (signedIn) setSessionId(crypto.randomUUID());
     setOrderedQuestions(selectPracticeQuestions(questions));
     setStarted(true);
   };
+
   const response = responses[question.id] ?? emptyResponse;
   const update = (changes: Partial<Response>) =>
     setResponses((previous) => ({
@@ -277,12 +296,14 @@ export function PracticeSession({
   const sendCheck = async (operation: PendingCheck) => {
     setSaving(true);
     setSaveStatus("Saving your check…");
+
     try {
       await saveCheck(operation);
       setPending(null);
       const savedQuestion = questions.find(
         (item) => item.id === operation.question,
       );
+
       setSaveStatus(
         operation.answer === savedQuestion?.answer ? "" : "Check saved.",
       );
@@ -302,6 +323,7 @@ export function PracticeSession({
     const solutions = Object.values(responses).filter(
       (item) => item.revealed,
     ).length;
+
     return (
       <section className="practice-intro" aria-labelledby="complete-title">
         <h1 id="complete-title">Practice complete!</h1>
@@ -366,6 +388,7 @@ export function PracticeSession({
                 disabled={saving}
                 onClick={async () => {
                   setSaving(true);
+
                   try {
                     await saveCheck(recovery.operation!);
                     sessionStorage.removeItem(storageKey);
@@ -398,6 +421,7 @@ export function PracticeSession({
               onClick={() => {
                 try {
                   const original = sessionStorage.getItem(storageKey);
+
                   if (!original) throw new Error("Draft missing");
                   sessionStorage.setItem(
                     `${storageKey}:unresolved:${crypto.randomUUID()}`,
@@ -541,6 +565,7 @@ export function PracticeSession({
               disabled={!response.selected || saving || !!pending}
               onClick={async () => {
                 const correct = response.selected === question.answer;
+
                 update({
                   checked: true,
                   ...(correct ? { revealed: true } : {}),
@@ -556,7 +581,9 @@ export function PracticeSession({
                   questionVersion: question.version,
                   answer: response.selected,
                 };
+
                 setPending(operation);
+
                 try {
                   sessionStorage.setItem(
                     storageKey,
@@ -582,6 +609,7 @@ export function PracticeSession({
                 } catch {
                   setDraftUnavailable(true);
                 }
+
                 await sendCheck(operation);
               }}
             >
@@ -727,6 +755,7 @@ export function PracticeSession({
               try {
                 sessionStorage.removeItem(storageKey);
               } catch {}
+
               setFinished(true);
             }}
           >
