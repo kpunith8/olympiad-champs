@@ -18,7 +18,8 @@
       "Picture counting",
       "Picture comparison"
     ],
-    "lesson": "c1-maths-numbers.md"
+    "lesson": "c1-maths-numbers.md",
+    "emoji": "🔢"
   },
   {
     "id": "c1-maths-add-subtract",
@@ -34,7 +35,8 @@
       "Multi-step problem",
       "Everyday mathematics"
     ],
-    "lesson": "c1-maths-add-subtract.md"
+    "lesson": "c1-maths-add-subtract.md",
+    "emoji": "➕"
   },
   {
     "id": "c1-maths-groups-fractions",
@@ -48,7 +50,8 @@
       "Fractions of a set",
       "Fractions"
     ],
-    "lesson": "c1-maths-groups-fractions.md"
+    "lesson": "c1-maths-groups-fractions.md",
+    "emoji": "🍕"
   },
   {
     "id": "c1-maths-shapes",
@@ -66,7 +69,8 @@
       "Direction turns",
       "Logical reasoning: position"
     ],
-    "lesson": "c1-maths-shapes.md"
+    "lesson": "c1-maths-shapes.md",
+    "emoji": "🔺"
   },
   {
     "id": "c1-maths-patterns",
@@ -91,7 +95,8 @@
       "Shape sequence",
       "Logical reasoning: figures"
     ],
-    "lesson": "c1-maths-patterns.md"
+    "lesson": "c1-maths-patterns.md",
+    "emoji": "🧩"
   },
   {
     "id": "c1-maths-measure",
@@ -109,18 +114,53 @@
       "Elapsed time",
       "Days of week"
     ],
-    "lesson": "c1-maths-measure.md"
+    "lesson": "c1-maths-measure.md",
+    "emoji": "⏰"
   },
   {
     "id": "c1-maths-data",
     "classNumber": 1,
     "subject": "maths",
     "title": "Pictures and data",
-    "practiceTopics": [
-      "Data table",
-      "Picture graph"
-    ],
-    "lesson": "c1-maths-data.md"
+    "practiceTopics": ["Data table", "Picture graph"],
+    "lesson": "c1-maths-data.md",
+    "emoji": "📊"
+  },
+  {
+    "id": "c1-maths-names",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Number names to 99",
+    "emoji": "🔢",
+    "practiceTopics": [],
+    "lesson": "c1-maths-names.md"
+  },
+  {
+    "id": "c1-maths-jumps",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Addition on a number line",
+    "emoji": "🐸",
+    "practiceTopics": [],
+    "lesson": "c1-maths-jumps.md"
+  },
+  {
+    "id": "c1-maths-balance",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Length and weight detectives",
+    "emoji": "⚖️",
+    "practiceTopics": [],
+    "lesson": "c1-maths-balance.md"
+  },
+  {
+    "id": "c1-maths-day",
+    "classNumber": 1,
+    "subject": "maths",
+    "title": "Morning, noon and night",
+    "emoji": "🕗",
+    "practiceTopics": [],
+    "lesson": "c1-maths-day.md"
   },
   {
     "id": "c2-maths-numbers",
@@ -140,7 +180,8 @@
       "Picture counting",
       "Picture comparison"
     ],
-    "lesson": "c2-maths-numbers.md"
+    "lesson": "c2-maths-numbers.md",
+    "emoji": "🔢"
   },
   {
     "id": "c2-maths-add-subtract",
@@ -156,7 +197,8 @@
       "Multi-step problem",
       "Everyday mathematics"
     ],
-    "lesson": "c2-maths-add-subtract.md"
+    "lesson": "c2-maths-add-subtract.md",
+    "emoji": "➕"
   },
   {
     "id": "c2-maths-groups-fractions",
@@ -171,7 +213,8 @@
       "Fractions of a set",
       "Fractions"
     ],
-    "lesson": "c2-maths-groups-fractions.md"
+    "lesson": "c2-maths-groups-fractions.md",
+    "emoji": "🍕"
   },
   {
     "id": "c2-maths-shapes",
@@ -186,7 +229,8 @@
       "Geometry",
       "Direction turns"
     ],
-    "lesson": "c2-maths-shapes.md"
+    "lesson": "c2-maths-shapes.md",
+    "emoji": "🔺"
   },
   {
     "id": "c2-maths-patterns",
@@ -211,7 +255,8 @@
       "Logical reasoning: ranking",
       "Logical reasoning: shape analogy"
     ],
-    "lesson": "c2-maths-patterns.md"
+    "lesson": "c2-maths-patterns.md",
+    "emoji": "🧩"
   },
   {
     "id": "c2-maths-measure",
@@ -228,22 +273,55 @@
       "Calendar",
       "Elapsed time",
       "Days of week",
-      "Measurement: length",
-      "Measurement: capacity"
+      "Measurement: length"
     ],
-    "lesson": "c2-maths-measure.md"
+    "lesson": "c2-maths-measure.md",
+    "emoji": "⏰"
   },
   {
     "id": "c2-maths-data",
     "classNumber": 2,
     "subject": "maths",
     "title": "Pictures and data",
-    "practiceTopics": [
-      "Data table",
-      "Picture graph",
-      "Pictographs"
-    ],
-    "lesson": "c2-maths-data.md"
+    "practiceTopics": ["Data table", "Picture graph", "Pictographs"],
+    "lesson": "c2-maths-data.md",
+    "emoji": "📊"
+  },
+  {
+    "id": "c2-maths-capacity",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Capacity and volume",
+    "emoji": "🫗",
+    "practiceTopics": ["Measurement: capacity"],
+    "lesson": "c2-maths-capacity.md"
+  },
+  {
+    "id": "c2-maths-temperature",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Reading a thermometer",
+    "emoji": "🌡️",
+    "practiceTopics": [],
+    "lesson": "c2-maths-temperature.md"
+  },
+  {
+    "id": "c2-maths-lines",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Lines, flat shapes and solids",
+    "emoji": "📐",
+    "practiceTopics": [],
+    "lesson": "c2-maths-lines.md"
+  },
+  {
+    "id": "c2-maths-paise",
+    "classNumber": 2,
+    "subject": "maths",
+    "title": "Rupees and paise",
+    "emoji": "🪙",
+    "practiceTopics": [],
+    "lesson": "c2-maths-paise.md"
   },
   {
     "id": "c3-maths-numbers",
@@ -262,7 +340,8 @@
       "Picture counting",
       "Picture comparison"
     ],
-    "lesson": "c3-maths-numbers.md"
+    "lesson": "c3-maths-numbers.md",
+    "emoji": "🔢"
   },
   {
     "id": "c3-maths-add-subtract",
@@ -277,7 +356,8 @@
       "Compare differences",
       "Multi-step problem"
     ],
-    "lesson": "c3-maths-add-subtract.md"
+    "lesson": "c3-maths-add-subtract.md",
+    "emoji": "➕"
   },
   {
     "id": "c3-maths-groups-fractions",
@@ -291,7 +371,8 @@
       "Fractions of a set",
       "Fractions"
     ],
-    "lesson": "c3-maths-groups-fractions.md"
+    "lesson": "c3-maths-groups-fractions.md",
+    "emoji": "🍕"
   },
   {
     "id": "c3-maths-shapes",
@@ -306,7 +387,8 @@
       "Direction",
       "Direction turns"
     ],
-    "lesson": "c3-maths-shapes.md"
+    "lesson": "c3-maths-shapes.md",
+    "emoji": "🔺"
   },
   {
     "id": "c3-maths-patterns",
@@ -327,7 +409,8 @@
       "Logical reasoning: figures",
       "Coding"
     ],
-    "lesson": "c3-maths-patterns.md"
+    "lesson": "c3-maths-patterns.md",
+    "emoji": "🧩"
   },
   {
     "id": "c3-maths-measure",
@@ -341,20 +424,72 @@
       "Money change",
       "Measurement units",
       "Calendar",
-      "Elapsed time",
       "Days of week"
     ],
-    "lesson": "c3-maths-measure.md"
+    "lesson": "c3-maths-measure.md",
+    "emoji": "⏰"
   },
   {
     "id": "c3-maths-data",
     "classNumber": 3,
     "subject": "maths",
     "title": "Pictures and data",
-    "practiceTopics": [
-      "Data table",
-      "Picture graph"
-    ],
-    "lesson": "c3-maths-data.md"
+    "practiceTopics": ["Data table", "Picture graph"],
+    "lesson": "c3-maths-data.md",
+    "emoji": "📊"
+  },
+  {
+    "id": "c3-maths-roman",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Natural numbers and Roman numerals",
+    "emoji": "🏛️",
+    "practiceTopics": [],
+    "lesson": "c3-maths-roman.md"
+  },
+  {
+    "id": "c3-maths-unitary",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Finding the cost of one",
+    "emoji": "🛍️",
+    "practiceTopics": [],
+    "lesson": "c3-maths-unitary.md"
+  },
+  {
+    "id": "c3-maths-equivalent",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Equivalent and simplest fractions",
+    "emoji": "🍫",
+    "practiceTopics": [],
+    "lesson": "c3-maths-equivalent.md"
+  },
+  {
+    "id": "c3-maths-conversions",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Metric conversions",
+    "emoji": "📏",
+    "practiceTopics": [],
+    "lesson": "c3-maths-conversions.md"
+  },
+  {
+    "id": "c3-maths-timetable",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Timetables and elapsed time",
+    "emoji": "🚆",
+    "practiceTopics": ["Elapsed time"],
+    "lesson": "c3-maths-timetable.md"
+  },
+  {
+    "id": "c3-maths-charts",
+    "classNumber": 3,
+    "subject": "maths",
+    "title": "Bar graphs and pie charts",
+    "emoji": "📊",
+    "practiceTopics": [],
+    "lesson": "c3-maths-charts.md"
   }
 ]

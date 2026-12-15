@@ -1,11 +1,15 @@
-## Verbs show actions 🚲
-“I **walk** today. I **walked** yesterday.” Some verbs change differently: “I **go** today. I **went** yesterday.”
+## Actions and matching 🔄
+A **verb** can tell an action: “The frog **leaps**.” One frog **leaps**; two frogs **leap**. Match the verb to who does it.
 
-## Add detail 🎨
-An **adjective** describes a noun: a **bright** kite. An **adverb** can describe how an action happens: the kite moves **slowly**.
+## Yesterday, today, tomorrow ⏰
+Today I **walk**. Yesterday I **walked**. Tomorrow I **will walk**. Some past words change differently: go → **went**.
 
-Try it: describe how a tortoise walks.
+## Describe a thing or an action
+An **adjective** describes a noun: a **bright** kite. An **adverb** can tell how an action happens: the kite rises **slowly**.
 
-Time words help: “Yesterday we **went**; tomorrow we **will go**.” Match the action to who does it: “My sister **runs**; my friends **run**.”
+## Look closely
+In “A fast train moves fast”, the first **fast** describes the train; the second describes how it moves. Not every adverb ends in -ly.
 
-💡 **Did you know?** Not all adverbs end in **-ly**: in “run fast”, **fast** describes the action too. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/fast)
+**Try it:** Say one thing you do today and one thing you did yesterday.
+
+💡 **Did you know?** The same word can have different jobs in a sentence: “fast” can describe a train or its movement. [Explore fast](https://dictionary.cambridge.org/dictionary/english/fast)

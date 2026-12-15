@@ -1,17 +1,15 @@
-# Shapes around us 🔺
+# Shapes and position
 
-A **triangle** has 3 straight sides. A **rectangle** has 4 sides and 4 corners.
+🔺 A **triangle** has 3 straight sides. ◻️ A **square** has 4 equal straight sides; a square and a rectangle each have 4 corners.
 
-A flat shape is different from a solid: a circle is flat; a ball is round and solid.
+🟠 A circle is flat with a curved edge and no corners. A ball is a **solid**: it takes up space.
 
-**Try it:** Find something rectangular nearby. How many corners does it have?
+🧊 A cube has 6 square faces. Count edges on a flat shape and faces on a solid; they are different features.
 
-**Look closely:** A square has 4 equal sides. A cube is a solid with square faces. A shape folds into matching halves along a line of symmetry.
+🪞 **Symmetry:** a line of symmetry splits a shape into two matching mirror halves. A square has more than one such line.
 
-**Move and turn:** A left turn changes your direction; the answer depends on which way you were facing.
+🧭 **Position and turns:** on a compass, north is above east. If you face north, a right turn points east. Left and right depend on which way you are facing.
 
-**Position:** If a ball is to the left of a box, the box is to the right of the ball. A cube has 6 square faces.
+🎯 **Try it:** A triangle has 3 corners. Can you find one around you?
 
-**A grid:** Count the little squares one at a time. A round ball is shaped like a sphere. Facing east, a left turn points north.
-
-💡 **Did you know?** Shapes help people describe the objects they build and use, such as rectangular doors. [Explore geometry](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** Builders use shapes to describe objects, from round wheels to rectangular doors. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

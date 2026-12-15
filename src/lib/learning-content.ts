@@ -7,6 +7,7 @@ export type LearningTopic = {
   classNumber: number;
   subject: string;
   title: string;
+  emoji: string;
   practiceTopics: string[];
   lesson: string;
 };

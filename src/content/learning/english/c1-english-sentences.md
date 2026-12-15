@@ -1,13 +1,15 @@
-## Build a sentence 🧱
-Put the words in order: **The cat sleeps.** Start with a capital letter and end with a full stop.
+## Put words in order 🧩
+“The dog runs.” tells a complete thought. This statement starts with a capital letter and ends with a full stop.
 
-A question asks something: **Where is the cat?** Use a question mark. **Wow!** shows a strong feeling.
+## Ask and tell
+“**Where** is my bag?” asks about a place. “**When** is your birthday?” asks about a time. A question ends with **?** An excited “Hooray!” can end with **!**
 
 ## Where is it? 📦
-A ball **in** a box is inside it. A ball **under** a box is below it. Moving **towards** the box means going closer to it. Point to something on your table!
+🧸 **in** the box means inside; **on** the box means on top. **Into** tells movement from outside to inside.
 
-**And** joins ideas: “I have a pen **and** a book.” A command asks someone to do something: “Please sit down.”
+## Join and ask kindly
+“Tea **and** toast” joins things. “I smiled **because** I was happy” gives a reason. “Please close the door.” is a polite request.
 
-A book **on** a table rests on top. A rabbit going **into** a burrow moves inside it. **When** asks about time: “When is your birthday?” “In June.” **Because** gives a reason: “I carry an umbrella because it is raining.”
+**Try it:** Put these in order: “flies / kite / The”. Then say where your book is.
 
-💡 **Did you know?** Question words like **who** and **where** help us ask for different kinds of information. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/question-words)
+💡 **Did you know?** Question words give clues: **who** asks about a person and **where** asks about a place. [Explore questions](https://dictionary.cambridge.org/grammar/british-grammar/question-words)

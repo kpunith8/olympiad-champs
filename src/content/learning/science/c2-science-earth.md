@@ -1,15 +1,19 @@
-💧 Water is used for drinking, cooking and washing. Save water by turning taps off.
+## Describe the weather 🌧️
+Sunny, rainy, cloudy and windy describe weather. A thermometer measures temperature; use it with an adult rather than touching anything hot.
 
-☁️ Clouds can bring rain. Weather can be sunny, cloudy, windy or rainy.
+## Water can change 💧
+Water is liquid. When it freezes it becomes solid ice. A puddle can get smaller as liquid water changes into invisible water vapour in the air.
 
-🌍 Earth spins; the side facing the Sun has day.
+☀️ puddle → invisible water vapour → tiny cloud droplets → rain
 
-🧊 Water freezes into ice. A thermometer measures temperature. The Moon looks different through the month as we see different amounts of its sunlit side. Never look directly at the Sun.
+## Day and night 🌍
+Earth spins. A place facing the Sun has daytime; as Earth turns, that place can face away and have night. Never look directly at the Sun.
+
+## Save water 🚰
+Close a tap after using it. Water is needed by people, plants and animals.
 
 ## 💡 Did you know?
-
-Water can rise into the air as invisible water vapour and later form clouds. The water cycle keeps water moving! [Learn more](https://water.usgs.gov/edu/watercycle-kids-beg.html)
+Air can hold invisible water vapour. When it cools, some vapour can form tiny liquid droplets; clouds are made of tiny droplets or ice crystals. [USGS: water cycle for kids](https://water.usgs.gov/edu/watercycle-kids-beg.html)
 
 ## Try it
-
-Look out a window. Which word describes today’s weather?
+Compare weather today and yesterday. What can you observe safely from a window?

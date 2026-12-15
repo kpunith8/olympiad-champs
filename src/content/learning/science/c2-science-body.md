@@ -1,15 +1,17 @@
-👀 Our senses help us notice the world. Skin can feel a soft or rough surface.
+## Body helpers 🫁
+Your lungs help you breathe. Your heart pumps blood around your body. Teeth bite and chew food before you swallow it.
 
-🫁 Lungs help us breathe. 🦷 Teeth help us bite and chew.
+## Sense the world 👋
+Skin helps you feel roughness and softness. Eyes help you see and ears help you hear. Do not touch unknown hot or sharp objects to test them.
 
-🧼 Wash hands before eating; choose a variety of foods. Never touch electrical sockets or fire.
+## Food and habits 🥗
+Eating a variety of foods helps your body get different nutrients. Wash with soap and clean running water before eating and after using the toilet. Brush teeth twice a day.
 
-❤️ The heart pumps blood; the skull protects the brain. Teeth at the front help cut food. Leafy spinach is a plant food.
+## Safety detective ⚠️
+Never put fingers or objects into a socket. If a wire looks damaged, keep away and tell a trusted adult. Cross the road with an adult and watch for traffic.
 
 ## 💡 Did you know?
-
-Soap and water help remove germs from hands. Clean hands can help stop germs spreading before a meal. [Learn more](https://www.cdc.gov/clean-hands/faq/)
+Soap and rubbing help remove germs from hands; rinsing under clean running water washes them away. [CDC: clean hands](https://www.cdc.gov/clean-hands/faq/)
 
 ## Try it
-
-Name one sense you use to enjoy a favourite food.
+Look at a picture of a meal. Can you name three different foods on the plate?

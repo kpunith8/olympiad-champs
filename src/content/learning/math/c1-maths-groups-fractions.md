@@ -1,17 +1,15 @@
-# Groups and fair shares 🍪
+# Groups and fractions
 
-Equal groups have the **same number** in each group. 2 groups of 3 make **6**.
+🟡🟡 🟡🟡 🟡🟡 These are **3 equal groups of 2**. Count: 2 + 2 + 2 = 6.
 
-Sharing equally means giving everyone the same amount. A **half** is one of two equal parts.
+✖️ **Stretch idea — multiply** equal groups: 3 × 2 = 6. The first number tells how many groups; the second tells how many in each.
 
-**Try it:** Share 🍪 🍪 🍪 🍪 between two friends. How many each?
+🤝 **Share equally:** 6 stars shared between 2 children gives 3 each. Each share must have the same number, with nothing left over in this example.
 
-**Equal groups:** 2 + 2 + 2 = 3 groups of 2 = 6. Sharing 6 into 3 equal groups gives 2 in each.
+🍕 **Stretch idea:** A **half** means 1 of 2 equal parts; a **quarter** means 1 of 4 equal parts. The parts must be the same size.
 
-**Equal parts:** One quarter is one of four equal parts. Count the parts to find a fraction of a set.
+🔍 **Fraction of a set:** half of 6 is 3, because 6 shared equally into 2 groups makes 3 in each. Sharing fairly helps everyone get the same amount.
 
-**Fractions of a set:** To find one quarter of 12 beads, share them into 4 equal groups. Each group has 3 beads.
+🎯 **Try it:** Split 8 counters into 2 equal groups. Each group has 4.
 
-**Picture a half:** If 2 of 4 equal boxes are shaded, 2 boxes are shaded and 2 are not. The shaded half is 2 of 4.
-
-💡 **Did you know?** Sharing a sandwich into two equal pieces gives each friend one half. Fractions describe equal parts of a whole. [Explore fractions](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** Sharing equally helps people divide food fairly. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

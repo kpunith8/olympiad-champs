@@ -1,11 +1,19 @@
-## Explore word meanings 🔍
-**Quiet** and **silent** can have similar meanings. **Enter** and **leave** are opposites. Use the words around an unfamiliar word to work out what it might mean.
+## Grow your word power 🌱
+**Quiet** and **silent** are similar; **arrive** and **leave**, like **noisy** and **quiet**, are opposites. Similar words are not always interchangeable, so read the sentence too.
 
-**Star** and **car** rhyme. Clap **el-e-phant**: three syllables. A compound word combines smaller words: **tooth** + **brush** = **toothbrush**.
+## Sound and spelling 👂
+**Sea** and **see** sound alike but have different meanings and spellings: “I can **see** the **sea**.” These are homophones.
 
-## Order and spelling 🔤
-In a dictionary, **apple** comes before **apricot**: compare letters until they differ. Check spellings carefully.
+## Build and order
+Clap **win-dow**: it has two syllables. **Light** and **night** rhyme because their ending sounds match.
 
-“Rohan was thirsty, so he drank water.” The words around **thirsty** help explain why he drank. A baby dog is a **puppy**.
+A compound word joins smaller words: **tooth + brush = toothbrush**. To alphabetise **cloud** and **clown**, compare letters until they differ: d comes before w.
 
-💡 **Did you know?** Dictionaries can tell us not only a word’s meaning but also how it sounds. [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/apple)
+## Use context 🔍
+“The path was slippery, so we walked carefully.” The words suggest that it is easy to slide. Words often travel together too: we **make** a bed and **take** a turn.
+
+A **proverb** is a familiar saying that shares an idea. “Many hands make light work” suggests a task can be easier when people help together.
+
+**Try it:** Make a sentence using **see**. Find a two-part word in your home.
+
+💡 **Did you know?** A dictionary can tell you how to pronounce a word as well as what it means. [See an example](https://dictionary.cambridge.org/dictionary/english/word)

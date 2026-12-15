@@ -1,15 +1,18 @@
-🧻 A cloth can soak up a spill. A dry leaf and a stone feel different.
+## What is it made of? 🧸
+A cup may be made of plastic or metal. A towel is often made of cloth. The same kind of object can be made from different materials.
 
-🧺 Put waste in the right bin. Reuse a bag when you can.
+## Compare materials 💧
+A dry cloth can soak up a small water spill: it is **absorbent**. A clean plastic sheet keeps water from passing through easily.
 
-💧 Save water by closing the tap.
+A soft rubber band can bend and stretch. A wooden block is not easy to bend. Ask an adult before trying any object.
 
-🧲 A magnet attracts some metals, such as iron. Clear glass is usually transparent: we can see through it. A rubber band can bend; folding paper can be undone.
+## Care for our surroundings ♻️
+Put litter in the right bin. A reusable bag can be used again instead of taking a new bag each time.
+
+**Think:** Which would help dry a wet table: a dry cloth or a plastic sheet? Why?
 
 ## 💡 Did you know?
-
-Used paper can be made into new paper! Recycling rules vary by place, so ask an adult how to sort waste where you live. [Learn more](https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables)
+Using an item again is called **reuse**. It can mean making less waste. [US EPA: reduce and reuse](https://www.epa.gov/recycle/reduce-reuse-recycle-resources-students-and-educators)
 
 ## Try it
-
-Find a safe reusable object. How could you use it again?
+Look at your school bag. Name one object made of cloth and one made of another material.

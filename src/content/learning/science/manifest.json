@@ -12,7 +12,8 @@
       "Plant Seed Dispersal",
       "Plant Needs Light"
     ],
-    "lesson": "c1-science-plants.md"
+    "lesson": "c1-science-plants.md",
+    "emoji": "🌱"
   },
   {
     "id": "c1-science-animals",
@@ -25,7 +26,8 @@
       "animal-movement",
       "animal-young"
     ],
-    "lesson": "c1-science-animals.md"
+    "lesson": "c1-science-animals.md",
+    "emoji": "🐾"
   },
   {
     "id": "c1-science-body",
@@ -45,7 +47,8 @@
       "Body Lungs",
       "safety-fire"
     ],
-    "lesson": "c1-science-body.md"
+    "lesson": "c1-science-body.md",
+    "emoji": "🫀"
   },
   {
     "id": "c1-science-earth",
@@ -62,7 +65,8 @@
       "Water Use",
       "sky-weather"
     ],
-    "lesson": "c1-science-earth.md"
+    "lesson": "c1-science-earth.md",
+    "emoji": "🌍"
   },
   {
     "id": "c1-science-materials",
@@ -75,18 +79,80 @@
       "Materials Absorbency",
       "Waste Segregation"
     ],
-    "lesson": "c1-science-materials.md"
+    "lesson": "c1-science-materials.md",
+    "emoji": "🧲"
   },
   {
     "id": "c1-science-forces",
     "classNumber": 1,
     "subject": "science",
     "title": "Light, sound and looking closely",
-    "practiceTopics": [
-      "Sound Loudness",
-      "Logical reasoning: figures"
-    ],
-    "lesson": "c1-science-forces.md"
+    "practiceTopics": ["Sound Loudness", "Logical reasoning: figures"],
+    "lesson": "c1-science-forces.md",
+    "emoji": "💡"
+  },
+  {
+    "id": "c1-science-plant-kinds",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Trees, shrubs and little herbs",
+    "emoji": "🌳",
+    "practiceTopics": [],
+    "lesson": "c1-science-plant-kinds.md"
+  },
+  {
+    "id": "c1-science-animal-food",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "What do animals eat?",
+    "emoji": "🐯",
+    "practiceTopics": [],
+    "lesson": "c1-science-animal-food.md"
+  },
+  {
+    "id": "c1-science-animal-families",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Animal groups, babies and homes",
+    "emoji": "🐑",
+    "practiceTopics": [],
+    "lesson": "c1-science-animal-families.md"
+  },
+  {
+    "id": "c1-science-food-sources",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "From farm to plate",
+    "emoji": "🍚",
+    "practiceTopics": [],
+    "lesson": "c1-science-food-sources.md"
+  },
+  {
+    "id": "c1-science-homes",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Huts, flats and tents",
+    "emoji": "🏠",
+    "practiceTopics": [],
+    "lesson": "c1-science-homes.md"
+  },
+  {
+    "id": "c1-science-seasonal-clothes",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Clothes for sunny, rainy and cold days",
+    "emoji": "🧥",
+    "practiceTopics": [],
+    "lesson": "c1-science-seasonal-clothes.md"
+  },
+  {
+    "id": "c1-science-air",
+    "classNumber": 1,
+    "subject": "science",
+    "title": "Finding invisible air",
+    "emoji": "💨",
+    "practiceTopics": [],
+    "lesson": "c1-science-air.md"
   },
   {
     "id": "c2-science-plants",
@@ -99,19 +165,17 @@
       "Plant Seed Dispersal",
       "Plant Needs Light"
     ],
-    "lesson": "c2-science-plants.md"
+    "lesson": "c2-science-plants.md",
+    "emoji": "🌱"
   },
   {
     "id": "c2-science-animals",
     "classNumber": 2,
     "subject": "science",
     "title": "Animals and their homes",
-    "practiceTopics": [
-      "Animals",
-      "Habitats",
-      "Animal Body Covering"
-    ],
-    "lesson": "c2-science-animals.md"
+    "practiceTopics": ["Animals", "Habitats", "Animal Body Covering"],
+    "lesson": "c2-science-animals.md",
+    "emoji": "🐾"
   },
   {
     "id": "c2-science-body",
@@ -128,7 +192,8 @@
       "Body Lungs",
       "Teeth"
     ],
-    "lesson": "c2-science-body.md"
+    "lesson": "c2-science-body.md",
+    "emoji": "🫀"
   },
   {
     "id": "c2-science-earth",
@@ -145,7 +210,8 @@
       "Time and sky",
       "Earth"
     ],
-    "lesson": "c2-science-earth.md"
+    "lesson": "c2-science-earth.md",
+    "emoji": "🌍"
   },
   {
     "id": "c2-science-materials",
@@ -159,7 +225,8 @@
       "Waste Segregation",
       "Environment"
     ],
-    "lesson": "c2-science-materials.md"
+    "lesson": "c2-science-materials.md",
+    "emoji": "🧲"
   },
   {
     "id": "c2-science-forces",
@@ -177,7 +244,143 @@
       "Measurement",
       "Logical reasoning: figures"
     ],
-    "lesson": "c2-science-forces.md"
+    "lesson": "c2-science-forces.md",
+    "emoji": "💡"
+  },
+  {
+    "id": "c2-science-plant-kinds",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Sorting plants by their stems",
+    "emoji": "🌿",
+    "practiceTopics": [],
+    "lesson": "c2-science-plant-kinds.md"
+  },
+  {
+    "id": "c2-science-animal-kinds",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Pets, farm animals and wildlife",
+    "emoji": "🐄",
+    "practiceTopics": [],
+    "lesson": "c2-science-animal-kinds.md"
+  },
+  {
+    "id": "c2-science-organs",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "How body organs work together",
+    "emoji": "🫁",
+    "practiceTopics": [],
+    "lesson": "c2-science-organs.md"
+  },
+  {
+    "id": "c2-science-food",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "What different foods do for us",
+    "emoji": "🥗",
+    "practiceTopics": [],
+    "lesson": "c2-science-food.md"
+  },
+  {
+    "id": "c2-science-homes",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "How homes suit their surroundings",
+    "emoji": "🏘️",
+    "practiceTopics": [],
+    "lesson": "c2-science-homes.md"
+  },
+  {
+    "id": "c2-science-seasonal-clothes",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Why different fabrics work",
+    "emoji": "🧶",
+    "practiceTopics": [],
+    "lesson": "c2-science-seasonal-clothes.md"
+  },
+  {
+    "id": "c2-science-family",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Families and family trees",
+    "emoji": "👪",
+    "practiceTopics": [],
+    "lesson": "c2-science-family.md"
+  },
+  {
+    "id": "c2-science-jobs",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Jobs in our community",
+    "emoji": "🧑‍🌾",
+    "practiceTopics": [],
+    "lesson": "c2-science-jobs.md"
+  },
+  {
+    "id": "c2-science-traffic",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Road signs and safe crossings",
+    "emoji": "🚦",
+    "practiceTopics": [],
+    "lesson": "c2-science-traffic.md"
+  },
+  {
+    "id": "c2-science-transport",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Travel by land, water and air",
+    "emoji": "🚂",
+    "practiceTopics": [],
+    "lesson": "c2-science-transport.md"
+  },
+  {
+    "id": "c2-science-communication",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "How messages travel",
+    "emoji": "📻",
+    "practiceTopics": [],
+    "lesson": "c2-science-communication.md"
+  },
+  {
+    "id": "c2-science-air",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Air, gases and pollution",
+    "emoji": "🌬️",
+    "practiceTopics": [],
+    "lesson": "c2-science-air.md"
+  },
+  {
+    "id": "c2-science-water-cycle",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "A raindrop’s journey",
+    "emoji": "🌧️",
+    "practiceTopics": [],
+    "lesson": "c2-science-water-cycle.md"
+  },
+  {
+    "id": "c2-science-rocks",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Rocks and their mineral clues",
+    "emoji": "🪨",
+    "practiceTopics": [],
+    "lesson": "c2-science-rocks.md"
+  },
+  {
+    "id": "c2-science-space",
+    "classNumber": 2,
+    "subject": "science",
+    "title": "Earth, the Moon and the stars",
+    "emoji": "🌎",
+    "practiceTopics": [],
+    "lesson": "c2-science-space.md"
   },
   {
     "id": "c3-science-plants",
@@ -191,19 +394,17 @@
       "Plant Seed Dispersal",
       "Plant Needs Light"
     ],
-    "lesson": "c3-science-plants.md"
+    "lesson": "c3-science-plants.md",
+    "emoji": "🌱"
   },
   {
     "id": "c3-science-animals",
     "classNumber": 3,
     "subject": "science",
     "title": "Animals and their homes",
-    "practiceTopics": [
-      "Animals",
-      "Habitats",
-      "Animal Body Covering"
-    ],
-    "lesson": "c3-science-animals.md"
+    "practiceTopics": ["Animals", "Habitats", "Animal Body Covering"],
+    "lesson": "c3-science-animals.md",
+    "emoji": "🐾"
   },
   {
     "id": "c3-science-body",
@@ -214,15 +415,14 @@
       "Body",
       "Safety",
       "Senses",
-      "Food",
       "Hygiene",
       "Sense Touch",
-      "Food Variety",
       "Safety Electrical",
       "Body Lungs",
       "Teeth"
     ],
-    "lesson": "c3-science-body.md"
+    "lesson": "c3-science-body.md",
+    "emoji": "🫀"
   },
   {
     "id": "c3-science-earth",
@@ -238,7 +438,8 @@
       "Water Use",
       "Earth"
     ],
-    "lesson": "c3-science-earth.md"
+    "lesson": "c3-science-earth.md",
+    "emoji": "🌍"
   },
   {
     "id": "c3-science-materials",
@@ -252,7 +453,8 @@
       "Waste Segregation",
       "Environment"
     ],
-    "lesson": "c3-science-materials.md"
+    "lesson": "c3-science-materials.md",
+    "emoji": "🧲"
   },
   {
     "id": "c3-science-forces",
@@ -268,6 +470,106 @@
       "Measurement",
       "Logical reasoning: figures"
     ],
-    "lesson": "c3-science-forces.md"
+    "lesson": "c3-science-forces.md",
+    "emoji": "💡"
+  },
+  {
+    "id": "c3-science-plant-types",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Trees, herbs and climbing plants",
+    "emoji": "🌳",
+    "practiceTopics": [],
+    "lesson": "c3-science-plant-types.md"
+  },
+  {
+    "id": "c3-science-birds",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Birds, beaks, feet and nests",
+    "emoji": "🐦",
+    "practiceTopics": [],
+    "lesson": "c3-science-birds.md"
+  },
+  {
+    "id": "c3-science-nutrition",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Nutrients and a balanced plate",
+    "emoji": "🥗",
+    "practiceTopics": ["Food", "Food Variety"],
+    "lesson": "c3-science-nutrition.md"
+  },
+  {
+    "id": "c3-science-houses",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Houses and their surroundings",
+    "emoji": "🏘️",
+    "practiceTopics": [],
+    "lesson": "c3-science-houses.md"
+  },
+  {
+    "id": "c3-science-fibres",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "From fibre to fabric",
+    "emoji": "🧶",
+    "practiceTopics": [],
+    "lesson": "c3-science-fibres.md"
+  },
+  {
+    "id": "c3-science-transport",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Transport and journey planning",
+    "emoji": "🚆",
+    "practiceTopics": [],
+    "lesson": "c3-science-transport.md"
+  },
+  {
+    "id": "c3-science-communication",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Sending and receiving messages",
+    "emoji": "📬",
+    "practiceTopics": [],
+    "lesson": "c3-science-communication.md"
+  },
+  {
+    "id": "c3-science-planets",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "The Sun, planets and moons",
+    "emoji": "🪐",
+    "practiceTopics": [],
+    "lesson": "c3-science-planets.md"
+  },
+  {
+    "id": "c3-science-stars",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Stars and constellations",
+    "emoji": "✨",
+    "practiceTopics": [],
+    "lesson": "c3-science-stars.md"
+  },
+  {
+    "id": "c3-science-soil",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Soil, roots and water",
+    "emoji": "🪴",
+    "practiceTopics": [],
+    "lesson": "c3-science-soil.md"
+  },
+  {
+    "id": "c3-science-air",
+    "classNumber": 3,
+    "subject": "science",
+    "title": "Air, wind and invisible gases",
+    "emoji": "🌬️",
+    "practiceTopics": [],
+    "lesson": "c3-science-air.md"
   }
 ]

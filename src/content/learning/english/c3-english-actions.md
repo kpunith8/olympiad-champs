@@ -1,11 +1,15 @@
-## When did it happen? ⏰
-Verbs tell actions or states. “I **read** now.” “I **played** yesterday.” Some past forms change differently: “We **went** home.” The sentence tells us when.
+## Verbs in time ⏰
+Today she **plays**. Yesterday she **played**. Tomorrow she **will play**. Some past forms are irregular: go → **went**, sing → **sang**.
 
-## More detail 🎨
-An adjective describes a noun: “a **brave** mouse”. An adverb can describe an action: “The mouse ran **quickly**.”
+## Match the subject
+“One bird **flies**; two birds **fly**.” A verb must fit the subject. “She **has**” but “they **have**”.
 
-Try describing a bird and the way it flies.
+## Describe what and how
+An **adjective** describes a noun: “a **brave** mouse”. An **adverb** can describe an action: “the mouse ran **quickly**”.
 
-Time words guide the verb: “Yesterday we **went**; tomorrow we **will go**.” Match the verb to who does it: “My sister **runs**; my friends **run**.”
+## Same word, new job 🔍
+“The **fast** train moves **fast**.” The first **fast** describes the train; the second tells how it moves.
 
-💡 **Did you know?** Some adverbs look the same as adjectives: **fast** can describe a car or how it moves. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/fast)
+**Try it:** Describe a movement with an adverb, then tell it as something that happened yesterday.
+
+💡 **Did you know?** Some adverbs, including **fast**, have the same form as adjectives. [Explore fast](https://dictionary.cambridge.org/dictionary/english/fast)

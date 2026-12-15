@@ -1,19 +1,19 @@
-# Measure our world 📏
+# Measuring, time and money
 
-A ruler helps compare **length**. A clock helps tell **time**. Money helps us pay for things.
+📏 **Length** tells how long: measure a pencil in centimetres (cm). Start at the ruler’s zero mark.
 
-There are **7 days** in a week. If a toy costs ₹5 and you pay ₹10, the change is ₹5.
+⚖️ **Mass** tells how heavy; grams and kilograms are units. 🥛 **Capacity** tells how much a container holds; litres and millilitres measure capacity.
 
-**Try it:** Find an object longer than your hand.
+🕒 **Time:** half past 3 is 3:30; the long hand is at 6. The long hand points to minutes and the short hand points to the hour.
 
-**Length and capacity:** Centimetres can measure a pencil; litres can measure water in a bottle.
+📅 A week has 7 days. A calendar helps us count dates. 60 minutes = 1 hour, so half an hour is 30 minutes.
 
-**Time:** A calendar shows days and months. To find time passed, count forward from the start.
+💰 **Money:** a ₹26 book paid for with ₹50 gives ₹24 change. Add prices for a total; subtract the price from the amount paid to find change.
 
-**Money:** Add prices to find a total. Subtract the total from the money paid to find change.
+🌡️ A thermometer measures temperature in degrees Celsius (°C). A higher reading is warmer.
 
-**Clock tip:** At 3 o’clock, the hour hand points to 3 and the minute hand points to 12. Count forward to find how much time passes.
+🔄 **Useful conversions:** 100 cm = 1 m, 1,000 mL = 1 L, 1,000 g = 1 kg and 100 paise = ₹1.
 
-**Capacity:** 600 mL − 200 mL = 400 mL. **Days:** Three days after Tuesday is Friday.
+🎯 **Try it:** A class starts at 3 o’clock and lasts 1 hour. It ends at 4 o’clock.
 
-💡 **Did you know?** A ruler uses equal-sized units, so people can describe and compare lengths. [Explore measurement](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** Clocks, rulers and measuring cups help us describe the world with shared units. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

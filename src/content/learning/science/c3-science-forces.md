@@ -1,15 +1,17 @@
-👋 A force is a push or pull that can change how an object moves.
+## Forces change motion 🛒
+A **force** is a push or pull. A push can start a still toy car moving; a pull can change its direction. Gravity pulls objects towards Earth.
 
-💡 When an opaque object blocks light, it can make a shadow. 🔊 Vibrations can produce sound.
+## Light and shadows 🔦
+A light source produces light. An opaque object blocks light and can form a shadow. Clear glass allows much light through. Never look directly at the Sun or shine a bright torch into eyes.
 
-📏 Measure with a suitable unit and check repeating patterns carefully.
+## Sound and vibration 🎵
+Sound begins with vibration: a back-and-forth movement. A vibrating string makes nearby air vibrate. Loudness and pitch are different: loudness is how loud or quiet a sound seems; pitch is how high or low it sounds.
 
-🌍 Gravity pulls a tossed ball back down. A lamp changes electrical energy into light. A pencil can be measured in centimetres.
+## Measure and reason 📏
+Use the same unit and starting point when comparing lengths. In ▲ ▲ ● ▲ ▲ ●, the next figure is ▲: the three-shape group repeats.
 
 ## 💡 Did you know?
-
-Sounds are linked to vibrations. A plucked rubber band moves back and forth as it makes a sound. [Learn more](https://hirshhorn.si.edu/explore/play-with-sound/)
+Sound needs material to travel through, such as air or water. It cannot travel through a vacuum with no material. [NASA: anatomy of a wave](https://science.nasa.gov/ems/02_anatomy/)
 
 ## Try it
-
-Clap gently, then a little harder. Which sound is louder?
+Gently pluck a stretched elastic band held by an adult. Can you see it move as it makes a sound?

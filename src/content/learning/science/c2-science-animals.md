@@ -1,15 +1,16 @@
-🏠 An animal’s habitat is the place where it lives and finds what it needs.
+## A home with what an animal needs 🏡
+A **habitat** is the place a living thing lives. It must provide suitable food, water and shelter. A pond can be a habitat for a fish.
 
-🐟 Fish live in water; 🐫 camels live in dry places.
+## Look for clues 🐦 🐟
+Birds have feathers; fish have fins and usually scales. A fish uses fins to move and gills to take oxygen from water. Insects have six legs.
 
-🐦 Feathers cover birds. Fur covers many mammals.
+## Living in different places 🐪
+Camels can live in dry habitats. Their broad feet help them walk on sand. A frog may live in and near water; a bird may use a tree for food or shelter.
 
-🐟 Many fish breathe through gills. 🐜 An insect has six legs. A camel’s broad feet help it walk on sand.
+**Think it through:** A bird visits a tree for food and shelter. The tree is part of its habitat. Different animals may share the same habitat.
 
 ## 💡 Did you know?
-
-Some animals blend into their surroundings. An Arctic fox has a white coat in winter that can help it blend into snow. [Learn more](https://education.nationalgeographic.org/resource/camouflage/)
+Even a small part of a habitat, such as the space beneath a log, can provide shelter for living things. [National Geographic: habitats and microhabitats](https://education.nationalgeographic.org/resource/resource-library-habitats-and-microhabitats/)
 
 ## Try it
-
-Choose an animal. How does its body help it move or stay safe?
+Imagine a fish in a pond. Name one thing it needs and where it might find shelter.

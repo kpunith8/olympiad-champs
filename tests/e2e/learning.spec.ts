@@ -243,11 +243,30 @@ test("lesson ideas remain visible and readable on a narrow screen", async ({
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/learn/c1-maths-numbers");
-  await expect(page.getByText(/odd numbers leave one unpaired/i)).toBeVisible();
+  await expect(
+    page.getByText(/7 has one left over, so it is odd/i),
+  ).toBeVisible();
   await expect(page.locator("main h1")).toHaveCount(1);
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth,
     ),
   ).toBe(true);
+});
+
+test("students can open new class-specific lessons and start their quizzes", async ({
+  page,
+}) => {
+  for (const [grade, subject, slug, title] of [
+    [1, "maths", "jumps", "Addition on a number line"],
+    [2, "science", "rocks", "Rocks and their mineral clues"],
+    [3, "english", "homophones", "Homophones in context"],
+  ] as const) {
+    await page.goto(`/learn?class=${grade}&subject=${subject}`);
+    await page.getByRole("link", { name: new RegExp(title) }).click();
+    await expect(page).toHaveURL(`/learn/c${grade}-${subject}-${slug}`);
+    await expect(page.getByRole("heading", { name: title })).toBeVisible();
+    await page.getByRole("button", { name: /take a quiz/i }).click();
+    await expect(page.getByText("Question 1 of 5")).toBeVisible();
+  }
 });

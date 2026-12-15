@@ -84,6 +84,15 @@ test("signed-in pages share navigation and show the selected page", async ({
       url: "http://127.0.0.1:3101",
     },
   ]);
+
+  // Compile both destinations before opening the browser page. Next dev can
+  // otherwise reload the current route while a link click is in flight.
+  for (const path of ["/dashboard/practice", "/learn"]) {
+    const response = await page.request.get(path);
+
+    await expect(response).toBeOK();
+  }
+
   await goto(page, "/settings");
   const nav = page.getByRole("navigation", { name: "Dashboard navigation" });
 
@@ -136,4 +145,23 @@ test("the whole practice subject card opens practice", async ({
   await expect(card).toHaveCSS("text-decoration-line", "none");
   await card.click({ position: { x: 10, y: 10 } });
   await expect(page).toHaveURL(/\/practice\/1\?subject=maths/);
+});
+
+test("an expired session opens the public landing page without starting login", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    { name: "fixture-session", value: "expired", url: "http://127.0.0.1:3101" },
+  ]);
+  const loginRequests: string[] = [];
+
+  page.on("request", (request) => {
+    if (new URL(request.url()).pathname === "/api/auth/login")
+      loginRequests.push(request.url());
+  });
+  await goto(page, "/");
+  await expect(page.getByRole("link", { name: "Log In" })).toBeVisible();
+  await expect(page).toHaveURL("http://127.0.0.1:3101/");
+  expect(loginRequests).toEqual([]);
 });

@@ -18,16 +18,25 @@ import { redirect } from "next/navigation";
 
 const classes = Array.from({ length: 10 }, (_, index) => index + 1);
 
-export default async function Home() {
+async function hasActiveSession() {
   const configured =
     process.env.KINDE_CLIENT_ID &&
     process.env.KINDE_CLIENT_SECRET &&
     process.env.KINDE_ISSUER_URL;
-  const signedIn = configured
-    ? await getKindeServerSession().isAuthenticated()
-    : false;
 
-  if (signedIn) redirect("/dashboard");
+  if (!configured) return false;
+
+  // isAuthenticated() can send expired sessions to login on this public route.
+  const auth = getKindeServerSession();
+  const token = await auth.getAccessToken();
+
+  if (!token?.exp || token.exp * 1000 <= Date.now()) return false;
+
+  return Boolean((await auth.getUser())?.id);
+}
+
+export default async function Home() {
+  if (await hasActiveSession()) redirect("/dashboard");
 
   return (
     <>

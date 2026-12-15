@@ -1,15 +1,18 @@
-🧽 Absorbent materials soak up liquid; flexible materials bend. Test a small, safe sample to compare.
+## Solids, liquids and gases 🧊 💧 💨
+A solid keeps its shape unless a force changes it. A liquid flows and takes the shape of its container. A gas spreads to fill its container.
 
-♻️ Reduce what you use, reuse what you can, and sort recyclable waste using local rules.
+Water can freeze into ice and ice can melt. These changes can be reversed by warming or cooling; no new material needs to be made.
 
-🌱 Clean habitats help plants and animals.
+## Choose by properties 🔍
+A sponge is absorbent; it soaks up liquid. A rubber band is flexible; it can bend. Clear glass is transparent, while cardboard is opaque. Some metals are attracted to a magnet, but not all metals are.
 
-🧲 A magnet attracts some metals, such as iron. Clear glass is usually transparent. A waterproof raincoat keeps rain out; folding paper can be undone.
+## Care for the environment ♻️
+Reduce waste by using less; reuse a container; recycle suitable materials into new products. Recycling rules differ by place, so check with an adult before sorting.
+
+**Think:** For a rain cover, choose a waterproof material rather than an absorbent towel. Explain why.
 
 ## 💡 Did you know?
-
-Used paper can be made into new paper! Recycling rules vary by place, so ask an adult how to sort waste where you live. [Learn more](https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables)
+Reusing or repairing an item can reduce the need for new materials. [US EPA: waste and the environment](https://www.epa.gov/climate-change/what-you-can-do-about-climate-change-waste)
 
 ## Try it
-
-Find a safe reusable object. How could you use it again?
+Sort three safe objects by one property, such as flexible or rigid. Can one object have more than one property?

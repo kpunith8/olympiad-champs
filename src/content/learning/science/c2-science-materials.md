@@ -1,15 +1,16 @@
-🧽 An absorbent material can soak up water. A flexible material can bend without breaking.
+## Materials have properties 🧽
+A material’s **property** describes what it is like. A dry sponge can soak up water, so it is absorbent. A waterproof raincoat helps keep rain from passing through.
 
-♻️ Reuse an item when possible. Ask an adult about local waste sorting rules.
+A soft rubber band bends and stretches. A rigid wooden ruler is hard to bend. Transparent clear glass lets much light through; opaque cardboard blocks light. Handle glass only with an adult.
 
-🌿 Keeping our surroundings clean helps living things.
+## Compare and choose 🔍
+For a small spill, choose a dry cloth rather than a waterproof sheet: the cloth can soak up liquid. Choose a waterproof material for an umbrella.
 
-🧲 A magnet attracts some metals, such as iron. Clear glass is usually transparent. A waterproof raincoat keeps rain out; folding paper can be undone.
+## Reduce, reuse, recycle ♻️
+**Reduce** means use less. **Reuse** means use an item again. **Recycle** means used materials are processed into new products. Ask an adult about local bin rules.
 
 ## 💡 Did you know?
-
-Used paper can be made into new paper! Recycling rules vary by place, so ask an adult how to sort waste where you live. [Learn more](https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables)
+Using a reusable bottle or bag many times can reduce the number of disposable items needed. [US EPA: reduce, reuse and recycle](https://www.epa.gov/recycle/reduce-reuse-recycle-resources-students-and-educators)
 
 ## Try it
-
-Find a safe reusable object. How could you use it again?
+Name a safe object that bends and one that stays stiff. How does each property help?

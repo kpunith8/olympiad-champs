@@ -1,17 +1,15 @@
-# Read pictures and data 📊
+# Pictures and data
 
-Pictures can show counts. If each ⭐ means **one** book, ⭐ ⭐ ⭐ means **3 books**.
+📊 **A table** puts information in rows. For example: cats 3, dogs 5. Dogs are greater; 5 − 3 = 2 more dogs.
 
-Always check the **key**: it tells you how many each picture stands for.
+🖼️ A **pictograph** uses pictures. Read its key first: if ⭐ = 2 books, ⭐⭐ represents 2 + 2 = 4 books.
 
-**Try it:** Draw 2 stars. If each is one book, how many books are shown?
+🔑 **Scale matters:** if ● = 3 stickers, ●● represents 6 stickers. Never count just the pictures when each picture stands for more than one.
 
-**Compare:** If one row has 4 dots and another has 2, the first has 2 more. A table can show the same counts with numbers.
+➕ **Combine:** if one row has 4 and another has 3, the two rows total 7.
 
-**Use the key:** If each picture stands for 2, three pictures mean 2 + 2 + 2 = 6.
+🔎 **Compare:** to find “how many more”, subtract the smaller total from the larger total.
 
-**Read a table:** If the table says cats: 3, dogs: 5, there are 2 more dogs. A table uses rows and numbers to show information.
+🎯 **Try it:** A key says ● = 2 votes. ●●● means 6 votes.
 
-**Most:** Look for the largest number or longest row after checking the key.
-
-💡 **Did you know?** A picture graph can help us compare things, such as the books different children have read. [Explore data](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** A picture graph can make a list of counts easier to compare at a glance. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
