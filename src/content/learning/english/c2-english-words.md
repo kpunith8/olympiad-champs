@@ -1,11 +1,15 @@
-## Word detectives 🔍
-Opposites have different meanings: **arrive** and **leave**. Similar words can share a meaning: **glad** and **happy**. A sentence can give clues to a new word.
+## Find word partners 🔍
+**Glad** and **happy** mean nearly the same. **Full** and **empty**, and **early** and **late**, are opposites. Look at a whole sentence before choosing a meaning.
 
-**Moon** and **spoon** rhyme. Clap **but-ter-fly**: three syllables. **Rain** + **bow** makes **rainbow**.
+## Picture the meaning 🖼️
+A **whisper** is a very quiet way to speak. A **scarf** is something we wear. A lion **roars** and a sheep **bleats**.
 
-## Sort and spell 🔤
-Use alphabetical order to find words: ant, bee, cat. Look carefully at each letter when spelling.
+## Play with words 🧩
+**Sun + shine = sunshine**. **Boat** and **goat** rhyme at the end. Clap **um-brel-la**: three syllables or beats.
 
-A baby dog is a **puppy**; a baby cat is a **kitten**. “Rohan was thirsty, so he drank water”: the sentence tells us **why** he drank.
+## Alphabet and spelling
+Compare the first different letter: **ant** comes before **bee**. Unscramble **t, a, p** to make **tap**. Words that often go together include “make a bed”.
 
-💡 **Did you know?** A dictionary can show a word’s spelling and meaning. It is a useful word-finding tool! [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/apple)
+**Try it:** Choose an opposite for “arrive”. Make a new compound word using “rain”.
+
+💡 **Did you know?** Dictionaries can show spelling, meaning and pronunciation—useful when a word is new. [See an example](https://dictionary.cambridge.org/dictionary/english/word)

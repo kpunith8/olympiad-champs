@@ -1,15 +1,17 @@
-👀 Eyes see. 👂 Ears hear. 👃 Nose smells. 👅 Tongue tastes. ✋ Skin feels touch.
+## Your senses 👀 👂
+Eyes help you see and ears help you hear. Your skin can feel that a blanket is soft or a surface is rough. Use safe objects when exploring.
 
-🥗 Eat different foods and drink clean water. 🧼 Wash hands with soap and water before eating.
+## Breathe, eat, move 🫁
+Your lungs help you breathe. Teeth help bite and chew food. Rice, dal and vegetables are different foods that can be part of a varied meal.
 
-⚡ Do not touch sockets. Tell an adult about fire.
+## Healthy habits 🧼
+Wash hands with soap and clean running water before eating and after the toilet. Brush teeth with an adult’s help.
 
-🫁 Lungs help us breathe; ❤️ the heart pumps blood. Cross roads with an adult at a safe crossing, looking and listening for traffic.
+## Stay safe ⚠️
+Keep fingers and objects away from electrical sockets. If you see fire or smoke, move away and tell an adult. Cross roads with a trusted adult.
 
 ## 💡 Did you know?
-
-Soap and water help remove germs from hands. Clean hands can help stop germs spreading before a meal. [Learn more](https://www.cdc.gov/clean-hands/faq/)
+Soap and rubbing help lift germs from your hands so water can rinse them away. [CDC: clean hands](https://www.cdc.gov/clean-hands/faq/)
 
 ## Try it
-
-Name one sense you use to enjoy a favourite food.
+With a safe clean cloth, touch it gently. Is it smooth or rough? Which sense helped?

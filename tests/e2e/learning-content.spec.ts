@@ -5,12 +5,18 @@ import { splitLessonFact } from "../../src/lib/learning-lesson";
 import { topics } from "../../src/lib/learning-content";
 
 const root = path.join(process.cwd(), "src/content");
+const normalizeQuestion = (question: string) =>
+  question
+    .toLocaleLowerCase("en")
+    .replace(/[^\p{L}\p{N}]+/gu, " ")
+    .trim();
 
 test("each practice topic has one lesson and each lesson has five answerable questions", async () => {
   const quizBank: Record<
     string,
     {
       id: string;
+      question: string;
       options: string[];
       answer: string;
       explanation: string;
@@ -20,6 +26,7 @@ test("each practice topic has one lesson and each lesson has five answerable que
     await readFile(path.join(root, "learning/quizzes.json"), "utf8"),
   );
   const ids = new Set<string>();
+  const prompts = new Map<string, string>();
 
   for (const topic of topics) {
     expect(ids.has(topic.id)).toBe(false);
@@ -39,6 +46,23 @@ test("each practice topic has one lesson and each lesson has five answerable que
 
     expect(quiz).toHaveLength(5);
     expect(new Set(quiz.map((q) => q.id)).size).toBe(5);
+    // A quiz should not ask the same question twice, even with case or punctuation differences.
+    const normalizedQuestions = quiz.map((q) => normalizeQuestion(q.question));
+
+    expect(normalizedQuestions.every(Boolean), topic.id).toBe(true);
+
+    for (const prompt of normalizedQuestions) {
+      expect(
+        prompts.get(prompt),
+        `${topic.id} repeats "${prompt}"`,
+      ).toBeUndefined();
+      prompts.set(prompt, topic.id);
+    }
+
+    expect(
+      new Set(quiz.map((q) => q.difficulty)).size,
+      topic.id,
+    ).toBeGreaterThan(1);
 
     for (const q of quiz) {
       expect(new Set(q.options).size).toBe(q.options.length);
@@ -58,6 +82,22 @@ test("each practice topic has one lesson and each lesson has five answerable que
           "utf8",
         ),
       );
+
+      const practicePrompts = new Set<string>(
+        bank.questions.map((q: { prompt: string }) =>
+          normalizeQuestion(q.prompt),
+        ),
+      );
+
+      for (const topic of topics.filter(
+        (t) => t.classNumber === classNumber && t.subject === subject,
+      )) {
+        for (const item of quizBank[topic.id])
+          expect(
+            practicePrompts.has(normalizeQuestion(item.question)),
+            `${topic.id}: ${item.question}`,
+          ).toBe(false);
+      }
 
       for (const question of bank.questions) {
         expect(

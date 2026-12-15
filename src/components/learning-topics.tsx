@@ -5,27 +5,6 @@ import {
   GuestProgressNotice,
 } from "@/components/guest-progress";
 
-const topicEmoji: Record<string, string> = {
-  numbers: "🔢",
-  "add-subtract": "➕",
-  "groups-fractions": "🍕",
-  shapes: "🔺",
-  patterns: "🧩",
-  measure: "⏰",
-  data: "📊",
-  plants: "🌱",
-  animals: "🐾",
-  body: "🫀",
-  earth: "🌍",
-  materials: "🧲",
-  forces: "💡",
-  words: "🔤",
-  naming: "🐈",
-  actions: "🏃",
-  sentences: "✏️",
-  reading: "📖",
-};
-
 export function LearningTopics({
   topics,
   saved,
@@ -62,9 +41,7 @@ export function LearningTopics({
           <article key={topic.id} className="learn-topic-row">
             <Link className="learn-topic-card" href={`/learn/${topic.id}`}>
               <span className="learn-topic-emoji" aria-hidden="true">
-                {topicEmoji[
-                  topic.id.replace(/^c[123]-(maths|science|english)-/, "")
-                ] ?? "📘"}
+                {topic.emoji}
               </span>
               <div className="learn-topic-copy">
                 <h2>{topic.title}</h2>

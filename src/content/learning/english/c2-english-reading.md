@@ -1,11 +1,15 @@
-## Find a clue 🔎
-“Dark clouds gathered. Leela packed an umbrella before leaving.” What might Leela expect? She may expect rain: the clouds and umbrella are clues, not a promise.
+## Find the answer 📖
+Read: “On Tuesday, Dev placed a blue pot by the door.” **When?** Tuesday. **Where?** By the door. The text gives these answers directly.
 
-Look for who did what, then use clues and what you know to make a sensible guess.
+## Think beyond the words 🔍
+“Dev picked up a raincoat as dark clouds gathered.” Dev may expect rain. “May” matters: the clues suggest an idea but do not promise it.
+
+## Notice and invitation
+“Art club: Friday, 4 pm, Room 2.” Scan for the **day**, **time** and **place** before answering.
 
 ## Talk kindly 👋
-If you interrupt, say “Excuse me.” If you accidentally bump into someone, say “I’m sorry.” What might you say when a friend helps you?
+Use “Excuse me” to get attention politely; say “Thank you” when someone helps. If you bump into someone, “Sorry” can help. Ask “May I borrow your pencil?” before taking it.
 
-Some answers are right in the sentence: “A bus arrived at ten.” When did it arrive? **At ten.**
+**Try it:** In the club notice, point to the time. What question would you ask to find the place?
 
-💡 **Did you know?** We can use **excuse me** to politely get someone’s attention. [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/excuse-me)
+💡 **Did you know?** An invitation can help people know when and where to meet. [Explore invitations](https://dictionary.cambridge.org/dictionary/english/invitation)

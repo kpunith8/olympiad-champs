@@ -1,13 +1,15 @@
-## Name it! 🐱
-A **noun** names a person, animal, place or thing: **girl**, **cat**, **park**, **ball**.
+## Name it 🐱
+A **noun** names a person, animal, place or thing: **teacher**, **cat**, **park**, **ball**.
 
-🐱 One **cat** → 🐱🐱 two **cats**. Many naming words add **s** for more than one.
+## One and many
+🍎 One apple → 🍎🍎 two **apples**. One box → two **boxes**. One baby → two **babies**.
 
-## Swap the name 🔄
-“Mira has a ball. **She** throws it.” **She** stands for Mira. “Give the ball to **her**.”
+## Swap a name 🔄
+“Meera has a kite. **She** flies it.” **She** stands for Meera. “Give it to **her**.” “Meera and I fly kites” can become “**We** fly kites”. “The children play. **They** are happy.” “Give a kite to Meera and me” can become “Give it to **us**”.
 
-Say **a** ball but **an** apple. Listen to the first sound: **a** before a consonant sound, **an** before a vowel sound.
+## A or an?
+Say **a** dog 🐕, but **an** egg 🥚. Listen to the next sound: **an** comes before a vowel sound.
 
-Some plurals change differently: one **box**, two **boxes**; one **baby**, two **babies**. “Maya and I made a card. Dad thanked **us**.” **They** can stand for more than one person.
+**Try it:** Name one thing near you. How would you say there are two?
 
-💡 **Did you know?** Pronouns help us talk about someone without repeating their name. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/pronouns_2)
+💡 **Did you know?** A pronoun can take the place of a name so we need not repeat it. [See pronouns](https://dictionary.cambridge.org/grammar/british-grammar/pronouns_2)

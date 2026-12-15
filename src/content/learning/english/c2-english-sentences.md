@@ -1,10 +1,15 @@
-## Join and arrange 🧱
-A sentence puts words in an order that makes sense: “The bird sings.” **And** joins ideas; **but** can show a difference: “It is small **but** strong.”
+## Build a clear sentence 🧩
+Put words in an order that makes sense: “The little bird sings.” Start with a capital letter and end a statement with a full stop.
 
-**In**, **on** and **under** tell where. **Who** asks about a person; **where** asks about a place. End a question with **?** and an excited exclamation with **!**
+## Ask, tell and exclaim
+“Where is the nest**?**” asks about a place; **when** can ask about time. “Please open the window**.**” makes a request. “What a surprise**!**” shows excitement.
 
-“I am” can become **I’m**. The apostrophe shows missing letters. A command such as “Please open the door” asks someone to do something.
+## Position and movement 📦
+The ball is **under** the table if it is below it. A rabbit goes **into** a burrow when it moves from outside to inside. If Ali is on one side of Mira and Tara on the other, Mira is **between** them.
 
-**Between** means in the middle of two things. **Into** shows movement inside. **When** asks about time. “I can’t” is short for “I cannot”; **because** can give a reason.
+## Link ideas and shorten
+“I ran **but** Ravi walked.” **But** shows a contrast; **because** gives a reason. A contraction joins words: **I am → I’m**, **cannot → can’t**. An apostrophe marks missing letters.
 
-💡 **Did you know?** An apostrophe in a contraction marks where letters are left out. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/contraction)
+**Try it:** Add a mark to “Where is my book” and say why you chose it.
+
+💡 **Did you know?** In a contraction, an apostrophe can show where letters have been left out. [See contractions](https://dictionary.cambridge.org/grammar/british-grammar/contraction)

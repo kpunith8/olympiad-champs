@@ -1,11 +1,17 @@
-## Picture words 🐈
-A **cat** says meow. A **dog** says woof. What sound does a cow make?
+## Words are clues 🐾
+🐶 A dog says **woof**. A baby dog is a **puppy**. 🐱 A baby cat is a **kitten**. A bird may sit in a **nest**; an **umbrella** can help keep rain off you.
 
-## Word detectives 🔍
-**Big** and **small** are opposites. Words with similar meanings can be friends: **tiny** and **small**.
+Family words can name relationships: **aunt** and **uncle** are family words.
 
-Say **cat**, **bat**: they rhyme! Clap **sun-shine**: two beats. Put **sun** and **flower** together: **sunflower**. The alphabet helps us find words: apple comes before ball. Spell **cat**: c-a-t.
+## Opposites and friends
+⬆️ **Up** and ⬇️ **down** are opposites. **Glad** and **happy** have similar meanings. **Noisy** and **quiet** are opposites; **tiny** and **small** are similar.
 
-🐶 A baby dog is a **puppy**; 🐱 a baby cat is a **kitten**. In a sentence, nearby words can help you guess a word’s meaning: thirsty Ravi drinks water.
+## Listen and build
+🐸 **Frog** rhymes with **log**: the ending sounds match. **Sun + flower = sunflower**. Clap **but-ter-fly**: three beats.
 
-💡 **Did you know?** A dictionary can tell you what a word means and how it is spelled. Try finding a new word! [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/apple)
+## Word detective 🔍
+Put **ball** before **cat**: b comes before c. Unscramble **p, e, n** to make **pen**. Choose the word that fits: “I was sleepy, so I went to bed.”
+
+**Try it:** Can you name something that is the opposite of wet? Say one rhyming pair aloud.
+
+💡 **Did you know?** A dictionary helps us discover a word’s meaning and spelling, like a map for words! [See an example](https://dictionary.cambridge.org/dictionary/english/word)

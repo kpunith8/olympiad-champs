@@ -7,10 +7,7 @@
     "practiceTopics": [
       "Opposites",
       "Animal words",
-      "Spelling",
       "Word meaning",
-      "Animal sounds",
-      "Word pairs",
       "Antonyms",
       "Vocabulary",
       "Picture vocabulary",
@@ -20,7 +17,8 @@
       "Meaning Context",
       "Rhyme"
     ],
-    "lesson": "c1-english-words.md"
+    "lesson": "c1-english-words.md",
+    "emoji": "🔤"
   },
   {
     "id": "c1-english-naming",
@@ -35,20 +33,17 @@
       "Pronoun Object",
       "Articles"
     ],
-    "lesson": "c1-english-naming.md"
+    "lesson": "c1-english-naming.md",
+    "emoji": "🐈"
   },
   {
     "id": "c1-english-actions",
     "classNumber": 1,
     "subject": "english",
     "title": "Actions and describing words",
-    "practiceTopics": [
-      "Verbs",
-      "Adjectives",
-      "Past tense",
-      "Verb Choice"
-    ],
-    "lesson": "c1-english-actions.md"
+    "practiceTopics": ["Verbs", "Adjectives", "Past tense", "Verb Choice"],
+    "lesson": "c1-english-actions.md",
+    "emoji": "🏃"
   },
   {
     "id": "c1-english-sentences",
@@ -65,19 +60,53 @@
       "Punctuation Exclamation",
       "Preposition Direction"
     ],
-    "lesson": "c1-english-sentences.md"
+    "lesson": "c1-english-sentences.md",
+    "emoji": "✏️"
   },
   {
     "id": "c1-english-reading",
     "classNumber": 1,
     "subject": "english",
     "title": "Reading and conversation",
-    "practiceTopics": [
-      "Reading",
-      "Greetings",
-      "Reading Inference"
-    ],
-    "lesson": "c1-english-reading.md"
+    "practiceTopics": ["Reading", "Greetings", "Reading Inference"],
+    "lesson": "c1-english-reading.md",
+    "emoji": "📖"
+  },
+  {
+    "id": "c1-english-sounds",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Animal sounds",
+    "emoji": "🐶",
+    "practiceTopics": ["Animal sounds"],
+    "lesson": "c1-english-sounds.md"
+  },
+  {
+    "id": "c1-english-partners",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Word pairs",
+    "emoji": "🧦",
+    "practiceTopics": ["Word pairs"],
+    "lesson": "c1-english-partners.md"
+  },
+  {
+    "id": "c1-english-gender",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Gender and family words",
+    "emoji": "👪",
+    "practiceTopics": [],
+    "lesson": "c1-english-gender.md"
+  },
+  {
+    "id": "c1-english-spelling",
+    "classNumber": 1,
+    "subject": "english",
+    "title": "Spelling and scrambled letters",
+    "emoji": "🔠",
+    "practiceTopics": ["Spelling"],
+    "lesson": "c1-english-spelling.md"
   },
   {
     "id": "c2-english-words",
@@ -86,7 +115,6 @@
     "title": "Word explorers",
     "practiceTopics": [
       "Opposites",
-      "Spelling",
       "Antonyms",
       "Vocabulary",
       "Picture vocabulary",
@@ -97,7 +125,8 @@
       "Rhyme",
       "Words"
     ],
-    "lesson": "c2-english-words.md"
+    "lesson": "c2-english-words.md",
+    "emoji": "🔤"
   },
   {
     "id": "c2-english-naming",
@@ -113,7 +142,8 @@
       "Possession",
       "Articles"
     ],
-    "lesson": "c2-english-naming.md"
+    "lesson": "c2-english-naming.md",
+    "emoji": "🐈"
   },
   {
     "id": "c2-english-actions",
@@ -127,7 +157,8 @@
       "Tenses",
       "Adverbs"
     ],
-    "lesson": "c2-english-actions.md"
+    "lesson": "c2-english-actions.md",
+    "emoji": "🏃"
   },
   {
     "id": "c2-english-sentences",
@@ -147,7 +178,8 @@
       "Grammar",
       "Contractions"
     ],
-    "lesson": "c2-english-sentences.md"
+    "lesson": "c2-english-sentences.md",
+    "emoji": "✏️"
   },
   {
     "id": "c2-english-reading",
@@ -161,7 +193,62 @@
       "Conversation",
       "Communication"
     ],
-    "lesson": "c2-english-reading.md"
+    "lesson": "c2-english-reading.md",
+    "emoji": "📖"
+  },
+  {
+    "id": "c2-english-sounds",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Animal calls",
+    "emoji": "🐑",
+    "practiceTopics": [],
+    "lesson": "c2-english-sounds.md"
+  },
+  {
+    "id": "c2-english-partners",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Word partners and collocations",
+    "emoji": "🛏️",
+    "practiceTopics": [],
+    "lesson": "c2-english-partners.md"
+  },
+  {
+    "id": "c2-english-gender",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Gender clues in nouns",
+    "emoji": "👪",
+    "practiceTopics": [],
+    "lesson": "c2-english-gender.md"
+  },
+  {
+    "id": "c2-english-spelling",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Spelling and letter puzzles",
+    "emoji": "🧩",
+    "practiceTopics": ["Spelling"],
+    "lesson": "c2-english-spelling.md"
+  },
+  {
+    "id": "c2-english-clothes",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Clothes and body parts",
+    "emoji": "🧤",
+    "practiceTopics": [],
+    "lesson": "c2-english-clothes.md"
+  },
+  {
+    "id": "c2-english-feelings",
+    "classNumber": 2,
+    "subject": "english",
+    "title": "Words for feelings",
+    "emoji": "😊",
+    "practiceTopics": [],
+    "lesson": "c2-english-feelings.md"
   },
   {
     "id": "c3-english-words",
@@ -170,7 +257,6 @@
     "title": "Word explorers",
     "practiceTopics": [
       "Opposites",
-      "Spelling",
       "Antonyms",
       "Vocabulary",
       "Picture vocabulary",
@@ -181,7 +267,8 @@
       "Rhyme",
       "Words"
     ],
-    "lesson": "c3-english-words.md"
+    "lesson": "c3-english-words.md",
+    "emoji": "🔤"
   },
   {
     "id": "c3-english-naming",
@@ -197,7 +284,8 @@
       "Possession",
       "Articles"
     ],
-    "lesson": "c3-english-naming.md"
+    "lesson": "c3-english-naming.md",
+    "emoji": "🐈"
   },
   {
     "id": "c3-english-actions",
@@ -212,7 +300,8 @@
       "Tenses",
       "Adverbs"
     ],
-    "lesson": "c3-english-actions.md"
+    "lesson": "c3-english-actions.md",
+    "emoji": "🏃"
   },
   {
     "id": "c3-english-sentences",
@@ -231,18 +320,79 @@
       "Connectors",
       "Grammar"
     ],
-    "lesson": "c3-english-sentences.md"
+    "lesson": "c3-english-sentences.md",
+    "emoji": "✏️"
   },
   {
     "id": "c3-english-reading",
     "classNumber": 3,
     "subject": "english",
     "title": "Reading and conversation",
-    "practiceTopics": [
-      "Reading Inference",
-      "Comprehension",
-      "Communication"
-    ],
-    "lesson": "c3-english-reading.md"
+    "practiceTopics": ["Reading Inference", "Comprehension", "Communication"],
+    "lesson": "c3-english-reading.md",
+    "emoji": "📖"
+  },
+  {
+    "id": "c3-english-sounds",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Animal voices in stories",
+    "emoji": "🦉",
+    "practiceTopics": [],
+    "lesson": "c3-english-sounds.md"
+  },
+  {
+    "id": "c3-english-partners",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Collocations in everyday English",
+    "emoji": "🤝",
+    "practiceTopics": [],
+    "lesson": "c3-english-partners.md"
+  },
+  {
+    "id": "c3-english-gender",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Gender and groups of nouns",
+    "emoji": "👥",
+    "practiceTopics": [],
+    "lesson": "c3-english-gender.md"
+  },
+  {
+    "id": "c3-english-spelling",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Jumbled letters and sentences",
+    "emoji": "🔡",
+    "practiceTopics": ["Spelling"],
+    "lesson": "c3-english-spelling.md"
+  },
+  {
+    "id": "c3-english-clothes",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Clothing clues and body parts",
+    "emoji": "🧥",
+    "practiceTopics": [],
+    "lesson": "c3-english-clothes.md"
+  },
+  {
+    "id": "c3-english-feelings",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Feelings and expressions",
+    "emoji": "😌",
+    "practiceTopics": [],
+    "lesson": "c3-english-feelings.md"
+  },
+  {
+    "id": "c3-english-homophones",
+    "classNumber": 3,
+    "subject": "english",
+    "title": "Homophones in context",
+    "emoji": "👂",
+    "practiceTopics": [],
+    "lesson": "c3-english-homophones.md"
   }
 ]

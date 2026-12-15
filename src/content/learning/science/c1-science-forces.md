@@ -1,15 +1,18 @@
-🔊 Sounds can be loud or soft. Protect your ears from very loud sounds.
+## Sound detectives 🥁
+A hard drum hit is usually louder than a gentle tap on the same drum. A whisper is quiet. If a sound hurts your ears, move away and tell an adult.
 
-👀 Look closely: a pattern is something that repeats. 🔴 🔵 🔴 🔵
+## Light and shadows 🔦
+A switched-on lamp gives light, helping you see in a dark room. An object can block light and make a shadow.
 
-💡 A lamp gives light that helps us see. A shadow can form when an object blocks light.
+🔦 → 🧸 → dark shadow on the wall
 
-👋 A gentle tap usually makes a softer drum sound than a hard tap.
+Never shine a bright torch into someone’s eyes or look directly at the Sun.
+
+## Look for a pattern 🔴 🔵
+Red, blue, red, blue … repeat the same two colours. The next colour is red.
 
 ## 💡 Did you know?
-
-Sounds are linked to vibrations. A plucked rubber band moves back and forth as it makes a sound. [Learn more](https://hirshhorn.si.edu/explore/play-with-sound/)
+Sound starts when something vibrates, or moves back and forth. A drum skin vibrates when it is struck. [NASA: the science of sound](https://www3.nasa.gov/specials/Quesst/science-of-sound.html)
 
 ## Try it
-
-Clap gently, then a little harder. Which sound is louder?
+With an adult, listen to a soft tap and a gentle clap. Which is louder? Keep the sounds comfortable.

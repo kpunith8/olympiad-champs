@@ -1,15 +1,18 @@
-☀️ The Sun warms water, and some liquid water turns into invisible water vapour. Water vapour can cool into tiny droplets or ice crystals that form clouds; water can fall as rain.
+## Water keeps moving 💧
+Heat from the Sun helps liquid water change into invisible water vapour. This change is **evaporation**. A puddle can shrink as some water evaporates.
 
-🌍 Earth spins: a place facing the Sun has day and turns away into night.
+When water vapour cools, it can change into tiny liquid droplets: this is **condensation**. Clouds contain tiny water droplets or ice crystals. Water can return to Earth as rain or snow.
 
-💧 Save water by turning taps off when finished.
+☀️ lake → water vapour → ☁️ cloud → 🌧️ rain → lake
 
-🧊 Water freezes into ice. A thermometer measures temperature. Cooling water vapour into droplets is called condensation. Never look directly at the Sun.
+## Earth, Sun and Moon 🌍
+Earth spins. The side facing the Sun has day; the side turned away has night. The Moon does not make its own visible light: we see sunlight reflected from it.
+
+## Observe and conserve 🚰
+A thermometer measures temperature. Water can freeze to form ice and ice can melt back to liquid. Turn off taps after use. Never look directly at the Sun.
 
 ## 💡 Did you know?
-
-Water can rise into the air as invisible water vapour and later form clouds. The water cycle keeps water moving! [Learn more](https://water.usgs.gov/edu/watercycle-kids-beg.html)
+Some rain soaks into the ground. This underground water can help supply plants and streams. [USGS: water cycle for kids](https://water.usgs.gov/edu/watercycle-kids-beg.html)
 
 ## Try it
-
-Look out a window. Which word describes today’s weather?
+Imagine a wet cloth drying. Explain where some of the water went using the word evaporation.

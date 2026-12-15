@@ -1,11 +1,15 @@
-## Nouns and their substitutes 🦜
-A noun names a person, animal, place, thing or idea. **India** is a proper noun, so it begins with a capital letter. A **flock** can name a group of birds.
+## Names and groups 🐦
+A **noun** names a person, place, animal or thing. **India** and **Mira** are proper names and begin with capitals. A **flock** can name a group of birds.
 
-One **child**, two **children**: not every plural simply adds s. “Asha found a shell. **She** kept **it**.” Pronouns take the place of nouns when the meaning is clear.
+## Number and ownership
+One **child**, two **children**; one **box**, two **boxes**. “Arun’s bag” belongs to one Arun. An apostrophe plus s can mark one owner.
 
-## Articles and ownership 🎒
-Use **a** or **an** for one thing, based on the next sound: **a** drum, **an** umbrella. **The** can point to a particular thing. “Asha’s shell” shows that the shell belongs to Asha.
+## Pronouns keep a story flowing 🔄
+“Mira found a shell. **She** kept **it**.” The pronouns refer to Mira and the shell. “The children are here. **They** are happy.” In “They helped **us**”, **us** receives the help.
 
-Some nouns ending in y change spelling: one **baby**, two **babies**. “Maya and I made a card. Dad thanked **us**.” A group of sheep can be called a **flock**.
+## Listen to articles
+Choose **a** or **an** by the sound that follows. **An hour** starts with a vowel sound because h is silent; **a uniform** starts with a “y” sound.
 
-💡 **Did you know?** **An hour** starts with a vowel sound because the h is silent, even though hour begins with the letter h. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/a-an)
+**Try it:** Replace a repeated name with a pronoun, then check that the reader can tell who it means.
+
+💡 **Did you know?** We say **an hour** but **a uniform** because the first sounds differ. [See articles](https://dictionary.cambridge.org/grammar/british-grammar/articles)

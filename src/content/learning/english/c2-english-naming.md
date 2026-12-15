@@ -1,11 +1,15 @@
-## Nouns and pronouns 🐝
-A **noun** names a person, place, animal or thing. “The **bee** visits a **flower**.” A **pronoun** can stand in for a noun: “The bee is small. **It** can fly.” “We watch **it**.”
+## Nouns name things 🐘
+A **noun** names a person, place, animal or thing. **Ravi** and **India** are names, so they begin with capitals.
 
-One **box**, two **boxes**. Some plurals add **es**. A **flock** is a word for a group of birds.
+## One and more
+One **fox**, two **foxes**; one **baby**, two **babies**. Some plurals change differently: one **child**, two **children**.
 
-## Whose is it? 🎒
-“Riya’s bag” means the bag belongs to Riya. Say **a** hat, **an** egg, and **the** bag when we mean a particular bag.
+## Groups and ownership
+A **flock** can mean a group of birds or sheep. “Riya’s bag” tells us the bag belongs to Riya. The apostrophe comes before **s** for one owner.
 
-Some plurals change spelling: **baby** becomes **babies**. “Maya and I made a card. Dad thanked **us**.” A group of sheep can be called a **flock** too.
+## Pronouns and articles 🔄
+“Asha has a pen. **She** uses it.” “Give the pen to **her**.” Choose **an** before a vowel sound: **an egg**, **an honest answer** (the h is silent); **a** pen.
 
-💡 **Did you know?** The article **an** is chosen for the sound that follows it, as in **an hour**. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/a-an)
+**Try it:** Name a place and say a sentence using a pronoun for yourself and a friend.
+
+💡 **Did you know?** We choose **a** or **an** by the sound that follows, not just the first letter. [See articles](https://dictionary.cambridge.org/grammar/british-grammar/articles)

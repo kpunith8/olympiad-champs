@@ -1,15 +1,15 @@
-# Put together and take away ➕
+# Adding and subtracting
 
-**Add** to put groups together. 123 + 24 = **147**.
+➕ **Add** to put amounts together. 🍊🍊 + 🍊 = 3 oranges. ➖ **Subtract** to find what remains or how many more.
 
-**Subtract** to find what is left. 147 − 24 = **123**.
+🧩 **Find a missing part:** 6 + □ = 10. Think “6 and how many make 10?” The missing part is 4.
 
-**Try it:** Show 3 fingers, then 2 more. How many now?
+🪜 **A worked example:** 138 + 25 = 163: 138 + 20 = 158, then add 5. Keep ones with ones and tens with tens.
 
-**Missing number:** 4 + □ = 7. Count on from 4: 5, 6, 7. The missing number is 3.
+🔁 **Check:** 163 − 25 = 138. Addition and subtraction can undo each other.
 
-**Compare:** 8 has 3 more than 5 because 8 − 5 = 3. In a longer story, choose one step at a time.
+🧺 **Two steps:** a library has 145 books, receives 30 and lends 12: 145 + 30 − 12 = 163. Read each action in order: add when more arrive, subtract when some leave.
 
-**Across a ten:** 86 − 29 = 86 − 20 − 9 = 57. Break a number into easier steps.
+🎯 **Try it:** Is 9 − 4 equal to 5? Add 5 and 4 to check.
 
-💡 **Did you know?** Addition and subtraction help us check each other: take away what you added to get back to the start. This helps when counting things in a shop. [Explore operations](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** Shopkeepers use addition for a bill and subtraction to work out change. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 3 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-3).

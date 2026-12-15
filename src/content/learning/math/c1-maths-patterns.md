@@ -1,19 +1,19 @@
-# Spot the pattern 🔍
+# Patterns and reasoning
 
-Look for what changes or repeats. 🔴 🔵 🔴 🔵 … The colours repeat in the same order.
+🔴 🔵 🔴 🔵 ... Repeat the same two-colour unit. The next is 🔴. An **odd one out** is the item that does not follow the stated rule.
 
-A number pattern can grow too: 2, 4, 6 … add 2 each time.
+🔢 **Number pattern:** 5, 10, 15, 20 increases by 5 each time. Check the same change works at every step.
 
-**Try it:** Clap, tap, clap, tap. What comes next?
+🔤 **Letter code:** move each letter forward one place: CAT becomes DBU. C→D, A→B, T→U.
 
-**Find the rule:** 3, 6, 9 grows by 3. Triangle, circle, triangle, circle repeats two shapes.
+🔤 **Skip a letter:** C, E, G, I goes forward two letter places each time.
 
-**Think it through:** An analogy compares a change: 2 → 3 and 5 → 6 both add 1. For a code, check the same rule for every letter.
+🔗 **Analogy:** 2 → 4 and 3 → 6 use “double”. Check the same rule on both pairs.
 
-**Order:** First, second and third describe rank. To find an odd one out, explain the feature the other items share.
+🏁 **Order clues:** If Asha is ahead of Bina, and Bina is ahead of Charu, Asha is ahead of Charu.
 
-**Reason it out:** If Ava is taller than Bea, and Bea is taller than Chen, Ava is taller than Chen. Two shirts and two hats can make 4 different shirt-and-hat pairs.
+👕 **Stretch idea — combine:** 2 shirts and 2 hats make 4 different shirt-and-hat pairs: match each shirt with each hat. With 3 hats instead, there are 2 × 3 = 6 pairs.
 
-**Rule:** Every red card has a star. A red card must have a star. In a line of 4, third from the front is second from the back.
+🎯 **Try it:** What comes next: 1, 3, 5? Add 2: **7**.
 
-💡 **Did you know?** Patterns can help us predict what comes next, like the repeated beats in a song. [Explore patterns](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** Repeating patterns help us predict things, from a drumbeat to a tiled floor. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 1 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-1).

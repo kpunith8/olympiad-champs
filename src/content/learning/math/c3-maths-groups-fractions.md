@@ -1,17 +1,17 @@
-# Groups and fair shares 🍪
+# Groups and fractions
 
-Equal groups have the **same number** in each group. 4 groups of 5 make **20**.
+🟡🟡 🟡🟡 🟡🟡 These are **3 equal groups of 2**. Count: 2 + 2 + 2 = 6.
 
-Sharing equally means giving everyone the same amount. A **half** is one of two equal parts.
+✖️ **Multiply** equal groups: 5 × 4 = 20. The first number tells how many groups; the second tells how many in each.
 
-**Try it:** Share 🍪 🍪 🍪 🍪 between two friends. How many each?
+🤝 **Share equally:** 24 stars shared between 4 children gives 6 each. Each share must have the same number, with nothing left over in this example.
 
-**Equal groups:** 2 + 2 + 2 = 3 groups of 2 = 6. Sharing 6 into 3 equal groups gives 2 in each.
+🍕 A **half** means 1 of 2 equal parts; a **quarter** means 1 of 4 equal parts. The parts must be the same size.
 
-**Equal parts:** One quarter is one of four equal parts. Count the parts to find a fraction of a set.
+🔍 **Fraction of a set:** one quarter of 20 is 5, because 20 ÷ 4 = 5. Two equal quarters make one half: 2/4 = 1/2 of the same whole.
 
-**Fractions of a set:** To find one quarter of 12 beads, share them into 4 equal groups. Each group has 3 beads.
+🍰 For the same whole, 1/4 and 3/4 use equal-sized quarter parts; 3/4 is larger because 3 of those parts are more than 1.
 
-**Multiply and divide:** 4 × 5 = 20, so 20 ÷ 4 = 5. If 3 of 4 equal parts are shaded, the shaded fraction is 3/4.
+🎯 **Try it:** Split 8 counters into 2 equal groups. Each group has 4.
 
-💡 **Did you know?** Sharing a sandwich into two equal pieces gives each friend one half. Fractions describe equal parts of a whole. [Explore fractions](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** Sharing equally helps people divide food fairly. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 3 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-3).

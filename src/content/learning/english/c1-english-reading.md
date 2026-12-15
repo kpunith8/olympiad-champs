@@ -1,11 +1,12 @@
-## Read, then look for clues 🔎
-“Ravi puts on boots. Puddles cover the path.” What might the weather be like? The boots and puddles are clues that it may be rainy.
+## Look for clues 📖
+Read: “Asha has a green umbrella.” **What colour?** Green. The answer is right there in the sentence.
+
+## Be a clue detective 🔍
+“Rain taps on the roof. Asha opens her umbrella.” She may be keeping dry. We use the words as clues; we do not know more than they tell us.
 
 ## Friendly words 👋
-Say **hello** when you meet someone. If you bump into a friend, you can say **sorry**.
+Meeting a friend? Say “Hello!” A friend helps you? Say “Thank you.” If you bump into someone, “Sorry” can help.
 
-Try it: What would you say when someone helps you?
+**Try it:** Read “The bird sits on a branch.” Where is the bird? Point to the words that tell you.
 
-First find facts: “Ria has a red kite.” What colour is her kite? **Red**. For a guess, look for clues, like the puddles above.
-
-💡 **Did you know?** We can use **thank you** to show that we are grateful for help. [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/thank-you)
+💡 **Did you know?** A kind “thank you” shows someone that you are grateful for their help. [Explore the phrase](https://dictionary.cambridge.org/dictionary/english/thank-you)

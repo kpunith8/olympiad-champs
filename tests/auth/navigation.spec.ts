@@ -84,6 +84,15 @@ test("signed-in pages share navigation and show the selected page", async ({
       url: "http://127.0.0.1:3101",
     },
   ]);
+
+  // Compile both destinations before opening the browser page. Next dev can
+  // otherwise reload the current route while a link click is in flight.
+  for (const path of ["/dashboard/practice", "/learn"]) {
+    const response = await page.request.get(path);
+
+    await expect(response).toBeOK();
+  }
+
   await goto(page, "/settings");
   const nav = page.getByRole("navigation", { name: "Dashboard navigation" });
 

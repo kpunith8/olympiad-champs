@@ -1,11 +1,15 @@
-## Action time 🏃
-A **verb** can tell what someone does: birds **fly** and children **jump**. Can you hop?
+## Action words 🏃
+A **verb** can tell what someone does: birds **fly**; fish **swim**. Pick an action that makes sense: a frog can **hop**.
 
-A describing word tells us more: a **red** kite, a **happy** child. What colour is your bag?
+## Describing words 🎈
+An **adjective** tells us more about a noun: a **red** balloon, a **soft** pillow, a **happy** child.
 
-## Before and now ⏰
-“Today I **jump**.” “Yesterday I **jumped**.” Here, the action word changes to show that it happened before.
+## Now and before ⏰
+Today I **jump**. Yesterday I **jumped**. Some verbs change differently: today I **sing**, yesterday I **sang**.
 
-One and many can use different verb forms: “My sister **runs**. My friends **run**.” Some past forms change in another way: “Today I sing; yesterday I **sang**.”
+## Make it fit
+One bird **sings**. Two birds **sing**. Look at who is doing the action.
 
-💡 **Did you know?** Describing words help a listener picture what you mean, even when they cannot see it. [Cambridge Dictionary](https://dictionary.cambridge.org/grammar/british-grammar/adjectives_2)
+**Try it:** Act out “skip”, then describe your favourite toy with a colour or size word.
+
+💡 **Did you know?** Describing words help someone picture something they cannot see. [See adjectives](https://dictionary.cambridge.org/grammar/british-grammar/adjectives_2)

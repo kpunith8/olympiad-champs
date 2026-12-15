@@ -1,17 +1,15 @@
-# Groups and fair shares 🍪
+# Groups and fractions
 
-Equal groups have the **same number** in each group. 3 groups of 4 make **12**.
+🟡🟡 🟡🟡 🟡🟡 These are **3 equal groups of 2**. Count: 2 + 2 + 2 = 6.
 
-Sharing equally means giving everyone the same amount. A **half** is one of two equal parts.
+✖️ **Multiply** equal groups: 4 × 3 = 12. The first number tells how many groups; the second tells how many in each.
 
-**Try it:** Share 🍪 🍪 🍪 🍪 between two friends. How many each?
+🤝 **Share equally:** 12 stars shared between 3 children gives 4 each. Each share must have the same number, with nothing left over in this example.
 
-**Equal groups:** 2 + 2 + 2 = 3 groups of 2 = 6. Sharing 6 into 3 equal groups gives 2 in each.
+🍕 A **half** means 1 of 2 equal parts; a **quarter** means 1 of 4 equal parts. The parts must be the same size.
 
-**Equal parts:** One quarter is one of four equal parts. Count the parts to find a fraction of a set.
+🔍 **Fraction of a set:** one quarter of 12 is 3, because 12 shared into 4 equal groups gives 3 in each. Two quarters of the same whole make one half.
 
-**Fractions of a set:** To find one quarter of 12 beads, share them into 4 equal groups. Each group has 3 beads.
+🎯 **Try it:** Split 8 counters into 2 equal groups. Each group has 4.
 
-**Multiply:** 3 × 4 means 3 groups of 4. Share 12 between 3 to get 4 each.
-
-💡 **Did you know?** Sharing a sandwich into two equal pieces gives each friend one half. Fractions describe equal parts of a whole. [Explore fractions](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).
+💡 **Did you know?** Sharing equally helps people divide food fairly. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 2 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-2).
