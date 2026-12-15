@@ -146,3 +146,22 @@ test("the whole practice subject card opens practice", async ({
   await card.click({ position: { x: 10, y: 10 } });
   await expect(page).toHaveURL(/\/practice\/1\?subject=maths/);
 });
+
+test("an expired session opens the public landing page without starting login", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    { name: "fixture-session", value: "expired", url: "http://127.0.0.1:3101" },
+  ]);
+  const loginRequests: string[] = [];
+
+  page.on("request", (request) => {
+    if (new URL(request.url()).pathname === "/api/auth/login")
+      loginRequests.push(request.url());
+  });
+  await goto(page, "/");
+  await expect(page.getByRole("link", { name: "Log In" })).toBeVisible();
+  await expect(page).toHaveURL("http://127.0.0.1:3101/");
+  expect(loginRequests).toEqual([]);
+});

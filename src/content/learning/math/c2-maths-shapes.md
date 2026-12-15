@@ -14,4 +14,4 @@
 
 🎯 **Try it:** Two separate squares have 4 + 4 = 8 sides altogether.
 
-💡 **Did you know?** Builders use shapes to describe objects, from round wheels to rectangular doors. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 2 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-2).
+💡 **Did you know?** Builders use shapes to describe objects, from round wheels to rectangular doors. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

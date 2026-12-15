@@ -11,4 +11,4 @@ A flat football gets round as a pump pushes air inside. Air needs space even whe
 Imagine a flag on a still day and on a windy day. Draw both.
 
 ## 💡 Did you know?
-Wind can push a sail and move a boat across water! [CREST](https://www.crestolympiads.com/topic/class-1-air)
+Wind can push a sail and move a boat across water!

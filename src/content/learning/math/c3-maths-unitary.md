@@ -11,4 +11,4 @@ How many notebooks can ₹60 buy? Count groups of ₹12. Since 60 ÷ 12 = 5, the
 Four different toys cost ₹40 together. Can we say each costs ₹10? **No.** We need to know they all cost the same.
 
 ## 💡 Did you know?
-To compare packs of different sizes, find the price per item. The larger pack need not be the cheaper one per item. [CREST Class 3 Maths](https://www.crestolympiads.com/topic/class-3-number-names-number-sense)
+To compare packs of different sizes, find the price per item. The larger pack need not be the cheaper one per item.

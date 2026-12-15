@@ -11,4 +11,4 @@ A houseboat floats. A stilt house stands on posts. Both may sit above water, but
 Sketch a home for a rainy riverbank. Add one feature to help with rain and another for rising water.
 
 ## 💡 Did you know?
-A house can move with its residents. A caravan has wheels and a houseboat floats. [CREST: Houses and their surroundings](https://www.crestolympiads.com/topic/class-3-different-types-of-houses)
+A house can move with its residents. A caravan has wheels and a houseboat floats.

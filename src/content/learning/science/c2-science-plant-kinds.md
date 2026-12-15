@@ -11,4 +11,4 @@ A small plant might be a young tree. Before you call it a herb, check the stem. 
 Draw a fence and a patch of ground. Show the paths a pea plant and a pumpkin plant might take.
 
 ## 💡 Did you know?
-Some climbers grow thin curly parts called tendrils. They can curl around a support like little fingers. [CREST](https://www.crestolympiads.com/topic/class-2-classification-of-plants)
+Some climbers grow thin curly parts called tendrils. They can curl around a support like little fingers.

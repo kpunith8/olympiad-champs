@@ -11,4 +11,4 @@ For **6/8**, divide both numbers by 2 to get **3/4**. Only 1 divides both 3 and 
 Fractions with the same denominator are **like fractions**. For equal bars, 5/8 beats 3/8. A proper fraction is below one. An improper fraction like 9/8 is at least one.
 
 ## 💡 Did you know?
-One full bar and one eighth can be written as a mixed number, 1 ⅛, or as the improper fraction 9/8. [CREST Class 3 Maths](https://www.crestolympiads.com/topic/class-3-fractions)
+One full bar and one eighth can be written as a mixed number, 1 ⅛, or as the improper fraction 9/8.

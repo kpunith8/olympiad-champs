@@ -12,4 +12,4 @@
 
 🎯 **Try it:** Which is bigger: 32 or 23? **32** has 3 tens, more than 2 tens.
 
-💡 **Did you know?** Place value helps us read addresses and prices using just ten digits, 0 to 9. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 1 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-1).
+💡 **Did you know?** Place value helps us read addresses and prices using just ten digits, 0 to 9. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

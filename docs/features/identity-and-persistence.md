@@ -2,7 +2,7 @@
 
 Status: Kinde authentication, a class setting, class-scoped practice checks and an activity overview are implemented. The migration has been applied to the locally configured Neon database; other environments require their own migration, and real integration testing is still needed. Practice position and responses can be resumed from a user-scoped session-storage draft in the same browser tab; they are not synced to the account. Vercel deployment remains proposed.
 
-Signed-in visitors to the landing route are redirected to the dashboard. Logout links return to the landing route; the root URL must be allowed as a logout redirect in each Kinde environment.
+Guests and visitors with expired sessions can open the landing page without starting login. Signed-in visitors to the landing route are redirected to the dashboard. Logout links return to the landing route; the root URL must be allowed as a logout redirect in each Kinde environment.
 
 `db/migrations/001_learner_activity.sql` is prepared and must be applied manually only after the intended database is supplied and approved. A profile is keyed by Kinde subject and has exactly one current class (1–10); checks retain the class and question version at the time of the check. Counts are distinct questions attempted, distinct questions answered correctly at least once, and sessions with a saved check. The seven-day activity chart counts checks by India calendar date, including retries. A reveal without a check is not recorded. Checks are server-graded, owner-scoped and idempotent by operation ID. Changing class does not erase previous activity; only the current class is shown. Practice previews exist for classes 1–3.
 

@@ -14,4 +14,4 @@
 
 🎯 **Try it:** Three separate triangles have 3 + 3 + 3 = 9 sides altogether.
 
-💡 **Did you know?** Builders use shapes to describe objects, from round wheels to rectangular doors. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 3 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-3).
+💡 **Did you know?** Builders use shapes to describe objects, from round wheels to rectangular doors. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

@@ -11,4 +11,4 @@ A crow can caw and a pigeon can coo. Calls can warn other birds. Nests protect e
 Draw a mystery bird with webbed toes. What could it use them for?
 
 ## 💡 Did you know?
-A tailorbird uses its beak like a needle to stitch leaves together with plant fibres. [CREST: Birds, beaks, feet and nests](https://www.crestolympiads.com/topic/class-3-classification-of-birds)
+A tailorbird uses its beak like a needle to stitch leaves together with plant fibres.

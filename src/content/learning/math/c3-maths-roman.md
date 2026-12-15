@@ -11,4 +11,4 @@ Roman numerals use letters. **I = 1, V = 5, X = 10, L = 50, C = 100**. Usually r
 Split **XXIV** into XX and IV. That is 20 + 4 = 24. Write 49 as 40 and 9. Can you join XL and IX? **XLIX**.
 
 ## 💡 Did you know?
-A book can use Roman numerals for chapter numbers. Chapter XIV comes just before chapter XV. [CREST Class 3 Maths](https://www.crestolympiads.com/topic/class-3-number-names-number-sense)
+A book can use Roman numerals for chapter numbers. Chapter XIV comes just before chapter XV.

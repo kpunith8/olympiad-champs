@@ -11,4 +11,4 @@ A lotus grows in water. **Aquatic** tells us where a plant lives. Words like cli
 Draw a fence and a pea plant. Where would the tendrils curl?
 
 ## 💡 Did you know?
-A plant can grow tall without a thick trunk. A climber borrows support from its neighbours! [CREST: Trees, herbs and climbing plants](https://www.crestolympiads.com/topic/class-3-types-of-plants)
+A plant can grow tall without a thick trunk. A climber borrows support from its neighbours!

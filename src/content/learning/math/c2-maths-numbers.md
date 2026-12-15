@@ -12,4 +12,4 @@
 
 🎯 **Try it:** Which is smaller: 309 or 290? **290** has fewer hundreds.
 
-💡 **Did you know?** Place value helps us read addresses and prices using just ten digits, 0 to 9. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 2 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-2).
+💡 **Did you know?** Place value helps us read addresses and prices using just ten digits, 0 to 9. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

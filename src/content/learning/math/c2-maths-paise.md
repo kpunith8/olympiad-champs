@@ -11,4 +11,4 @@ A ₹6.50 pencil and a ₹2.50 label cost ₹8 plus 100 paise. Trade the paise f
 Pay ₹10 for an ₹8.50 card. Add 50 paise to reach ₹9, then ₹1 to reach ₹10. Change is **₹1.50**.
 
 ## 💡 Did you know?
-A shop bill can show ₹5 as ₹5.00. Those zeros tell you there are no extra paise. [CREST Class 2 Maths](https://www.crestolympiads.com/topic/class-2-money)
+A shop bill can show ₹5 as ₹5.00. Those zeros tell you there are no extra paise.

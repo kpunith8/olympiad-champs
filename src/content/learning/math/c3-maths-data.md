@@ -12,4 +12,4 @@
 
 🎯 **Try it:** A key says ● = 2 votes. ●●● means 6 votes.
 
-💡 **Did you know?** A picture graph can make a list of counts easier to compare at a glance. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 3 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-3).
+💡 **Did you know?** A picture graph can make a list of counts easier to compare at a glance. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

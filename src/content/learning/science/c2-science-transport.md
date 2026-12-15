@@ -11,4 +11,4 @@ A ferry can carry people across a river. An aeroplane flies through the air. Cho
 Plan a trip to an island. Your bus can take you to the riverbank. What can take you across the water?
 
 ## 💡 Did you know?
-A train can carry people or goods. A goods train can move many wagonloads on one trip! [CREST](https://www.crestolympiads.com/topic/class-2-types-of-transport)
+A train can carry people or goods. A goods train can move many wagonloads on one trip!

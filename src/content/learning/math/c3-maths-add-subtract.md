@@ -12,4 +12,4 @@
 
 🎯 **Try it:** Is 9 − 4 equal to 5? Add 5 and 4 to check.
 
-💡 **Did you know?** Shopkeepers use addition for a bill and subtraction to work out change. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 3 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-3).
+💡 **Did you know?** Shopkeepers use addition for a bill and subtraction to work out change. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

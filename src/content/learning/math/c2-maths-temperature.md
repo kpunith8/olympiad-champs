@@ -11,4 +11,4 @@ At breakfast it was 19°C. By lunch it was 25°C. Count up from 19 to 25. It got
 Monday 22°C · Tuesday 28°C · Wednesday 24°C. Which day was coolest? Monday had the smallest reading.
 
 ## 💡 Did you know?
-Some thermometers show °F for Fahrenheit. Compare temperatures on the same scale, just as you compare lengths in the same unit. [CREST Class 2 Maths](https://www.crestolympiads.com/topic/class-2-temperature)
+Some thermometers show °F for Fahrenheit. Compare temperatures on the same scale, just as you compare lengths in the same unit.

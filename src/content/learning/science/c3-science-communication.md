@@ -11,4 +11,4 @@ Calling one friend is personal communication. A public radio announcement can re
 Tell a toy where and when to meet. Now show the same plan with a sketch of a clock and a place.
 
 ## 💡 Did you know?
-A smile or a wave can carry a message without a single spoken word. [CREST: Sending and receiving messages](https://www.crestolympiads.com/topic/class-3-types-of-communication)
+A smile or a wave can carry a message without a single spoken word.

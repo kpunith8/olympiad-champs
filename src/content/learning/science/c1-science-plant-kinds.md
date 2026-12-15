@@ -11,4 +11,4 @@ A mango **tree** usually has one thick woody stem called a **trunk**. Branches s
 Draw a trunk and a bush. Where do the branches start?
 
 ## 💡 Did you know?
-Some plants need help to stand tall. A pea **climber** can hold on to a stick! [CREST](https://www.crestolympiads.com/topic/class-1-types-of-plants)
+Some plants need help to stand tall. A pea **climber** can hold on to a stick!

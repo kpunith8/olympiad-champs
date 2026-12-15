@@ -12,4 +12,4 @@
 
 🎯 **Try it:** A triangle has 3 corners. Can you find one around you?
 
-💡 **Did you know?** Builders use shapes to describe objects, from round wheels to rectangular doors. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 1 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-1).
+💡 **Did you know?** Builders use shapes to describe objects, from round wheels to rectangular doors. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

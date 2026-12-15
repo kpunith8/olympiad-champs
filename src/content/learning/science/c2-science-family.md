@@ -11,4 +11,4 @@ Leela’s sister Pia is Mina’s **aunt**. A parent’s brother is an **uncle**.
 Draw lines between the people in Mina’s story. Follow the lines from Dev to Ravi.
 
 ## 💡 Did you know?
-A family tree uses branches to show connections. The same person can be a mother to one person and an aunt to another! [CREST](https://www.crestolympiads.com/topic/class-2-my-family)
+A family tree uses branches to show connections. The same person can be a mother to one person and an aunt to another!

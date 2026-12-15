@@ -14,4 +14,4 @@
 
 🎯 **Try it:** A class starts at 3 o’clock and lasts 1 hour. It ends at 4 o’clock.
 
-💡 **Did you know?** Clocks, rulers and measuring cups help us describe the world with shared units. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 1 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-1).
+💡 **Did you know?** Clocks, rulers and measuring cups help us describe the world with shared units. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

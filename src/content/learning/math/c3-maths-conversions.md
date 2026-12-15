@@ -11,4 +11,4 @@
 Which is longer, 1 m 8 cm or ninety-eight centimetres? 108 cm beats 98 cm by **10 cm**. Try drawing the gap on a number line.
 
 ## 💡 Did you know?
-A 1 L jug containing 600 mL still has room for 400 mL. The jug’s capacity stays fixed while the volume of juice changes. [CREST Class 3 Maths](https://www.crestolympiads.com/topic/class-3-capacity)
+A 1 L jug containing 600 mL still has room for 400 mL. The jug’s capacity stays fixed while the volume of juice changes.

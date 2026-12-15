@@ -11,4 +11,4 @@ A shirt marked “cotton and polyester” is a **blend**. It mixes a plant fibre
 Imagine a weaving loom. Draw three lines going down, then draw a thread going over and under them in turn.
 
 ## 💡 Did you know?
-Acrylic can feel like wool. A soft touch alone cannot tell you where a fibre comes from. [CREST: From fibre to fabric](https://www.crestolympiads.com/topic/class-3-clothes-we-wear)
+Acrylic can feel like wool. A soft touch alone cannot tell you where a fibre comes from.

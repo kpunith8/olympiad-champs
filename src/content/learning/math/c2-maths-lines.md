@@ -11,4 +11,4 @@ Trace a cube’s face. Your **square** has length and width (2D). The **cube** a
 Straight tracks that stay the same distance apart are **parallel**. Lines that cross are **intersecting**. Draw an X. Can you find the crossing?
 
 ## 💡 Did you know?
-Tracing the flat end of a cylinder, like a round tin, gives you a circle. [CREST Class 2 Maths](https://www.crestolympiads.com/topic/class-2-lines)
+Tracing the flat end of a cylinder, like a round tin, gives you a circle.

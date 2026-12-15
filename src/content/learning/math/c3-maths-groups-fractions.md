@@ -14,4 +14,4 @@
 
 🎯 **Try it:** Split 8 counters into 2 equal groups. Each group has 4.
 
-💡 **Did you know?** Sharing equally helps people divide food fairly. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 3 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-3).
+💡 **Did you know?** Sharing equally helps people divide food fairly. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

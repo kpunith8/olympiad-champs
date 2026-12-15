@@ -11,4 +11,4 @@ A phone call can connect two people who take turns talking. A radio broadcast ca
 Send a pretend message without speaking. Can someone guess it from your gestures?
 
 ## 💡 Did you know?
-A single radio presenter can tell a whole town the weather without visiting any homes! [CREST](https://www.crestolympiads.com/topic/class-2-types-of-communication)
+A single radio presenter can tell a whole town the weather without visiting any homes!

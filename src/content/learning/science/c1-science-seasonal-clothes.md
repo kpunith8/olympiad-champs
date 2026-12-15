@@ -11,4 +11,4 @@ A **waterproof** raincoat helps keep rain out. Rain boots help keep feet dry.
 Pack two things for a rainy walk. Which one covers your feet?
 
 ## 💡 Did you know?
-The wool in a jumper can come from a sheep. Its curly coat is called a fleece! [CREST farm animals](https://www.crestolympiads.com/topic/class-2-classification-of-animals)
+The wool in a jumper can come from a sheep. Its curly coat is called a fleece!

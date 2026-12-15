@@ -11,4 +11,4 @@ For 46, say the tens first, then the ones. Forty + six becomes **forty-six**. Wi
 **Thirteen** means 10 + 3. **Thirty** means 3 tens. Tap once for each ten in thirty-two. Did you tap three times?
 
 ## 💡 Did you know?
-You can write all the numbers from 21 to 29 by keeping “twenty” and changing just the ones. [CREST Class 1 Maths](https://www.crestolympiads.com/topic/class-1-number-sense)
+You can write all the numbers from 21 to 29 by keeping “twenty” and changing just the ones.

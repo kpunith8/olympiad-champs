@@ -11,4 +11,4 @@ A **tent** can be folded and carried away. It makes a temporary shelter for a sh
 Design a tiny home. Point to the part that blocks rain and the part that lets in light.
 
 ## 💡 Did you know?
-A **houseboat** is a home that floats on water. Its floor can move with the waves! [CREST](https://www.crestolympiads.com/topic/class-1-our-house)
+A **houseboat** is a home that floats on water. Its floor can move with the waves!

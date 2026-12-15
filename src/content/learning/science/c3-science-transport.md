@@ -11,4 +11,4 @@ Cars use roads and trains run on rails. Both travel on land. A ferry carries peo
 Plan a trip from an island by ferry, then by bus and train. Count the vehicles and the modes.
 
 ## 💡 Did you know?
-Using two vehicles can still mean using just one mode. A bus ride and a train ride are both land travel. [CREST: Transport and journey planning](https://www.crestolympiads.com/topic/class-3-modes-and-means-of-transport)
+Using two vehicles can still mean using just one mode. A bus ride and a train ride are both land travel.

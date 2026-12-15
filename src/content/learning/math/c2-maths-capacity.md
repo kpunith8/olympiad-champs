@@ -11,4 +11,4 @@ A litre (L) is **1,000 millilitres (mL)**. Two 500 mL bottles fill a 1 L jug. Ha
 Pour water from a narrow straight-sided glass into a wider straight-sided glass without spilling. The water is shallower, but the volume stays the same. Try drawing both containers.
 
 ## 💡 Did you know?
-A container can have a capacity of one litre even when it is completely empty. [CREST Class 2 Maths](https://www.crestolympiads.com/topic/class-2-capacity)
+A container can have a capacity of one litre even when it is completely empty.

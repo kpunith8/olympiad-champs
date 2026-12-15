@@ -11,4 +11,4 @@ The long minute hand points to 12 and the short hour hand points to 8. It is **8
 11 a.m. → noon → 1 p.m. Move one hour at a time. What comes next? **2 p.m.**
 
 ## 💡 Did you know?
-The short hand goes all the way around a 12-hour clock twice in one day. [CREST Class 1 Maths](https://www.crestolympiads.com/topic/class-1-time)
+The short hand goes all the way around a 12-hour clock twice in one day.

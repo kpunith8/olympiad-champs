@@ -11,4 +11,4 @@ Fruit and vegetables supply vitamins and minerals that help the body work well. 
 Draw a plate with a grain, a protein-rich food and a vegetable. Name a job for each.
 
 ## 💡 Did you know?
-A food can do more than one job. Dal gives you protein and also supplies energy! [CREST](https://www.crestolympiads.com/topic/class-2-food)
+A food can do more than one job. Dal gives you protein and also supplies energy!

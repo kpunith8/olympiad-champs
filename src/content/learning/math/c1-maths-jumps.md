@@ -11,4 +11,4 @@ For **5 + 3**, say 6, 7, 8 as you hop. Three jumps land on 8. The first stone is
 A jump of **10** takes you from 13 to 23. The ones stay the same. Now jump 2 more. Where are you? **25**!
 
 ## 💡 Did you know?
-A ruler is like a number line. The gap between two marks is what you measure. [CREST Class 1 Maths](https://www.crestolympiads.com/topic/class-1-addition)
+A ruler is like a number line. The gap between two marks is what you measure.

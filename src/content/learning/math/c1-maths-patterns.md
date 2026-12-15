@@ -16,4 +16,4 @@
 
 🎯 **Try it:** What comes next: 1, 3, 5? Add 2: **7**.
 
-💡 **Did you know?** Repeating patterns help us predict things, from a drumbeat to a tiled floor. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study). [Class 1 topic guide](https://www.crestolympiads.com/maths-olympiad-preparation-class-1).
+💡 **Did you know?** Repeating patterns help us predict things, from a drumbeat to a tiled floor. [Explore the mathematics](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study).

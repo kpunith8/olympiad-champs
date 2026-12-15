@@ -11,4 +11,4 @@ A **sloping roof** helps rain run off. A roof and stilts solve different problem
 Draw a house for a rainy place where the ground sometimes floods. Give it two helpful features.
 
 ## 💡 Did you know?
-A houseboat floats on water. A stilt house can stand over water too, but its posts hold it up! [CREST](https://www.crestolympiads.com/topic/class-2-house)
+A houseboat floats on water. A stilt house can stand over water too, but its posts hold it up!

@@ -11,4 +11,4 @@ Bees can live in a **hive**. A bird may build a **nest** for eggs and chicks. A 
 Draw a bird’s home above the ground and a rabbit’s home below it.
 
 ## 💡 Did you know?
-A group of fish swimming together can be called a **school**. No desks needed! [CREST](https://www.crestolympiads.com/topic/class-1-animals-their-young-ones-homes-and-groups)
+A group of fish swimming together can be called a **school**. No desks needed!
