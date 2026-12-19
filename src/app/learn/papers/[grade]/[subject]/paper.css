@@ -1,0 +1,48 @@
+.paper-questions > li {
+  margin-block: 1.5rem;
+  break-inside: avoid;
+}
+
+.paper-questions p {
+  font-weight: 600;
+  white-space: pre-line;
+}
+
+.paper-questions img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media print {
+  body:has(.sample-paper) header,
+  .sample-paper .learn-back {
+    display: none;
+  }
+
+  .learn-main.sample-paper {
+    padding-bottom: 0;
+    color: black;
+    background: white;
+  }
+}
+
+@page sample-paper {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  body:has(.sample-paper) {
+    page: sample-paper;
+  }
+
+  .paper-questions > li {
+    margin-block: 0.8rem;
+  }
+
+  .paper-questions,
+  .paper-questions > li:last-child {
+    margin-bottom: 0;
+  }
+}

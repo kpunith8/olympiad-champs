@@ -1,12 +1,15 @@
 import Link from "next/link";
 import { LearningTopics } from "@/components/learning-topics";
 import { topics } from "@/lib/learning-content";
+import { isPaperClass } from "@/lib/sample-papers";
 import { getClass } from "@/server/learning/profile";
 import { getCompletions } from "@/server/learning/completion";
 import { learningIdentity } from "@/server/learning/viewer";
 import "./learning.css";
 
-const classes = [1, 2, 3];
+const classes = [...new Set(topics.map((topic) => topic.classNumber))].sort(
+  (a, b) => a - b,
+);
 const subjects = ["maths", "science", "english"];
 
 export const dynamic = "force-dynamic";
@@ -88,6 +91,16 @@ export default async function LearnPage({
             Class {selectedClass} ·{" "}
             {selectedSubject[0].toUpperCase() + selectedSubject.slice(1)}
           </h2>
+          {isPaperClass(String(selectedClass)) && (
+            <p>
+              <Link
+                className="dashboard-journey-action"
+                href={`/learn/papers/${selectedClass}/${selectedSubject}`}
+              >
+                Open sample paper
+              </Link>
+            </p>
+          )}
           <LearningTopics
             topics={topics.filter(
               (t) =>

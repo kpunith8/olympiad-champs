@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 1,
+  "class": 5,
+  "subject": "maths",
+  "questions": [
+    {
+      "id": "c5-maths-digits-test-1",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Which numeral shows three crore, two lakh and six hundred?",
+      "options": ["3,02,00,600", "3,20,00,600", "3,02,06,000", "30,20,600"],
+      "answer": "3,02,00,600",
+      "steps": ["Start with three crore, add two lakh, then six hundred."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-digits-test-1"
+    },
+    {
+      "id": "c5-maths-digits-test-2",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Find the smallest eight-digit number whose digits are all different.",
+      "options": ["1,02,34,576", "1,00,23,456", "1,02,34,567", "1,23,45,678"],
+      "answer": "1,02,34,567",
+      "steps": [
+        "Start with the smallest non-zero digit, then zero, followed by the smallest unused digits in order."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-digits-test-2"
+    },
+    {
+      "id": "c5-maths-digits-test-3",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "A museum’s visitor count rises from 79,99,998 to 80,00,004. How many new visitors are counted?",
+      "options": ["6", "8", "5", "4"],
+      "answer": "6",
+      "steps": [
+        "Two visitors reach 80 lakh, then four more reach the final count."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-digits-test-3"
+    },
+    {
+      "id": "c5-maths-digits-test-4",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "In 6,76,43,205 how many times as large is the value of the first 6 as the value of the second 6?",
+      "options": ["1000", "10000", "100", "10"],
+      "answer": "100",
+      "steps": [
+        "The digits lie two places apart, so the first value is 100 times the second."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-digits-test-4"
+    },
+    {
+      "id": "c5-maths-digits-test-5",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Which number rounds to 1,25,00,000 to the nearest lakh?",
+      "options": ["1,24,75,100", "1,24,49,999", "1,26,00,001", "1,25,50,010"],
+      "answer": "1,24,75,100",
+      "steps": ["The first number is nearer 125 lakh than 124 lakh."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-digits-test-5"
+    },
+    {
+      "id": "c5-maths-operations-test-1",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "A factory packs 24 pens per box and 18 boxes per carton. How many pens are in three cartons?",
+      "options": ["1396", "864", "432", "1296"],
+      "answer": "1296",
+      "steps": ["Each carton holds 432 pens. Three cartons hold 1,296."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-operations-test-1"
+    },
+    {
+      "id": "c5-maths-operations-test-2",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Which value fits 120 ÷ (□ + 2) = 10?",
+      "options": ["14", "8", "12", "10"],
+      "answer": "10",
+      "steps": ["The divisor must be 12, so the missing number is 10."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-operations-test-2"
+    },
+    {
+      "id": "c5-maths-operations-test-3",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "A school buys 15 kits at ₹84 and pays ₹90 delivery. What is the cost per kit including equal delivery shares?",
+      "options": ["₹99", "₹90", "₹96", "₹84"],
+      "answer": "₹90",
+      "steps": ["Each kit receives ₹6 of the delivery charge."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-operations-test-3"
+    },
+    {
+      "id": "c5-maths-operations-test-4",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "What remainder is left when the largest three-digit number is divided by 8?",
+      "options": ["5", "0", "7", "1"],
+      "answer": "7",
+      "steps": [
+        "The largest three-digit number is 999. The nearest lower multiple is 992."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-operations-test-4"
+    },
+    {
+      "id": "c5-maths-operations-test-5",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Which expression has value 72?",
+      "options": ["(9 + 12) × 4", "9 × (12 − 4)", "9 + 12 × 4", "9 × 12 − 4"],
+      "answer": "9 × (12 − 4)",
+      "steps": ["Calculate the brackets first, giving nine times eight."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-operations-test-5"
+    },
+    {
+      "id": "c5-maths-fractions-test-1",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "What fraction of the strip would remain unshaded if one more cell were shaded?",
+      "options": ["1/8", "2/8", "0/8", "7/8"],
+      "answer": "0/8",
+      "steps": [
+        "Subtract the shaded cells and one more from eight. Keep the denominator eight."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c5-maths-fractions-test.svg",
+        "alt": "A strip of eight equal cells with the first 7 shaded."
+      },
+      "family": "c5-maths-fractions-test-1"
+    },
+    {
+      "id": "c5-maths-fractions-test-2",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "A jar contains 2⅓ cups of rice. Another contains 1½ cups. How much rice is there in all?",
+      "options": ["3⅔ cups", "3⅚ cups", "4⅙ cups", "3⅗ cups"],
+      "answer": "3⅚ cups",
+      "steps": [
+        "One third and one half are two sixths and three sixths, giving five sixths."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-fractions-test-2"
+    },
+    {
+      "id": "c5-maths-fractions-test-3",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Which fraction lies between one half and three quarters?",
+      "options": ["3/8", "5/8", "2/4", "7/8"],
+      "answer": "5/8",
+      "steps": ["The endpoints are four eighths and six eighths."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-fractions-test-3"
+    },
+    {
+      "id": "c5-maths-fractions-test-4",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "A walker completes 2/5 of a trail before lunch and 1/4 after lunch. What fraction is still ahead?",
+      "options": ["13/20", "7/20", "9/20", "3/9"],
+      "answer": "7/20",
+      "steps": [
+        "The completed sections total 8/20 + 5/20. Subtract 13/20 from one."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-fractions-test-4"
+    },
+    {
+      "id": "c5-maths-fractions-test-5",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Three quarters of a class of 32 take music. One third of the music group play drums. How many play drums?",
+      "options": ["24", "6", "12", "8"],
+      "answer": "8",
+      "steps": ["Three quarters of 32 is 24, and one third of 24 is eight."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-fractions-test-5"
+    },
+    {
+      "id": "c5-maths-measures-test-1",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A 2.4 km trail includes a 650 m bridge. How long is the rest of the trail?",
+      "options": ["1.35 km", "2.335 km", "1.85 km", "1.75 km"],
+      "answer": "1.75 km",
+      "steps": [
+        "Subtract 650 m from 2,400 m and convert 1,750 m back to kilometres."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-measures-test-1"
+    },
+    {
+      "id": "c5-maths-measures-test-2",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A parcel weighs 1.8 kg including a box of 125 g. What is the mass of the contents?",
+      "options": ["1175 g", "1675 g", "1925 g", "1725 g"],
+      "answer": "1675 g",
+      "steps": ["Change 1.8 kg to 1,800 g and subtract the box."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-measures-test-2"
+    },
+    {
+      "id": "c5-maths-measures-test-3",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "Which can holds the greatest volume?",
+      "options": ["0.99 L", "1020 mL", "1005 mL", "1.05 L"],
+      "answer": "1.05 L",
+      "steps": ["The volumes in mL are 1,050, 1,005, 990 and 1,020."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-measures-test-3"
+    },
+    {
+      "id": "c5-maths-measures-test-4",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A tank contains 6 L. A leak drains 75 mL every minute. What is left after 20 minutes?",
+      "options": ["3 L", "4.5 L", "5.85 L", "5.25 L"],
+      "answer": "4.5 L",
+      "steps": ["The leak removes 1,500 mL, or 1.5 L."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-measures-test-4"
+    },
+    {
+      "id": "c5-maths-measures-test-5",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A piece of cloth 4.5 m long is divided into equal pieces of 75 cm. How many pieces result?",
+      "options": ["8", "6", "5", "7"],
+      "answer": "6",
+      "steps": ["Divide 450 cm by 75 cm."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-measures-test-5"
+    },
+    {
+      "id": "c5-maths-time-money-test-1",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A train leaves at 23:40 and arrives at 01:05 the next day. How long does it take?",
+      "options": ["125 min", "75 min", "95 min", "85 min"],
+      "answer": "85 min",
+      "steps": ["There are 20 minutes until midnight, followed by 65 more."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-time-money-test-1"
+    },
+    {
+      "id": "c5-maths-time-money-test-2",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A ₹160 bag is sold at one eighth off. How much is paid?",
+      "options": ["₹152", "₹148", "₹140", "₹120"],
+      "answer": "₹140",
+      "steps": ["The discount is ₹20. Subtract it from ₹160."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-time-money-test-2"
+    },
+    {
+      "id": "c5-maths-time-money-test-3",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "Three friends share a ₹292.50 bill equally. How much does each pay?",
+      "options": ["₹97.25", "₹96.50", "₹97.50", "₹98.50"],
+      "answer": "₹97.50",
+      "steps": ["Divide 29,250 paise into three equal shares of 9,750 paise."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-time-money-test-3"
+    },
+    {
+      "id": "c5-maths-time-money-test-4",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A lesson begins at 13:35 and lasts 55 minutes. A break of 15 minutes follows. When does the next lesson start?",
+      "options": ["14:30", "14:45", "15:05", "14:40"],
+      "answer": "14:45",
+      "steps": ["The lesson ends at 14:30. Add fifteen minutes."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-time-money-test-4"
+    },
+    {
+      "id": "c5-maths-time-money-test-5",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A pack of six identical pencils costs ₹51. Which price for ten gives the same rate?",
+      "options": ["₹81", "₹85", "₹90", "₹76"],
+      "answer": "₹85",
+      "steps": ["One pencil costs ₹8.50, so ten cost ₹85."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-time-money-test-5"
+    },
+    {
+      "id": "c5-maths-geometry-test-1",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "A square-based pyramid has a square base and four triangular side faces. How many edges does it have?",
+      "options": ["9", "8", "5", "12"],
+      "answer": "8",
+      "steps": [
+        "Count four edges around the base and four from the base corners to the tip."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-geometry-test-1"
+    },
+    {
+      "id": "c5-maths-geometry-test-2",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "Two angles of a triangle are 35° and 65°. Their three angles total 180°. Find the third.",
+      "options": ["80°", "70°", "90°", "100°"],
+      "answer": "80°",
+      "steps": ["Subtract 100 degrees from 180 degrees."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-geometry-test-2"
+    },
+    {
+      "id": "c5-maths-geometry-test-3",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "Which figure has exactly two lines of symmetry?",
+      "options": [
+        "A circle",
+        "A rectangle with unequal adjacent sides",
+        "An equilateral triangle",
+        "A square"
+      ],
+      "answer": "A rectangle with unequal adjacent sides",
+      "steps": [
+        "The rectangle has a horizontal and vertical line through its centre."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-geometry-test-3"
+    },
+    {
+      "id": "c5-maths-geometry-test-4",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "The minute hand moves clockwise from 2 to 7. Through how many degrees does it turn?",
+      "options": ["120°", "180°", "150°", "210°"],
+      "answer": "150°",
+      "steps": ["Each of five intervals spans 360 ÷ 12 = 30 degrees."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-geometry-test-4"
+    },
+    {
+      "id": "c5-maths-geometry-test-5",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "Which net description could fold into a closed cube?",
+      "options": [
+        "One square and four triangles",
+        "Four equilateral triangles",
+        "Two circles and a rectangle",
+        "Six equal squares arranged as a valid cube net"
+      ],
+      "answer": "Six equal squares arranged as a valid cube net",
+      "steps": ["Every face of a cube is a square and a cube has six faces."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-geometry-test-5"
+    },
+    {
+      "id": "c5-maths-boundary-test-1",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A gate occupies two metres of the boundary shown. How many metres of fencing cover the rest?",
+      "options": ["54", "52", "140", "50"],
+      "answer": "52",
+      "steps": [
+        "Double the sum of the side lengths, then subtract the two-metre gate."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c5-maths-boundary-test.svg",
+        "alt": "Rectangular plot labelled 20 metres by 7 metres. Diagram not to scale."
+      },
+      "family": "c5-maths-boundary-test-1"
+    },
+    {
+      "id": "c5-maths-boundary-test-2",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A hall is 12 m by 8 m. Tiles each cover 4 square metres. How many tiles cover the floor without overlaps or gaps?",
+      "options": ["24", "20", "96", "48"],
+      "answer": "24",
+      "steps": ["The area is 96 square metres. Divide by four per tile."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-boundary-test-2"
+    },
+    {
+      "id": "c5-maths-boundary-test-3",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A square and a rectangle both have perimeter 32 cm. The rectangle is 10 cm long. Which covers more area?",
+      "options": [
+        "Square by 4 cm²",
+        "Equal areas",
+        "Rectangle by 4 cm²",
+        "Square by 8 cm²"
+      ],
+      "answer": "Square by 4 cm²",
+      "steps": [
+        "The square covers 64 cm². The 10 by 6 rectangle covers 60 cm²."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-boundary-test-3"
+    },
+    {
+      "id": "c5-maths-boundary-test-4",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A 9 m by 6 m lawn has a 2 m by 3 m pond wholly inside it. How much lawn remains outside the pond?",
+      "options": ["42 m²", "48 m²", "60 m²", "54 m²"],
+      "answer": "48 m²",
+      "steps": ["Subtract the pond’s six square metres from the full 54."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-boundary-test-4"
+    },
+    {
+      "id": "c5-maths-boundary-test-5",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A 12 m length of fencing forms three sides of a rectangular pen against a wall. Each side leading to the wall is 3 m. What area is enclosed?",
+      "options": ["36 m²", "27 m²", "18 m²", "12 m²"],
+      "answer": "18 m²",
+      "steps": [
+        "Six metres remain for the side parallel to the wall. Multiply six by three."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-boundary-test-5"
+    },
+    {
+      "id": "c5-maths-data-test-1",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "Gold earns another four points. Which team is now in second place?",
+      "options": ["Gold", "All teams tie", "Red", "Blue"],
+      "answer": "Gold",
+      "steps": [
+        "Gold started two behind Red and five behind Blue. Four more moves Gold just ahead of Red."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c5-maths-data-test.svg",
+        "alt": "Team points: Red 17, Blue 20, Gold 15."
+      },
+      "family": "c5-maths-data-test-1"
+    },
+    {
+      "id": "c5-maths-data-test-2",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "A pie chart shows 1/4 of 120 pupils walk and 1/3 cycle. How many use other travel methods?",
+      "options": ["50", "40", "70", "60"],
+      "answer": "50",
+      "steps": ["Thirty walk and forty cycle. Subtract seventy from 120."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-data-test-2"
+    },
+    {
+      "id": "c5-maths-data-test-3",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "Four teams score 16, 22, 30 and an unknown number. Their average is 23. Find the missing score.",
+      "options": ["25", "24", "23", "20"],
+      "answer": "24",
+      "steps": ["The total must be 92. Subtract the known total of 68."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-data-test-3"
+    },
+    {
+      "id": "c5-maths-data-test-4",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "A chart has a scale of 5 books per interval. A bar ends halfway between 20 and 30 books. How many books does it show?",
+      "options": ["24", "27", "22", "25"],
+      "answer": "25",
+      "steps": ["Halfway between 20 and 30 is 25."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-data-test-4"
+    },
+    {
+      "id": "c5-maths-data-test-5",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "In two surveys the same fraction, one quarter, chose cricket. The groups had 80 and 120 pupils. How many more votes did cricket receive in the larger group?",
+      "options": ["20", "40", "10", "30"],
+      "answer": "10",
+      "steps": ["The two vote counts are 20 and 30."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-data-test-5"
+    },
+    {
+      "id": "c5-maths-decimals-test-1",
+      "version": 1,
+      "topic": "Decimals and temperature changes",
+      "type": "single-choice",
+      "prompt": "Which decimal lies strictly between 0.45 and 0.46?",
+      "options": ["0.465", "0.455", "0.405", "0.450"],
+      "answer": "0.455",
+      "steps": [
+        "Write the endpoints as 0.450 and 0.460 to compare thousandths."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-decimals-test-1"
+    },
+    {
+      "id": "c5-maths-decimals-test-2",
+      "version": 1,
+      "topic": "Decimals and temperature changes",
+      "type": "single-choice",
+      "prompt": "A ribbon is 3.05 m long. Another is 0.8 m shorter. How long are they together?",
+      "options": ["5.85 m", "6.90 m", "2.25 m", "5.30 m"],
+      "answer": "5.30 m",
+      "steps": ["The second ribbon is 2.25 m. Add this to 3.05 m."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-decimals-test-2"
+    },
+    {
+      "id": "c5-maths-decimals-test-3",
+      "version": 1,
+      "topic": "Decimals and temperature changes",
+      "type": "single-choice",
+      "prompt": "A freezer warms from −4°C to 3°C. How many degrees does it warm?",
+      "options": ["4", "1", "3", "7"],
+      "answer": "7",
+      "steps": ["It rises four degrees to zero and another three above zero."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-decimals-test-3"
+    },
+    {
+      "id": "c5-maths-decimals-test-4",
+      "version": 1,
+      "topic": "Decimals and temperature changes",
+      "type": "single-choice",
+      "prompt": "Which fraction equals 0.125?",
+      "options": ["1/5", "1/4", "1/12", "1/8"],
+      "answer": "1/8",
+      "steps": ["Write 125/1000 and divide the top and bottom by 125."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-decimals-test-4"
+    },
+    {
+      "id": "c5-maths-decimals-test-5",
+      "version": 1,
+      "topic": "Decimals and temperature changes",
+      "type": "single-choice",
+      "prompt": "A thermometer reads 14.8°C at noon and 11.35°C at night. What is the temperature drop?",
+      "options": ["3.55°C", "3.45°C", "4.45°C", "2.55°C"],
+      "answer": "3.45°C",
+      "steps": ["Align the points and subtract 11.35 from 14.80."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-decimals-test-5"
+    },
+    {
+      "id": "c5-maths-factors-tests-1",
+      "version": 1,
+      "topic": "Factors, multiples and common cycles",
+      "type": "single-choice",
+      "prompt": "Which number has an odd number of positive factors?",
+      "options": ["10", "15", "22", "36"],
+      "answer": "36",
+      "steps": [
+        "In 36 the pair six times six contributes just one distinct factor. The other numbers have only distinct factor pairs."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-factors-tests-1"
+    },
+    {
+      "id": "c5-maths-factors-tests-2",
+      "version": 1,
+      "topic": "Factors, multiples and common cycles",
+      "type": "single-choice",
+      "prompt": "A whole number is a multiple of 6 and lies strictly between 38 and 46. What is it?",
+      "options": ["44", "42", "45", "40"],
+      "answer": "42",
+      "steps": ["Seven times six is 42."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-factors-tests-2"
+    },
+    {
+      "id": "c5-maths-factors-tests-3",
+      "version": 1,
+      "topic": "Factors, multiples and common cycles",
+      "type": "single-choice",
+      "prompt": "Which pair has only 1 as a common positive factor?",
+      "options": ["9 and 12", "14 and 21", "8 and 15", "10 and 25"],
+      "answer": "8 and 15",
+      "steps": [
+        "Eight has only powers of two as factors above one. Fifteen is odd."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-factors-tests-3"
+    },
+    {
+      "id": "c5-maths-factors-tests-4",
+      "version": 1,
+      "topic": "Factors, multiples and common cycles",
+      "type": "single-choice",
+      "prompt": "Two shuttles leave together at 08:00 and return every 10 and 15 minutes. When do both next return together?",
+      "options": ["08:15", "08:25", "09:00", "08:30"],
+      "answer": "08:30",
+      "steps": [
+        "Thirty minutes is the smallest positive multiple of both intervals."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-factors-tests-4"
+    },
+    {
+      "id": "c5-maths-factors-tests-5",
+      "version": 1,
+      "topic": "Factors, multiples and common cycles",
+      "type": "single-choice",
+      "prompt": "A gardener uses all 45 daisies and 60 roses in the greatest possible number of identical bunches. How many flowers are in each bunch?",
+      "options": ["15", "7", "5", "12"],
+      "answer": "7",
+      "steps": ["Make 15 bunches, each with three daisies and four roses."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-maths-factors-tests-5"
+    }
+  ]
+}

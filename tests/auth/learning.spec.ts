@@ -181,3 +181,20 @@ test("equations render accessibly without overflowing on mobile", async ({
     ),
   ).toBe(true);
 });
+
+test("sample papers follow the signed-in learner’s selected class", async ({
+  page,
+  context,
+}) => {
+  await cookie(context, "fixture-session", "signed-in");
+  await cookie(context, "fixture-class", "5");
+  await goto(page, "/learn/papers/4/english");
+  await expect(page).toHaveURL(/\/learn$/);
+  await expect(
+    page.getByRole("heading", { name: "Class 5 · Maths" }),
+  ).toBeVisible();
+  await page.getByRole("link", { name: "Open sample paper" }).click();
+  await expect(
+    page.getByRole("heading", { name: "Class 5 · Maths sample paper" }),
+  ).toBeVisible();
+});

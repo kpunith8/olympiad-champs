@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "class": 4,
+  "subject": "science",
+  "questions": [
+    {
+      "id": "c4-science-plant-life-practice-1",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "A leaf has water and air but is in darkness. Which ingredient for making sugar is missing?",
+      "options": ["Soil grains", "Light", "Pollen"],
+      "answer": "Light",
+      "steps": ["Light supplies energy for making sugar."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-plant-life-practice-2",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "Only the roots of a plant touch blue water. Later its leaf veins look blue. What does this suggest?",
+      "options": [
+        "Water travelled up the stem",
+        "Leaves made blue soil",
+        "Flowers moved the roots"
+      ],
+      "answer": "Water travelled up the stem",
+      "steps": ["The coloured water passed from the roots through the stem."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-plant-life-practice-3",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "A desert plant has wide roots just below the surface. What might these collect quickly?",
+      "options": [
+        "Water from short showers",
+        "Oxygen made only by flowers",
+        "Light from soil"
+      ],
+      "answer": "Water from short showers",
+      "steps": ["Spread-out roots can take up rain before the surface dries."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-plant-life-practice-4",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "Which observation shows a leaf serving as food storage for people?",
+      "options": [
+        "We eat a pea seed",
+        "We eat spinach leaves",
+        "We eat a carrot root"
+      ],
+      "answer": "We eat spinach leaves",
+      "steps": ["Spinach is a leaf vegetable."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-plant-life-practice-5",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "P and Q are the same plant species. Which difference in their growth does the chart show?",
+      "options": ["Q grew more", "They grew equally", "P grew more"],
+      "answer": "P grew more",
+      "steps": ["Compare the bar lengths and read their labels."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-practice-5",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-science-plant-life-practice.svg",
+        "alt": "Growth (cm): P 7, Q 4."
+      }
+    },
+    {
+      "id": "c4-science-animal-adaptations-practice-1",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "Which pair uses lungs and gills respectively?",
+      "options": ["Fish and tadpole", "Fish and duck", "Duck and fish"],
+      "answer": "Duck and fish",
+      "steps": ["Ducks breathe air through lungs and fish use gills."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-practice-2",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "A garden has pupae but no caterpillars today. Which butterfly stage might appear next?",
+      "options": ["Adults", "Tadpoles", "Fresh eggs before adults"],
+      "answer": "Adults",
+      "steps": ["An adult emerges from a mature pupa."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-practice-3",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "Why might a heron’s long legs help it find fish?",
+      "options": [
+        "They let it wade in shallow water",
+        "They turn its feathers into scales",
+        "They make it breathe underwater"
+      ],
+      "answer": "They let it wade in shallow water",
+      "steps": ["Long legs keep its body above water while it searches."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-practice-4",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "Which adult animal does a tadpole become?",
+      "options": ["Frog", "Butterfly", "Dragonfly"],
+      "answer": "Frog",
+      "steps": ["Tadpoles develop into frogs or toads."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-practice-5",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "A bird settles on eggs for days. Which need does this commonly meet?",
+      "options": ["Teaching flight", "Grinding food", "Keeping embryos warm"],
+      "answer": "Keeping embryos warm",
+      "steps": ["Many birds keep their eggs warm while embryos develop."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-practice-1",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "Which sequence traces a swallowed bite?",
+      "options": [
+        "Small intestine → stomach → food pipe",
+        "Food pipe → stomach → small intestine",
+        "Stomach → food pipe → mouth"
+      ],
+      "answer": "Food pipe → stomach → small intestine",
+      "steps": [
+        "Food moves down the pipe to the stomach and then the intestine."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-practice-2",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "A menu contains only sweets. Which addition supplies fibre?",
+      "options": ["Sugar syrup", "Carrot sticks", "Butter"],
+      "answer": "Carrot sticks",
+      "steps": ["Carrots are plant foods that contain fibre."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-practice-3",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "Which nutrient is an important energy source in cooked rice?",
+      "options": ["Water alone", "Vitamin C alone", "Carbohydrate"],
+      "answer": "Carbohydrate",
+      "steps": ["Rice contains starch, a carbohydrate used for energy."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-practice-4",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "A tooth has a sharp pointed tip suited to tearing. Which type fits?",
+      "options": ["Canine", "Molar", "Flat grinding tooth"],
+      "answer": "Canine",
+      "steps": ["Canines have pointed tips for tearing."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-practice-5",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "Which lunch provides the greatest variety of food groups?",
+      "options": [
+        "Only sugar candy",
+        "Roti, dal and mixed vegetables",
+        "Only rice"
+      ],
+      "answer": "Roti, dal and mixed vegetables",
+      "steps": ["Grains, pulses and vegetables provide different nutrients."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-practice-1",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "A maker interlaces two sets of yarn at right angles. Which process is this?",
+      "options": ["Shearing", "Weaving", "Spinning"],
+      "answer": "Weaving",
+      "steps": ["Weaving crosses two sets of yarn."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-practice-2",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "Why might a towel and rain cape use different fabrics?",
+      "options": [
+        "They need opposite responses to water",
+        "Wool comes from seeds",
+        "All fibres repel water"
+      ],
+      "answer": "They need opposite responses to water",
+      "steps": ["A towel absorbs water while a cape should keep it out."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-practice-3",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "Which material comes directly from an animal?",
+      "options": ["Cotton boll", "Jute stem", "Sheep fleece"],
+      "answer": "Sheep fleece",
+      "steps": ["Fleece is the woolly coat of a sheep."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-practice-4",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "Which sample in the chart held the most water after equal pieces were dipped and drained?",
+      "options": ["Both equally", "Cloth A", "Cloth B"],
+      "answer": "Cloth A",
+      "steps": [
+        "The greater retained water mass indicates greater absorption in this trial."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-practice-4",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-science-clothing-practice.svg",
+        "alt": "Water retained (g): Cloth A 9, Cloth B 3."
+      }
+    },
+    {
+      "id": "c4-science-clothing-practice-5",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "A learner says every waterproof sheet must be stiff. Which observation challenges the claim?",
+      "options": [
+        "A dry towel folds up",
+        "A metal tray is rigid",
+        "A flexible rain cape sheds drops"
+      ],
+      "answer": "A flexible rain cape sheds drops",
+      "steps": ["One flexible waterproof material disproves the claim."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-practice-1",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "Which property stays the same when water is poured into a wider cup without spilling?",
+      "options": ["Volume", "Depth", "Shape"],
+      "answer": "Volume",
+      "steps": ["The amount of liquid remains the same."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-practice-2",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "A mixture has sand, water and dissolved salt. How can you recover the dry salt?",
+      "options": [
+        "Filter, then evaporate the filtrate",
+        "Freeze and keep only the filter paper",
+        "Filter twice and keep the sand"
+      ],
+      "answer": "Filter, then evaporate the filtrate",
+      "steps": ["Filtering removes sand. Evaporation leaves the salt."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-practice-3",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "A syringe contains trapped air and its opening is sealed. Why can the plunger move in a little?",
+      "options": [
+        "Gas becomes a solid immediately",
+        "Air has no mass",
+        "Gas can be compressed"
+      ],
+      "answer": "Gas can be compressed",
+      "steps": ["Gas particles have space between them."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-practice-4",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "Which row in the drawing best models particles in a solid?",
+      "options": ["Model A", "Both equally", "Model B"],
+      "answer": "Model B",
+      "steps": [
+        "Closely packed particles in fixed positions are a model for a solid."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-practice-4",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-science-materials-practice.svg",
+        "alt": "Model A has widely separated dots. Model B has tightly packed dots in regular rows."
+      }
+    },
+    {
+      "id": "c4-science-materials-practice-5",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "Oil floats above water after shaking and resting. What does this show?",
+      "options": [
+        "Oil has become a gas",
+        "The liquids form separate layers",
+        "Water turned into oil"
+      ],
+      "answer": "The liquids form separate layers",
+      "steps": ["Separate layers show the liquids did not stay evenly mixed."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-practice-1",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "A rolling ball slows on a rug. Which force helps explain this?",
+      "options": ["Moonlight", "Magnetic attraction", "Friction"],
+      "answer": "Friction",
+      "steps": ["Contact with the rug resists the ball’s movement."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-practice-2",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "A cart turns left after a sideways push. What changed?",
+      "options": ["Direction of motion", "Type of matter", "Mass of the cart"],
+      "answer": "Direction of motion",
+      "steps": ["A sideways force can change direction."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-practice-3",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "A ball is thrown straight up. Why does its upward speed first decrease?",
+      "options": [
+        "Its mass disappears",
+        "Gravity acts downwards",
+        "It is becoming a gas"
+      ],
+      "answer": "Gravity acts downwards",
+      "steps": ["Gravity opposes its upward motion."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-practice-4",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "Which surface should give shoes a better grip under similar conditions?",
+      "options": ["Rough rubber", "Polished ice", "Smooth oiled tile"],
+      "answer": "Rough rubber",
+      "steps": ["Greater friction can help prevent slipping."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-practice-5",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "A metal spring propels a toy when released. Which transfer occurs?",
+      "options": [
+        "Light to food",
+        "Stored spring energy to motion",
+        "Sound to gravity"
+      ],
+      "answer": "Stored spring energy to motion",
+      "steps": ["A deformed spring can supply energy to the moving toy."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-practice-1",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "Which choice reduces rubbish at its source?",
+      "options": [
+        "Buy a new disposable bottle daily",
+        "Drop wrappers in a pond",
+        "Carry a refillable water bottle"
+      ],
+      "answer": "Carry a refillable water bottle",
+      "steps": ["Refilling avoids creating a new container each day."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-practice-2",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "A tree hollow shelters an owl. What part of a habitat does it provide?",
+      "options": ["Shelter", "Soil minerals", "Sunlight"],
+      "answer": "Shelter",
+      "steps": ["The hollow gives the owl a safe resting place."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-practice-3",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "Which action helps preserve a habitat near school?",
+      "options": [
+        "Remove every bush",
+        "Leave nesting bushes undisturbed",
+        "Pour rubbish into a drain"
+      ],
+      "answer": "Leave nesting bushes undisturbed",
+      "steps": ["Keeping bushes preserves shelter for wildlife."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-practice-4",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "A gardener mixes decomposed leaves into soil. Which material has she added?",
+      "options": ["Glass", "Plastic", "Compost"],
+      "answer": "Compost",
+      "steps": ["Compost forms as organic materials break down."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-practice-5",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "Which pair shows the same organism acting as prey and predator?",
+      "options": [
+        "Grass grows, grass makes seeds",
+        "Owl sleeps, owl wakes",
+        "Frog eats insect, snake eats frog"
+      ],
+      "answer": "Frog eats insect, snake eats frog",
+      "steps": ["The frog eats another animal and is eaten in turn."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-practice-1",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "Which journey takes about a year?",
+      "options": [
+        "Earth around the Sun",
+        "Earth around its axis",
+        "Moon around Earth"
+      ],
+      "answer": "Earth around the Sun",
+      "steps": ["Earth’s orbit around the Sun takes about one year."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-practice-2",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "A lamp lights half a ball. You walk around it. Which Moon observation does this help model?",
+      "options": [
+        "Different amounts of the lit side are visible",
+        "The Moon changes its shape",
+        "The Moon makes its own light"
+      ],
+      "answer": "Different amounts of the lit side are visible",
+      "steps": ["Your view of the illuminated half changes."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-practice-3",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "Which object blocks the most light in a torch test?",
+      "options": ["Air", "Opaque card", "Clear clean glass"],
+      "answer": "Opaque card",
+      "steps": ["Opaque card blocks light passing through it."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-practice-4",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "If a globe spins while a fixed lamp shines, what does a dot on its surface represent?",
+      "options": [
+        "A new star forming",
+        "A Moon changing shape",
+        "One location experiencing day and night"
+      ],
+      "answer": "One location experiencing day and night",
+      "steps": ["The dot rotates between the lit and shaded halves."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-practice-5",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "Which observation is evidence that air surrounds Earth?",
+      "options": [
+        "A stone casts a shadow",
+        "The Moon shows a crescent",
+        "A flag flutters in wind"
+      ],
+      "answer": "A flag flutters in wind",
+      "steps": ["Wind is moving air."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-practice-5",
+      "reviewStatus": "draft"
+    }
+  ]
+}

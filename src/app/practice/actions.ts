@@ -4,6 +4,7 @@ import { database } from "@/server/db/database";
 import { checkQuestionVersion } from "@/lib/check-question-version";
 import {
   loadPracticeQuestions,
+  isPracticeClass,
   subjects,
   type Subject,
 } from "@/lib/practice-questions";
@@ -28,9 +29,7 @@ export async function saveCheck(input: {
     typeof input.session !== "string" ||
     !uuid.test(input.id) ||
     !uuid.test(input.session) ||
-    (input.classNumber !== "1" &&
-      input.classNumber !== "2" &&
-      input.classNumber !== "3") ||
+    !isPracticeClass(input.classNumber) ||
     !subjects.includes(input.subject as Subject) ||
     typeof input.question !== "string" ||
     !Number.isSafeInteger(input.questionVersion) ||

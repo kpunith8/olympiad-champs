@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "class": 4,
+  "subject": "science",
+  "questions": [
+    {
+      "id": "c4-science-plant-life-test-1",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "Which pair fits a pond and a desert respectively?",
+      "options": ["Cactus and lotus", "Lotus and cactus", "Lotus and lotus"],
+      "answer": "Lotus and cactus",
+      "steps": [
+        "Lotus grows in water while cactus stores water in dry places."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-plant-life-test-2",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "Two seedlings receive different light AND different water. Why is a height difference hard to explain?",
+      "options": [
+        "Water cannot affect growth",
+        "Either change could affect growth",
+        "Height never changes"
+      ],
+      "answer": "Either change could affect growth",
+      "steps": ["More than one condition differed."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-plant-life-test-3",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "Three pots have the same type of plant. Which measurement best records stem growth over a week?",
+      "options": [
+        "Pot colour at the end",
+        "Change in stem height",
+        "Number of times someone visits"
+      ],
+      "answer": "Change in stem height",
+      "steps": ["Growth is a change, so compare starting and ending height."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-test-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-plant-life-test-4",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "The bars compare heights gained in a week. How much more did X gain than Y?",
+      "options": ["8 cm", "3 cm", "5 cm"],
+      "answer": "3 cm",
+      "steps": ["Subtract 5 cm from 8 cm to compare the gains."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-test-4",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-science-plant-life-test.svg",
+        "alt": "Growth (cm): X 8, Y 5."
+      }
+    },
+    {
+      "id": "c4-science-plant-life-test-5",
+      "version": 1,
+      "topic": "How plants fit their habitats",
+      "type": "single-choice",
+      "prompt": "Which feature of a leaf most directly helps a plant collect sunlight?",
+      "options": [
+        "Thin flower stalk",
+        "Broad flat surface",
+        "Deep soil around roots"
+      ],
+      "answer": "Broad flat surface",
+      "steps": ["A broad exposed surface intercepts light."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-life-test-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-test-1",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "Which observation best shows camouflage?",
+      "options": [
+        "A fish rises to the surface",
+        "A moth matches the tree bark",
+        "A bird builds a nest"
+      ],
+      "answer": "A moth matches the tree bark",
+      "steps": ["Matching the background can hide an animal."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-test-2",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "Which two butterfly stages are reversed in egg → pupa → caterpillar → adult?",
+      "options": [
+        "Pupa and caterpillar",
+        "Caterpillar and adult",
+        "Egg and adult"
+      ],
+      "answer": "Pupa and caterpillar",
+      "steps": ["The caterpillar grows before the pupa forms."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-test-3",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "Which pair matches a young animal to its adult?",
+      "options": [
+        "Caterpillar and butterfly",
+        "Tadpole and fish",
+        "Chick and frog"
+      ],
+      "answer": "Caterpillar and butterfly",
+      "steps": ["The caterpillar is a butterfly’s larval stage."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-test-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-test-4",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "A water bird has wide webbing between its toes. Which human-made object serves a similar purpose?",
+      "options": ["Walking stick", "Swimming flipper", "Woollen glove"],
+      "answer": "Swimming flipper",
+      "steps": ["A flipper increases the surface pushing against water."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-test-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-animal-adaptations-test-5",
+      "version": 1,
+      "topic": "Animal features and life cycles",
+      "type": "single-choice",
+      "prompt": "An insect looks like a twig even before it lands on one. Which feature could help it escape notice among branches?",
+      "options": ["Body shape", "Loud call", "Bright flashing light"],
+      "answer": "Body shape",
+      "steps": ["A twig-shaped body can blend with nearby twigs."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-adaptations-test-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-test-1",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "Which match describes the mouth correctly?",
+      "options": [
+        "Canines pump blood",
+        "Saliva begins breaking down starch",
+        "Molars absorb nutrients"
+      ],
+      "answer": "Saliva begins breaking down starch",
+      "steps": ["Saliva contains a substance that starts starch digestion."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-test-2",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "A child bites an apple and then grinds it. Which teeth act in that order?",
+      "options": [
+        "Molars then incisors",
+        "Incisors then molars",
+        "Canines then incisors"
+      ],
+      "answer": "Incisors then molars",
+      "steps": ["Front incisors cut off a piece. Back molars grind it."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-test-3",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "A student draws mouth → stomach. Which connecting organ should be added?",
+      "options": ["Food pipe", "Windpipe", "Small intestine"],
+      "answer": "Food pipe",
+      "steps": ["Swallowed food travels through the food pipe."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-test-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-test-4",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "A meal has dal and vegetables but little grain. Which addition would supply more starch?",
+      "options": ["Water", "Rice", "Salt"],
+      "answer": "Rice",
+      "steps": ["Rice grains contain starch."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-test-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-digestion-test-5",
+      "version": 1,
+      "topic": "Food, teeth and digestion",
+      "type": "single-choice",
+      "prompt": "Which change happens before a bite reaches the stomach?",
+      "options": [
+        "Chewing and mixing with saliva",
+        "Passing into the small intestine",
+        "Absorption of most nutrients"
+      ],
+      "answer": "Chewing and mixing with saliva",
+      "steps": ["Food is chewed and mixed with saliva in the mouth."],
+      "visual": {
+        "groups": []
+      },
+      "family": "digestion-test-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-test-1",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "Which sequence can turn fleece into a scarf?",
+      "options": [
+        "Weave → shear → clean",
+        "Clean fibre → spin yarn → knit",
+        "Knit → shear → spin"
+      ],
+      "answer": "Clean fibre → spin yarn → knit",
+      "steps": ["Clean fibres are spun before the yarn is knitted."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-test-2",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "A cloth absorbs a drop immediately. Which conclusion follows from this observation alone?",
+      "options": [
+        "It is certainly cotton",
+        "It lets some water soak in",
+        "It will keep all rain out"
+      ],
+      "answer": "It lets some water soak in",
+      "steps": ["Other fibres can absorb water as well."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-test-3",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "How much more water did sample R retain than S in this test?",
+      "options": ["10 g", "6 g", "4 g"],
+      "answer": "4 g",
+      "steps": ["Ten grams minus six grams gives four grams."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-test-3",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-science-clothing-test.svg",
+        "alt": "Water retained (g): R 10, S 6."
+      }
+    },
+    {
+      "id": "c4-science-clothing-test-4",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "Which pair correctly matches a fibre and its source?",
+      "options": [
+        "Cotton and sheep",
+        "Jute and silkworm",
+        "Wool and animal fleece"
+      ],
+      "answer": "Wool and animal fleece",
+      "steps": ["Fleece supplies wool."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-test-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-clothing-test-5",
+      "version": 1,
+      "topic": "Fibres, fabrics and weather",
+      "type": "single-choice",
+      "prompt": "A woven cloth unravels at an edge. What might be pulled out intact?",
+      "options": ["Sheep fleece still on a sheep", "Cotton plants", "Yarn"],
+      "answer": "Yarn",
+      "steps": ["Woven fabric is made from interlaced yarn."],
+      "visual": {
+        "groups": []
+      },
+      "family": "clothing-test-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-test-1",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "Which pair shows opposite changes of state?",
+      "options": [
+        "Melting and cutting",
+        "Filtering and spinning",
+        "Melting and freezing"
+      ],
+      "answer": "Melting and freezing",
+      "steps": ["Melting and freezing reverse each other."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-test-2",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "A cold sealed can develops water on its outside. Where did that water come from?",
+      "options": [
+        "Water vapour in nearby air",
+        "Liquid passing through metal",
+        "Ice from inside crossing the wall"
+      ],
+      "answer": "Water vapour in nearby air",
+      "steps": ["Nearby vapour cooled and condensed."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-test-3",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "Which model shows widely separated particles, as in air?",
+      "options": ["Model B", "Model A", "Both equally"],
+      "answer": "Model A",
+      "steps": ["Gas particles have large spaces between them."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-test-3",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-science-materials-test.svg",
+        "alt": "Model A has widely separated dots. Model B has tightly packed dots in regular rows."
+      }
+    },
+    {
+      "id": "c4-science-materials-test-4",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "Wet clothes dry on a line without boiling. Which process removes much of their water?",
+      "options": ["Freezing", "Evaporation", "Melting"],
+      "answer": "Evaporation",
+      "steps": ["Water can evaporate from a surface below its boiling point."],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-test-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-materials-test-5",
+      "version": 1,
+      "topic": "Matter and mixtures",
+      "type": "single-choice",
+      "prompt": "A potter moves water between differently shaped jars. Which observation identifies it as a liquid?",
+      "options": [
+        "It always keeps a cube shape",
+        "It takes each jar’s shape",
+        "It fills all space above it"
+      ],
+      "answer": "It takes each jar’s shape",
+      "steps": [
+        "A liquid takes the shape of the space it occupies in a container."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "materials-test-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-test-1",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "Which comparison tests surface friction with the fewest other changes?",
+      "options": [
+        "Heavy box on tile and light box on mat",
+        "Different boxes on different slopes",
+        "Same box on smooth tile and rough mat"
+      ],
+      "answer": "Same box on smooth tile and rough mat",
+      "steps": ["Using the same box limits other changes."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-test-2",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "Which change releases stored elastic energy?",
+      "options": [
+        "Counting bands",
+        "Letting a stretched band return to shape",
+        "Painting a band"
+      ],
+      "answer": "Letting a stretched band return to shape",
+      "steps": ["The band’s stored energy can produce motion."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-test-3",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "Which force can act on a falling leaf before it touches the ground?",
+      "options": [
+        "Push from the ground",
+        "Push by a table beneath it",
+        "Gravity"
+      ],
+      "answer": "Gravity",
+      "steps": ["Gravity acts without direct contact."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-test-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-test-4",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "A wheelbarrow starts rolling when pushed. Which change is evidence of a force acting?",
+      "options": [
+        "Change from rest to motion",
+        "Its tray remains metal",
+        "Its colour stays green"
+      ],
+      "answer": "Change from rest to motion",
+      "steps": ["A force can change the state of motion."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-test-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-forces-test-5",
+      "version": 1,
+      "topic": "Forces, work and energy",
+      "type": "single-choice",
+      "prompt": "Which action reduces friction between moving machine parts?",
+      "options": [
+        "Adding suitable lubricant",
+        "Pressing surfaces harder together",
+        "Adding rough grit"
+      ],
+      "answer": "Adding suitable lubricant",
+      "steps": ["Lubricant reduces resistance between moving surfaces."],
+      "visual": {
+        "groups": []
+      },
+      "family": "forces-test-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-test-1",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "Which chain has arrows pointing from food to eater throughout?",
+      "options": [
+        "Grass → mouse → owl",
+        "Owl → mouse → grass",
+        "Mouse → grass → owl"
+      ],
+      "answer": "Grass → mouse → owl",
+      "steps": ["The mouse eats plant food and the owl eats the mouse."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-test-2",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "Why can removing pond plants affect pond animals?",
+      "options": [
+        "Gravity gets weaker",
+        "Food and shelter may decrease",
+        "All water vanishes immediately"
+      ],
+      "answer": "Food and shelter may decrease",
+      "steps": ["Plants support the habitat in several ways."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-test-3",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "A class sorts paper for processing into new paper. Which action is this?",
+      "options": ["Composting food", "Burning paper", "Recycling"],
+      "answer": "Recycling",
+      "steps": ["Processing old material into new products is recycling."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-test-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-test-4",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "Which organism can obtain food by breaking down a dead log?",
+      "options": [
+        "A decomposer fungus",
+        "A hawk catching mice",
+        "A grass plant using sunlight"
+      ],
+      "answer": "A decomposer fungus",
+      "steps": ["Fungi help decompose organic matter."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-test-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-environment-test-5",
+      "version": 1,
+      "topic": "Food chains and caring for habitats",
+      "type": "single-choice",
+      "prompt": "The grass in a field dies back. Which animals in grass → rabbit → fox lose food indirectly first through the rabbits?",
+      "options": ["Rabbits only", "The grass itself", "Foxes"],
+      "answer": "Foxes",
+      "steps": ["Foxes rely on rabbits that eat grass."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environment-test-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-test-1",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "A child says shadows always point towards the lamp. Which observation challenges this?",
+      "options": [
+        "The screen darkens behind an opaque toy",
+        "The lamp gets warm",
+        "A white wall reflects light"
+      ],
+      "answer": "The screen darkens behind an opaque toy",
+      "steps": ["The toy blocks light on the side away from the lamp."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-test-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-test-2",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "Which pair describes Earth’s spin and orbit respectively?",
+      "options": ["Year and day", "Month and hour", "Day and year"],
+      "answer": "Day and year",
+      "steps": ["Rotation gives the day and revolution sets the year."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-test-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-test-3",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "A globe makes two full spins beside a lamp. What could these spins represent?",
+      "options": ["About two days", "Two years", "Two lunar orbits"],
+      "answer": "About two days",
+      "steps": ["Each spin models a day of Earth’s rotation."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-test-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-test-4",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "Which object is a source of its own visible light?",
+      "options": ["A shining star", "The Moon", "A white wall in sunlight"],
+      "answer": "A shining star",
+      "steps": ["Stars emit their own light."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-test-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c4-science-earth-sky-test-5",
+      "version": 1,
+      "topic": "Earth, shadows and the Moon",
+      "type": "single-choice",
+      "prompt": "How does the shape of a shadow form on a screen?",
+      "options": [
+        "The screen makes a copy with ink",
+        "An object blocks part of a light beam",
+        "Air darkens permanently"
+      ],
+      "answer": "An object blocks part of a light beam",
+      "steps": ["The outline marks the region light cannot reach directly."],
+      "visual": {
+        "groups": []
+      },
+      "family": "earth-sky-test-5",
+      "reviewStatus": "draft"
+    }
+  ]
+}

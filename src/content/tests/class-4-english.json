@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "class": 4,
+  "subject": "english",
+  "questions": [
+    {
+      "id": "c4-english-tests-01",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Pick the right spelling. Please wait ___ beside the gate.",
+      "options": ["here", "hair", "hear", "hare"],
+      "answer": "here",
+      "steps": ["Here names a place."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-01",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-02",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Which phrase means that rain fell thick and fast?",
+      "options": [
+        "There was deep laughter.",
+        "There was tall rain.",
+        "There was quick silence.",
+        "There was heavy rain."
+      ],
+      "answer": "There was heavy rain.",
+      "steps": ["Heavy rain describes an intense shower."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-02",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-03",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Replace “Pia and I” in “Pia and I planted beans.”",
+      "options": ["They", "Us", "She", "We"],
+      "answer": "We",
+      "steps": ["We includes the speaker and is a subject pronoun."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-03",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-04",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Which pair shows one and more than one?",
+      "options": [
+        "child and childs",
+        "tooth and tooths",
+        "mouse and mice",
+        "foot and foots"
+      ],
+      "answer": "mouse and mice",
+      "steps": ["Mice is the irregular plural of mouse."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-04",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-05",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which word fits? Last night we ___ warm soup.",
+      "options": ["ate", "eats", "eating", "eat"],
+      "answer": "ate",
+      "steps": ["Last night calls for the past form ate."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-05",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-06",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which sentence describes an action happening now?",
+      "options": [
+        "The band is playing.",
+        "The band played yesterday.",
+        "The band had played earlier.",
+        "The band will play tomorrow."
+      ],
+      "answer": "The band is playing.",
+      "steps": ["Is playing marks an ongoing action."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-06",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-07",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "What does “we're” stand for?",
+      "options": ["we were", "we have", "we are", "we will"],
+      "answer": "we are",
+      "steps": ["The apostrophe replaces the missing a."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-07",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-08",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Which sentence uses because to give a reason?",
+      "options": [
+        "I ran because I was late.",
+        "I ran but stopped.",
+        "I ran beneath the arch.",
+        "I ran and waved."
+      ],
+      "answer": "I ran because I was late.",
+      "steps": ["Being late explains why the speaker ran."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-08",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-09",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "Read the fair board. What starts immediately after Storytime?",
+      "options": ["Storytime", "Painting", "Puppet show", "Music"],
+      "answer": "Puppet show",
+      "steps": ["The puppet show is the next listed activity."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-09",
+      "section": "English Language",
+      "image": {
+        "src": "/images/practice/english-4-fair-board.svg",
+        "alt": "Fair board. Storytime · 09:00. Puppet show · 10:00. Music · 11:00"
+      }
+    },
+    {
+      "id": "c4-english-tests-10",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "“Meet at noon by the pond. If it rains, meet in the hall.” It is raining. Where should you go?",
+      "options": ["The pond", "The roof", "The gate", "The hall"],
+      "answer": "The hall",
+      "steps": ["The condition changes the meeting place."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-10",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-11",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "What is missing from “Come to my puppet show on Friday at three”?",
+      "options": ["The day", "The time", "The activity", "The place"],
+      "answer": "The place",
+      "steps": ["A guest knows when and what, but needs a location."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-11",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-12",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "You have to turn down an invitation politely. Choose your reply.",
+      "options": [
+        "Give it to me.",
+        "Thanks for asking, but I can't come that day.",
+        "Yes, I'll be there.",
+        "What's your name?"
+      ],
+      "answer": "Thanks for asking, but I can't come that day.",
+      "steps": ["The reply thanks the host and clearly declines."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-12",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-13",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Which word describes a child feeling uneasy before a performance?",
+      "options": ["Proud", "Sleepy", "Nervous", "Cheerful"],
+      "answer": "Nervous",
+      "steps": ["Feeling uneasy or worried describes being nervous."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-13",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-14",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Which word belongs with blanket and bedsheet?",
+      "options": ["Pillow", "Chalk", "Trowel", "Saucer"],
+      "answer": "Pillow",
+      "steps": ["A pillow is also used on a bed."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-14",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-15",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Fill in the pronoun. “Mala and Tej want to play. Give ___ a ball.”",
+      "options": ["theirs", "them", "they", "their"],
+      "answer": "them",
+      "steps": ["Give takes the object form them."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-15",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-16",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Choose the plural of cherry.",
+      "options": ["Cherries", "Cherrys", "Cherryes", "Cherris"],
+      "answer": "Cherries",
+      "steps": ["Change the y after a consonant to ies."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-16",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-17",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which sentence describes a habit?",
+      "options": [
+        "I watered them once yesterday.",
+        "I water the pots every evening.",
+        "I am watering them this moment.",
+        "I will water them once tomorrow."
+      ],
+      "answer": "I water the pots every evening.",
+      "steps": ["Every evening shows a repeated action."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-17",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-18",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which word describes the scarf in “The soft scarf dried quickly”?",
+      "options": ["soft", "quickly", "the", "dried"],
+      "answer": "soft",
+      "steps": ["Soft describes the noun scarf."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-18",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-19",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Which line makes a command?",
+      "options": [
+        "The string is long.",
+        "What a shiny string!",
+        "Who owns the string?",
+        "Hold the string tightly."
+      ],
+      "answer": "Hold the string tightly.",
+      "steps": ["Hold tells the listener what to do."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-19",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-20",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Change “they will” to a contraction.",
+      "options": ["They'll", "They've", "They're", "They'd"],
+      "answer": "They'll",
+      "steps": [
+        "The apostrophe replaces the wi in will and the space is removed."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-20",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-21",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "“Return all library books by Thursday.” What is the latest day allowed?",
+      "options": ["Saturday", "Thursday", "Sunday", "Friday"],
+      "answer": "Thursday",
+      "steps": ["By Thursday includes Thursday as the deadline."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-21",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-22",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "A notice says “For swimmers only.” Which visitor meets that rule?",
+      "options": [
+        "A child who can swim",
+        "A child who can only skate",
+        "A visitor who cannot swim",
+        "Someone who only cycles"
+      ],
+      "answer": "A child who can swim",
+      "steps": ["The notice limits entry to swimmers."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-22",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-23",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "Which question asks for a person's introduction?",
+      "options": [
+        "Which bus comes next?",
+        "Could you tell us your name?",
+        "How heavy is it?",
+        "What time is it?"
+      ],
+      "answer": "Could you tell us your name?",
+      "steps": ["A name identifies a new person."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-23",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-24",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "Which line greets someone in the evening?",
+      "options": [
+        "Please bring a map.",
+        "Good evening, Mrs Sen.",
+        "See you next year.",
+        "How much is it?"
+      ],
+      "answer": "Good evening, Mrs Sen.",
+      "steps": ["Good evening is a greeting."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-24",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-25",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which word shows past time in “The crowd grew quiet”?",
+      "options": ["the", "quiet", "grew", "crowd"],
+      "answer": "grew",
+      "steps": ["Grew is the past of grow."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-25",
+      "section": "English Language"
+    },
+    {
+      "id": "c4-english-tests-26",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Choose the two correct words. “Put the ___ of socks over ___.”",
+      "options": ["pear, their", "pair, they're", "pear, there", "pair, there"],
+      "answer": "pair, there",
+      "steps": ["Pair means two matching items and there names a place."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-26",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-27",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Which revision avoids repeating “the puppies” and keeps the meaning? “The puppies slept until the puppies heard a bell.”",
+      "options": [
+        "The puppies slept until she heard a bell.",
+        "The puppies slept until it heard a bell.",
+        "The puppies slept until we heard a bell.",
+        "The puppies slept until they heard a bell."
+      ],
+      "answer": "The puppies slept until they heard a bell.",
+      "steps": ["They refers to the plural puppies as the hearers."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-27",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-28",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Find the word that must change. “The child carry a heavy pot every day.”",
+      "options": ["child", "pot", "carry", "heavy"],
+      "answer": "carry",
+      "steps": ["One child carries a pot, so carry must change to carries."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-28",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-29",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Which sentence shows both correct order and a question mark?",
+      "options": [
+        "Where did the basket fall.",
+        "Where the did fall basket?",
+        "Did where fall the basket?",
+        "Where did the basket fall?"
+      ],
+      "answer": "Where did the basket fall?",
+      "steps": [
+        "Where begins the question, followed by did, subject, base verb and question mark."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-29",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-30",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "“All stalls close at six except fruit, which closes at seven.” At 6:30 what can Mira buy at these stalls?",
+      "options": ["A pear", "A pen", "A toy", "A scarf"],
+      "answer": "A pear",
+      "steps": ["Only the fruit stall is still open."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-30",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-31",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "At a show you block a shorter visitor's view. Which reply both recognises the problem and helps?",
+      "options": [
+        "Sorry, I'll move so you can see.",
+        "Thanks for coming yesterday.",
+        "Sorry, the show is long.",
+        "It is my birthday."
+      ],
+      "answer": "Sorry, I'll move so you can see.",
+      "steps": ["The speaker apologises and offers to move."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-31",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-32",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "“I was cross until we solved it; then I smiled.” Which pair describes the change?",
+      "options": [
+        "Pleased to angry",
+        "Angry to pleased",
+        "Calm to worried",
+        "Sleepy to scared"
+      ],
+      "answer": "Angry to pleased",
+      "steps": ["Cross can mean angry and a smile suggests pleasure."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-32",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-33",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Which revision joins the ideas without changing the order of events? “I packed my bag. Then I left.”",
+      "options": [
+        "Before I packed my bag, I left.",
+        "I left instead of packing.",
+        "After I packed my bag, I left.",
+        "I packed because I had already left."
+      ],
+      "answer": "After I packed my bag, I left.",
+      "steps": ["After keeps packing before leaving."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-33",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-34",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "Pupils were told “Bring scissors or glue, but everyone needs paper.” Which bag satisfies both instructions?",
+      "options": [
+        "Scissors and glue only",
+        "Glue only",
+        "Glue and paper",
+        "Scissors only"
+      ],
+      "answer": "Glue and paper",
+      "steps": [
+        "Paper is required along with at least one of the other items."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-34",
+      "section": "Achievers"
+    },
+    {
+      "id": "c4-english-tests-35",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "Which invitation gives both a place and a time while asking the guest to reply?",
+      "options": [
+        "Join us at the pond at five. Can you come?",
+        "Join us some day.",
+        "We met at the pond yesterday.",
+        "Can you help me find my watch?"
+      ],
+      "answer": "Join us at the pond at five. Can you come?",
+      "steps": ["It names the pond, says five and requests a reply."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-tests-35",
+      "section": "Achievers"
+    }
+  ]
+}

@@ -113,7 +113,7 @@ export default async function DashboardPage() {
           selectedClass={selectedClass}
           databaseUnavailable={databaseUnavailable}
         />
-        <LearningOverview />
+        <LearningOverview selectedClass={selectedClass} />
       </main>
     </div>
   );

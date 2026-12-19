@@ -1,0 +1,665 @@
+{
+  "schemaVersion": 1,
+  "class": 4,
+  "subject": "maths",
+  "questions": [
+    {
+      "id": "c4-maths-digits-test-1",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Which numeral means forty thousand and nineteen?",
+      "options": ["41900", "40019", "40190", "40091"],
+      "answer": "40019",
+      "steps": ["Four ten-thousands and nineteen ones make 40,019."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-test-1"
+    },
+    {
+      "id": "c4-maths-digits-test-2",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Which arrangement makes the largest five-digit number using 2, 0, 4, 6 and 1 once each?",
+      "options": ["64210", "64120", "62410", "64201"],
+      "answer": "64210",
+      "steps": ["Put the digits in descending order."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-test-2"
+    },
+    {
+      "id": "c4-maths-digits-test-3",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Which pair rounds to the same thousand?",
+      "options": [
+        "17400 and 17600",
+        "18490 and 18520",
+        "19001 and 19999",
+        "18220 and 18490"
+      ],
+      "answer": "18220 and 18490",
+      "steps": [
+        "Both numbers in the first pair lie between 17,500 and 18,499."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-test-3"
+    },
+    {
+      "id": "c4-maths-digits-test-4",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "A display jumps from 29,998 to 30,003. How many single steps did it take?",
+      "options": ["5", "6", "4", "3"],
+      "answer": "5",
+      "steps": ["Two steps reach 30,000 and three more reach 30,003."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-test-4"
+    },
+    {
+      "id": "c4-maths-digits-test-5",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "A number has 6 thousands, 4 tens, 3 ones and 2 ten-thousands. Which place holds zero?",
+      "options": ["Hundreds", "Tens", "Thousands", "Ones"],
+      "answer": "Hundreds",
+      "steps": ["Writing 26,043 shows the empty hundreds place."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-test-5"
+    },
+    {
+      "id": "c4-maths-operations-test-1",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Four buses each seat 36. How many children must wait if 151 arrive?",
+      "options": ["7", "15", "6", "11"],
+      "answer": "7",
+      "steps": ["Four buses seat 144 children, leaving seven."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-test-1"
+    },
+    {
+      "id": "c4-maths-operations-test-2",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "A number divided by 7 leaves quotient 15 and remainder 4. Find it.",
+      "options": ["101", "109", "112", "105"],
+      "answer": "109",
+      "steps": ["Multiply 7 by 15 and add the remainder of four."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-test-2"
+    },
+    {
+      "id": "c4-maths-operations-test-3",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Which calculation undoes multiplying a number by 24?",
+      "options": [
+        "Divide by 6 then by 4",
+        "Divide by 20 then by 4",
+        "Divide by 6 then add 4",
+        "Divide by 12 then add 2"
+      ],
+      "answer": "Divide by 6 then by 4",
+      "steps": ["Successive division by 6 and 4 divides by their product, 24."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-test-3"
+    },
+    {
+      "id": "c4-maths-operations-test-4",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Two equal crates and a bag of 9 apples contain 75 apples. How many apples are in one crate?",
+      "options": ["33", "66", "42", "38"],
+      "answer": "33",
+      "steps": ["Subtract the nine loose apples and halve 66."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-test-4"
+    },
+    {
+      "id": "c4-maths-operations-test-5",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Which expression gives the cost of six ₹18 pens after one ₹20 discount?",
+      "options": ["6 + 18 − 20", "6 × 20 − 18", "6 × 18 − 20", "6 × (18 − 20)"],
+      "answer": "6 × 18 − 20",
+      "steps": [
+        "Find the bill for all six pens before taking off the single discount."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-test-5"
+    },
+    {
+      "id": "c4-maths-fractions-test-1",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "What fraction of the strip would remain unshaded if one more cell were shaded?",
+      "options": ["2/8", "3/8", "1/8", "6/8"],
+      "answer": "1/8",
+      "steps": [
+        "Subtract the shaded cells and one more from eight. Keep the denominator eight."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-maths-fractions-test.svg",
+        "alt": "A strip of eight equal cells with the first 6 shaded."
+      },
+      "family": "c4-maths-fractions-test-1"
+    },
+    {
+      "id": "c4-maths-fractions-test-2",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Which is closest to one whole?",
+      "options": ["7/8", "5/8", "3/4", "1/2"],
+      "answer": "7/8",
+      "steps": [
+        "Express the choices in eighths. Seven eighths lacks only one eighth."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-test-2"
+    },
+    {
+      "id": "c4-maths-fractions-test-3",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "A child colours one third of 18 flags blue. Of the rest, half are red. How many flags are neither colour?",
+      "options": ["6", "9", "3", "12"],
+      "answer": "6",
+      "steps": [
+        "Six are blue. Half of the remaining twelve are red, leaving six."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-test-3"
+    },
+    {
+      "id": "c4-maths-fractions-test-4",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Which fraction describes the same share as six of ten equal tiles?",
+      "options": ["3/5", "3/10", "2/5", "6/5"],
+      "answer": "3/5",
+      "steps": ["Divide the top and bottom by two."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-test-4"
+    },
+    {
+      "id": "c4-maths-fractions-test-5",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Four friends each need a quarter of a litre of juice. One friend stays home. How many quarters will be served?",
+      "options": ["2", "4", "3", "1"],
+      "answer": "3",
+      "steps": ["Three friends each take one quarter."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-test-5"
+    },
+    {
+      "id": "c4-maths-measures-test-1",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A balance is level with 2 kg on one side and 750 g plus a parcel on the other. What is the parcel’s mass?",
+      "options": ["1750 g", "2750 g", "2250 g", "1250 g"],
+      "answer": "1250 g",
+      "steps": ["Take 750 g away from 2,000 g."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-test-1"
+    },
+    {
+      "id": "c4-maths-measures-test-2",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "Which item would most sensibly be measured in millilitres?",
+      "options": [
+        "Liquid in a spoon",
+        "Mass of a bag",
+        "Distance to school",
+        "Length of a desk"
+      ],
+      "answer": "Liquid in a spoon",
+      "steps": ["Millilitres describe small volumes of liquid."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-test-2"
+    },
+    {
+      "id": "c4-maths-measures-test-3",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A rope must reach 3 m 10 cm. A child has 275 cm. How much is missing?",
+      "options": ["65 cm", "35 cm", "25 cm", "45 cm"],
+      "answer": "35 cm",
+      "steps": ["The target is 310 cm. Subtract 275."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-test-3"
+    },
+    {
+      "id": "c4-maths-measures-test-4",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "How many 200 mL servings can be poured from 1 L with 200 mL kept aside?",
+      "options": ["3", "5", "6", "4"],
+      "answer": "4",
+      "steps": ["Use 800 of the 1,000 millilitres. Divide by 200."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-test-4"
+    },
+    {
+      "id": "c4-maths-measures-test-5",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "Four packets have masses 450 g, 500 g, 525 g and 550 g. Which pair totals exactly 1 kg?",
+      "options": [
+        "450 g and 550 g",
+        "450 g and 500 g",
+        "500 g and 525 g",
+        "525 g and 550 g"
+      ],
+      "answer": "450 g and 550 g",
+      "steps": ["A kilogram is one thousand grams."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-test-5"
+    },
+    {
+      "id": "c4-maths-time-money-test-1",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A clock loses five minutes. It shows 2:55 when a game ends. What is the correct time?",
+      "options": ["3:00", "2:50", "3:05", "2:55"],
+      "answer": "3:00",
+      "steps": ["The slow clock is five minutes behind."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-test-1"
+    },
+    {
+      "id": "c4-maths-time-money-test-2",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A museum opens at 09:30 and closes at 16:00. How long is it open?",
+      "options": ["6 h", "7 h 30 min", "7 h", "6 h 30 min"],
+      "answer": "6 h 30 min",
+      "steps": ["From 09:30 to 15:30 is six hours. Add thirty minutes."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-test-2"
+    },
+    {
+      "id": "c4-maths-time-money-test-3",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "Which pair of coins gives exactly ₹15?",
+      "options": ["₹10 and ₹10", "₹5 and ₹5", "₹10 and ₹2", "₹10 and ₹5"],
+      "answer": "₹10 and ₹5",
+      "steps": ["Ten rupees plus five rupees makes fifteen."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-test-3"
+    },
+    {
+      "id": "c4-maths-time-money-test-4",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A notebook costs ₹34 and a ruler costs ₹16 less. How much do both cost?",
+      "options": ["₹50", "₹68", "₹18", "₹52"],
+      "answer": "₹52",
+      "steps": ["The ruler costs ₹18, so together they cost ₹52."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-test-4"
+    },
+    {
+      "id": "c4-maths-time-money-test-5",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A train due at 11:55 is 18 minutes late. When does it arrive?",
+      "options": ["12:13", "12:03", "12:23", "11:37"],
+      "answer": "12:13",
+      "steps": ["Five minutes reach noon. Thirteen minutes remain."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-test-5"
+    },
+    {
+      "id": "c4-maths-geometry-test-1",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "What shape is the flat face of a cylinder?",
+      "options": ["Pentagon", "Triangle", "Circle", "Square"],
+      "answer": "Circle",
+      "steps": ["A cylinder has circular ends."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-test-1"
+    },
+    {
+      "id": "c4-maths-geometry-test-2",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "Which capital letter as drawn here has a vertical line of symmetry?",
+      "options": ["R", "A", "L", "F"],
+      "answer": "A",
+      "steps": [
+        "The left and right halves of the printed A mirror one another."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-test-2"
+    },
+    {
+      "id": "c4-maths-geometry-test-3",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "Facing east, Ria turns clockwise through a right angle. Where does she face?",
+      "options": ["East", "South", "West", "North"],
+      "answer": "South",
+      "steps": ["One quarter turn clockwise from east points south."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-test-3"
+    },
+    {
+      "id": "c4-maths-geometry-test-4",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "Which playground path contains an obtuse corner?",
+      "options": ["A 120° turn", "A 180° turn", "A 90° turn", "A 30° turn"],
+      "answer": "A 120° turn",
+      "steps": ["An obtuse angle lies between 90° and 180°."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-test-4"
+    },
+    {
+      "id": "c4-maths-geometry-test-5",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "A cube is painted and then set on a table on one face. How many faces do not touch the table?",
+      "options": ["4", "3", "6", "5"],
+      "answer": "5",
+      "steps": ["Only one of the six faces touches the table."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-test-5"
+    },
+    {
+      "id": "c4-maths-boundary-test-1",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A gate occupies two metres of the boundary shown. How many metres of fencing cover the rest?",
+      "options": ["50", "48", "114", "46"],
+      "answer": "48",
+      "steps": [
+        "Double the sum of the side lengths, then subtract the two-metre gate."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-maths-boundary-test.svg",
+        "alt": "Rectangular plot labelled 19 metres by 6 metres. Diagram not to scale."
+      },
+      "family": "c4-maths-boundary-test-1"
+    },
+    {
+      "id": "c4-maths-boundary-test-2",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A triangle has sides 7 cm, 9 cm and 10 cm. What distance does an ant travel in two full laps?",
+      "options": ["42 cm", "54 cm", "26 cm", "52 cm"],
+      "answer": "52 cm",
+      "steps": ["One lap measures 26 cm. Double it for two laps."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-test-2"
+    },
+    {
+      "id": "c4-maths-boundary-test-3",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "One side of a square garden is 6 m. A 2 m gate needs no fencing. How much fencing is needed?",
+      "options": ["16 m", "20 m", "22 m", "24 m"],
+      "answer": "22 m",
+      "steps": ["Subtract the gate width from the 24 m boundary."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-test-3"
+    },
+    {
+      "id": "c4-maths-boundary-test-4",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "Two squares of side 3 cm share one full edge. What is the perimeter of the resulting rectangle?",
+      "options": ["21 cm", "24 cm", "12 cm", "18 cm"],
+      "answer": "18 cm",
+      "steps": ["The new rectangle is 6 cm by 3 cm. Double their sum."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-test-4"
+    },
+    {
+      "id": "c4-maths-boundary-test-5",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "Which rectangle can be made with 20 cm of wire?",
+      "options": [
+        "8 cm by 4 cm",
+        "6 cm by 5 cm",
+        "7 cm by 3 cm",
+        "9 cm by 2 cm"
+      ],
+      "answer": "7 cm by 3 cm",
+      "steps": ["The length and width must add to 10 cm."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-test-5"
+    },
+    {
+      "id": "c4-maths-data-test-1",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "Gold earns another four points. Which team is now in second place?",
+      "options": ["Gold", "All teams tie", "Red", "Blue"],
+      "answer": "Gold",
+      "steps": [
+        "Gold started two behind Red and five behind Blue. Four more moves Gold just ahead of Red."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-maths-data-test.svg",
+        "alt": "Team points: Red 16, Blue 19, Gold 14."
+      },
+      "family": "c4-maths-data-test-1"
+    },
+    {
+      "id": "c4-maths-data-test-2",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "A chart uses a full leaf for 8 votes and half a leaf for 4. Two full leaves and a half leaf mean how many votes?",
+      "options": ["20", "16", "24", "12"],
+      "answer": "20",
+      "steps": ["Add 8, 8 and 4."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-test-2"
+    },
+    {
+      "id": "c4-maths-data-test-3",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "A library records 27 loans on Monday and 35 on Tuesday. What must Wednesday record to reach 90?",
+      "options": ["38", "18", "25", "28"],
+      "answer": "28",
+      "steps": ["The first two days total 62, leaving 28."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-test-3"
+    },
+    {
+      "id": "c4-maths-data-test-4",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "Six children choose art, eight choose music and six choose dance. Which statement is true?",
+      "options": [
+        "Music has twice as many as art",
+        "Art and dance tie",
+        "Dance has the fewest alone",
+        "Art leads music"
+      ],
+      "answer": "Art and dance tie",
+      "steps": ["The art and dance counts are equal."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-test-4"
+    },
+    {
+      "id": "c4-maths-data-test-5",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "A row of three symbols represents 15 visitors. How many visitors do five whole symbols represent?",
+      "options": ["25", "20", "18", "30"],
+      "answer": "25",
+      "steps": ["One symbol means five visitors. Five symbols mean 25."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-test-5"
+    }
+  ]
+}

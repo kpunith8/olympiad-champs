@@ -74,7 +74,7 @@ test("each practice topic has one lesson and each lesson has five answerable que
 
   expect(Object.keys(quizBank).sort()).toEqual([...ids].sort());
 
-  for (const classNumber of [1, 2, 3]) {
+  for (const classNumber of [1, 2, 3, 4, 5]) {
     for (const subject of ["maths", "science", "english"]) {
       const bank = JSON.parse(
         await readFile(
@@ -121,4 +121,56 @@ test("multiline curiosity facts remain together", () => {
 
   expect(fact).toBe("First line\nsecond line");
   expect(lessonBody).toContain("## Try it");
+});
+
+test("upper-primary sample papers use separate, answerable questions and local illustrations", async () => {
+  const ids = new Set<string>();
+
+  for (const grade of [4, 5]) {
+    for (const subject of ["maths", "science", "english"]) {
+      const filename = `class-${grade}-${subject}.json`;
+      const [practice, paper] = await Promise.all(
+        ["practice", "tests"].map(async (folder) =>
+          JSON.parse(await readFile(path.join(root, folder, filename), "utf8")),
+        ),
+      );
+      const prompts = new Set<string>();
+
+      for (const bank of [practice, paper]) {
+        expect(bank.class).toBe(grade);
+        expect(bank.subject).toBe(subject);
+        expect(bank.questions.length).toBeGreaterThan(0);
+        expect(bank.questions.some((q: { image?: unknown }) => q.image)).toBe(
+          true,
+        );
+
+        for (const question of bank.questions) {
+          expect(ids.has(question.id), question.id).toBe(false);
+          ids.add(question.id);
+          const prompt = normalizeQuestion(question.prompt);
+
+          expect(prompts.has(prompt), question.id).toBe(false);
+          prompts.add(prompt);
+          expect(new Set(question.options).size).toBe(question.options.length);
+          expect(
+            question.options.filter((opt: string) => opt === question.answer),
+          ).toHaveLength(1);
+          expect(question.steps.length).toBeGreaterThan(0);
+
+          if (question.image) {
+            expect(question.image.alt.trim()).toBeTruthy();
+            expect(question.image.src).toMatch(
+              /^\/images\/practice\/[\w-]+\.svg$/,
+            );
+            expect(
+              await readFile(
+                path.join(process.cwd(), "public", question.image.src),
+                "utf8",
+              ),
+            ).toContain("<svg");
+          }
+        }
+      }
+    }
+  }
 });

@@ -270,3 +270,27 @@ test("students can open new class-specific lessons and start their quizzes", asy
     await expect(page.getByText("Question 1 of 5")).toBeVisible();
   }
 });
+
+test("upper-primary learners can open a sample paper, lesson and practice session", async ({
+  page,
+}) => {
+  for (const [grade, subject] of [
+    [4, "maths"],
+    [5, "science"],
+  ] as const) {
+    await page.goto(`/learn?class=${grade}&subject=${subject}`);
+    await page.getByRole("link", { name: "Open sample paper" }).click();
+    await expect(
+      page.getByRole("heading", { name: /sample paper/i }),
+    ).toBeVisible();
+    await expect(page.locator(".paper-questions > li").first()).toBeVisible();
+    await expect(page.locator(".paper-questions img").first()).toBeAttached();
+    await page.getByRole("link", { name: /All topics/ }).click();
+    await page.locator(".learn-topic-card").first().click();
+    await page.getByRole("button", { name: /Take a quiz/i }).click();
+    await expect(page.getByText("Question 1 of 5")).toBeVisible();
+    await page.goto(`/practice/${grade}?subject=${subject}`);
+    await page.getByRole("button", { name: "Start practice" }).click();
+    await expect(page.getByRole("radio").first()).toBeVisible();
+  }
+});

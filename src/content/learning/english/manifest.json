@@ -394,5 +394,113 @@
     "emoji": "👂",
     "practiceTopics": [],
     "lesson": "c3-english-homophones.md"
+  },
+  {
+    "id": "c4-english-words",
+    "classNumber": 4,
+    "subject": "english",
+    "title": "Word partners and sound-alikes",
+    "practiceTopics": ["Word partners and sound-alikes"],
+    "lesson": "c4-english-words.md",
+    "emoji": "🧩"
+  },
+  {
+    "id": "c4-english-nouns",
+    "classNumber": 4,
+    "subject": "english",
+    "title": "Nouns, pronouns and articles",
+    "practiceTopics": ["Nouns, pronouns and articles"],
+    "lesson": "c4-english-nouns.md",
+    "emoji": "🐘"
+  },
+  {
+    "id": "c4-english-verbs",
+    "classNumber": 4,
+    "subject": "english",
+    "title": "Verbs, describing words and time",
+    "practiceTopics": ["Verbs, describing words and time"],
+    "lesson": "c4-english-verbs.md",
+    "emoji": "⏱️"
+  },
+  {
+    "id": "c4-english-sentences",
+    "classNumber": 4,
+    "subject": "english",
+    "title": "Build, join and punctuate sentences",
+    "practiceTopics": ["Build, join and punctuate sentences"],
+    "lesson": "c4-english-sentences.md",
+    "emoji": "✍️"
+  },
+  {
+    "id": "c4-english-reading",
+    "classNumber": 4,
+    "subject": "english",
+    "title": "Read a notice, picture or story",
+    "practiceTopics": ["Read a notice, picture or story"],
+    "lesson": "c4-english-reading.md",
+    "emoji": "🗓️"
+  },
+  {
+    "id": "c4-english-dialogue",
+    "classNumber": 4,
+    "subject": "english",
+    "title": "Invitations, introductions and requests",
+    "practiceTopics": ["Invitations, introductions and requests"],
+    "lesson": "c4-english-dialogue.md",
+    "emoji": "💬"
+  },
+  {
+    "id": "c5-english-vocabulary",
+    "classNumber": 5,
+    "subject": "english",
+    "title": "Idioms, phrasal verbs and precise vocabulary",
+    "practiceTopics": ["Idioms, phrasal verbs and precise vocabulary"],
+    "lesson": "c5-english-vocabulary.md",
+    "emoji": "🧳"
+  },
+  {
+    "id": "c5-english-grammar",
+    "classNumber": 5,
+    "subject": "english",
+    "title": "Word classes, agreement and reference",
+    "practiceTopics": ["Word classes, agreement and reference"],
+    "lesson": "c5-english-grammar.md",
+    "emoji": "🔎"
+  },
+  {
+    "id": "c5-english-voices",
+    "classNumber": 5,
+    "subject": "english",
+    "title": "Tenses, active and passive voice",
+    "practiceTopics": ["Tenses, active and passive voice"],
+    "lesson": "c5-english-voices.md",
+    "emoji": "🎭"
+  },
+  {
+    "id": "c5-english-speech",
+    "classNumber": 5,
+    "subject": "english",
+    "title": "Reported speech and sentence editing",
+    "practiceTopics": ["Reported speech and sentence editing"],
+    "lesson": "c5-english-speech.md",
+    "emoji": "🗣️"
+  },
+  {
+    "id": "c5-english-reading",
+    "classNumber": 5,
+    "subject": "english",
+    "title": "Headlines, timetables and evidence",
+    "practiceTopics": ["Headlines, timetables and evidence"],
+    "lesson": "c5-english-reading.md",
+    "emoji": "📰"
+  },
+  {
+    "id": "c5-english-messages",
+    "classNumber": 5,
+    "subject": "english",
+    "title": "Formal messages and everyday expressions",
+    "practiceTopics": ["Formal messages and everyday expressions"],
+    "lesson": "c5-english-messages.md",
+    "emoji": "✉️"
   }
 ]

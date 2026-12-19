@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "class": 5,
+  "subject": "science",
+  "questions": [
+    {
+      "id": "c5-science-plant-reproduction-practice-1",
+      "version": 1,
+      "topic": "How new plants grow",
+      "type": "single-choice",
+      "prompt": "Which flower part can grow into a fruit?",
+      "options": ["Stigma", "Filament", "Ovary"],
+      "answer": "Ovary",
+      "steps": ["The ovary can develop around the seeds."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-reproduction-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-plant-reproduction-practice-2",
+      "version": 1,
+      "topic": "How new plants grow",
+      "type": "single-choice",
+      "prompt": "Two damp seed groups get air. Only one is kept warm. What is being tested?",
+      "options": ["Amount of light alone", "Temperature", "Seed colour"],
+      "answer": "Temperature",
+      "steps": ["Warmth is the deliberately changed condition."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-reproduction-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-plant-reproduction-practice-3",
+      "version": 1,
+      "topic": "How new plants grow",
+      "type": "single-choice",
+      "prompt": "Pollen sticks to a bee visiting a flower. Which later action could pollinate another flower of the same species?",
+      "options": [
+        "Drinking from a puddle",
+        "Landing only on soil",
+        "Touching its stigma"
+      ],
+      "answer": "Touching its stigma",
+      "steps": ["Pollen must reach a suitable stigma."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-reproduction-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-plant-reproduction-practice-4",
+      "version": 1,
+      "topic": "How new plants grow",
+      "type": "single-choice",
+      "prompt": "An unopened pod splits and flings seeds. Which dispersal mechanism fits?",
+      "options": ["Bursting fruit", "Flowing water", "Animal fur"],
+      "answer": "Bursting fruit",
+      "steps": ["Splitting can scatter seeds away from the parent."],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-reproduction-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-plant-reproduction-practice-5",
+      "version": 1,
+      "topic": "How new plants grow",
+      "type": "single-choice",
+      "prompt": "The graph shows seeds sprouted out of ten in each group. Which group had the greatest fraction sprout?",
+      "options": ["Group B", "Group A", "They had equal fractions"],
+      "answer": "Group B",
+      "steps": [
+        "With equal starting totals, the larger count gives the larger fraction."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "plant-reproduction-practice-5",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c5-science-plant-reproduction-practice.svg",
+        "alt": "Sprouts out of ten: Group A 4, Group B 8."
+      }
+    },
+    {
+      "id": "c5-science-animal-survival-practice-1",
+      "version": 1,
+      "topic": "Food webs and animal survival",
+      "type": "single-choice",
+      "prompt": "Which animal can take dissolved oxygen directly from passing water?",
+      "options": ["Sparrow", "Dolphin", "Carp"],
+      "answer": "Carp",
+      "steps": ["Carp are fish with gills."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-survival-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-animal-survival-practice-2",
+      "version": 1,
+      "topic": "Food webs and animal survival",
+      "type": "single-choice",
+      "prompt": "A bird’s preferred food disappears each winter. Which behaviour could take it to a richer feeding area?",
+      "options": ["Camouflage", "Migration", "Shedding feathers only"],
+      "answer": "Migration",
+      "steps": ["Seasonal travel can lead to another food supply."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-survival-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-animal-survival-practice-3",
+      "version": 1,
+      "topic": "Food webs and animal survival",
+      "type": "single-choice",
+      "prompt": "Which feature helps keep a polar animal warm?",
+      "options": [
+        "Large bare ears for heat loss",
+        "A thick insulating layer of fat",
+        "Thin scales alone"
+      ],
+      "answer": "A thick insulating layer of fat",
+      "steps": ["Insulation slows loss of body heat."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-survival-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-animal-survival-practice-4",
+      "version": 1,
+      "topic": "Food webs and animal survival",
+      "type": "single-choice",
+      "prompt": "Which feature most directly helps a bird of prey hold its catch?",
+      "options": ["Webbed toes", "Soft down feathers", "Curved talons"],
+      "answer": "Curved talons",
+      "steps": ["Strong curved talons grip prey."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-survival-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-animal-survival-practice-5",
+      "version": 1,
+      "topic": "Food webs and animal survival",
+      "type": "single-choice",
+      "prompt": "Which observation shows that two species compete for food?",
+      "options": [
+        "Both feed on the same limited crop of seeds",
+        "One lives on land and one in the deep sea",
+        "Only one needs food"
+      ],
+      "answer": "Both feed on the same limited crop of seeds",
+      "steps": ["Both use a resource that may run short."],
+      "visual": {
+        "groups": []
+      },
+      "family": "animal-survival-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-body-health-practice-1",
+      "version": 1,
+      "topic": "Body systems working together",
+      "type": "single-choice",
+      "prompt": "Which system carries a signal to move a hand?",
+      "options": [
+        "Nervous system",
+        "Digestive system",
+        "Skeletal system alone"
+      ],
+      "answer": "Nervous system",
+      "steps": [
+        "Nerves carry signals between the body and central nervous system."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "body-health-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-body-health-practice-2",
+      "version": 1,
+      "topic": "Body systems working together",
+      "type": "single-choice",
+      "prompt": "Which sequence traces oxygen on its way to a moving muscle?",
+      "options": [
+        "Muscle → bone → stomach",
+        "Heart → food pipe → lung",
+        "Lung air sacs → blood → muscle"
+      ],
+      "answer": "Lung air sacs → blood → muscle",
+      "steps": [
+        "Blood receives oxygen at the air sacs and delivers it to tissues."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "body-health-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-body-health-practice-3",
+      "version": 1,
+      "topic": "Body systems working together",
+      "type": "single-choice",
+      "prompt": "Why do the ribs surround the chest?",
+      "options": [
+        "They help protect the heart and lungs",
+        "They absorb all oxygen",
+        "They digest fats"
+      ],
+      "answer": "They help protect the heart and lungs",
+      "steps": ["The rib cage shields organs in the chest."],
+      "visual": {
+        "groups": []
+      },
+      "family": "body-health-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-body-health-practice-4",
+      "version": 1,
+      "topic": "Body systems working together",
+      "type": "single-choice",
+      "prompt": "Which substance in a varied diet helps build strong bones?",
+      "options": ["Table sugar", "Calcium", "Starch only"],
+      "answer": "Calcium",
+      "steps": ["Calcium is a mineral used in bones."],
+      "visual": {
+        "groups": []
+      },
+      "family": "body-health-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-body-health-practice-5",
+      "version": 1,
+      "topic": "Body systems working together",
+      "type": "single-choice",
+      "prompt": "At which labelled time was the pulse fastest in this record?",
+      "options": ["At rest", "Both times equally fast", "After skipping"],
+      "answer": "After skipping",
+      "steps": ["The record shows more beats in the same time after exercise."],
+      "visual": {
+        "groups": []
+      },
+      "family": "body-health-practice-5",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c5-science-body-health-practice.svg",
+        "alt": "Pulse (beats per minute): At rest 72, After skipping 96."
+      }
+    },
+    {
+      "id": "c5-science-resources-practice-1",
+      "version": 1,
+      "topic": "Rocks, soil and natural resources",
+      "type": "single-choice",
+      "prompt": "Which resource forms over millions of years from buried organic material?",
+      "options": ["Sunlight", "Fresh wind", "Petroleum"],
+      "answer": "Petroleum",
+      "steps": ["Petroleum forms very slowly under geological conditions."],
+      "visual": {
+        "groups": []
+      },
+      "family": "resources-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-resources-practice-2",
+      "version": 1,
+      "topic": "Rocks, soil and natural resources",
+      "type": "single-choice",
+      "prompt": "A root needs both air and water. Which soil feature helps provide them?",
+      "options": [
+        "Only smooth unbroken rock",
+        "A solid sheet of plastic",
+        "Spaces between particles"
+      ],
+      "answer": "Spaces between particles",
+      "steps": ["Soil pores can contain air or water."],
+      "visual": {
+        "groups": []
+      },
+      "family": "resources-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-resources-practice-3",
+      "version": 1,
+      "topic": "Rocks, soil and natural resources",
+      "type": "single-choice",
+      "prompt": "A river slows down and sand settles. What is this process?",
+      "options": ["Deposition", "Germination", "Evaporation"],
+      "answer": "Deposition",
+      "steps": ["Sediment is deposited when moving water drops it."],
+      "visual": {
+        "groups": []
+      },
+      "family": "resources-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-resources-practice-4",
+      "version": 1,
+      "topic": "Rocks, soil and natural resources",
+      "type": "single-choice",
+      "prompt": "Which result in the chart shows the slower-draining sample over the same time?",
+      "options": ["Soil B", "Soil A", "Both equal"],
+      "answer": "Soil B",
+      "steps": [
+        "Less collected water means less drainage during the timed trial."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "resources-practice-4",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c5-science-resources-practice.svg",
+        "alt": "Water drained (mL): Soil A 50, Soil B 20."
+      }
+    },
+    {
+      "id": "c5-science-resources-practice-5",
+      "version": 1,
+      "topic": "Rocks, soil and natural resources",
+      "type": "single-choice",
+      "prompt": "Which practice makes better use of limited fresh water?",
+      "options": [
+        "Repair a leaking tap",
+        "Throw away clean stored water",
+        "Run a tap continuously"
+      ],
+      "answer": "Repair a leaking tap",
+      "steps": ["Repair stops avoidable water loss."],
+      "visual": {
+        "groups": []
+      },
+      "family": "resources-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-environmental-change-practice-1",
+      "version": 1,
+      "topic": "Pollution, erosion and natural hazards",
+      "type": "single-choice",
+      "prompt": "After rain, muddy water runs off bare soil. What did the water carry?",
+      "options": ["Only gases", "Soil particles", "New sunlight"],
+      "answer": "Soil particles",
+      "steps": ["Muddy runoff contains eroded soil."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environmental-change-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-environmental-change-practice-2",
+      "version": 1,
+      "topic": "Pollution, erosion and natural hazards",
+      "type": "single-choice",
+      "prompt": "Which observation suggests air pollution?",
+      "options": [
+        "A river with flowing water",
+        "Smoke particles drifting from a chimney",
+        "An unbroken stone"
+      ],
+      "answer": "Smoke particles drifting from a chimney",
+      "steps": ["Smoke can introduce harmful particles to air."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environmental-change-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-environmental-change-practice-3",
+      "version": 1,
+      "topic": "Pollution, erosion and natural hazards",
+      "type": "single-choice",
+      "prompt": "Which pair combines a cause of water pollution and an effect?",
+      "options": [
+        "Fewer wrappers and more litter",
+        "Tree planting and new exhaust fumes",
+        "Untreated sewage entering a stream and contamination"
+      ],
+      "answer": "Untreated sewage entering a stream and contamination",
+      "steps": ["Untreated sewage can introduce waste and harmful organisms."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environmental-change-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-environmental-change-practice-4",
+      "version": 1,
+      "topic": "Pollution, erosion and natural hazards",
+      "type": "single-choice",
+      "prompt": "Smoke has cleared but an invisible pollutant remains. Which claim is justified?",
+      "options": [
+        "Clear air has no gases",
+        "Clear-looking air can still contain pollutants",
+        "All pollution is visible"
+      ],
+      "answer": "Clear-looking air can still contain pollutants",
+      "steps": ["Some polluting gases cannot be seen."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environmental-change-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-environmental-change-practice-5",
+      "version": 1,
+      "topic": "Pollution, erosion and natural hazards",
+      "type": "single-choice",
+      "prompt": "What action best reduces household solid waste?",
+      "options": [
+        "Mix all rubbish with soil",
+        "Reuse sturdy shopping bags",
+        "Add more single-use wrappers"
+      ],
+      "answer": "Reuse sturdy shopping bags",
+      "steps": ["A reused bag replaces multiple disposable ones."],
+      "visual": {
+        "groups": []
+      },
+      "family": "environmental-change-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-space-practice-1",
+      "version": 1,
+      "topic": "Orbits, eclipses and the solar system",
+      "type": "single-choice",
+      "prompt": "Which pair contains two ice giants?",
+      "options": ["Uranus and Neptune", "Jupiter and Saturn", "Earth and Mars"],
+      "answer": "Uranus and Neptune",
+      "steps": ["Uranus and Neptune form the ice giant group."],
+      "visual": {
+        "groups": []
+      },
+      "family": "space-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-space-practice-2",
+      "version": 1,
+      "topic": "Orbits, eclipses and the solar system",
+      "type": "single-choice",
+      "prompt": "Which order of bodies can produce a lunar eclipse?",
+      "options": [
+        "Sun → Moon → Earth",
+        "Earth → Sun → Moon",
+        "Sun → Earth → Moon"
+      ],
+      "answer": "Sun → Earth → Moon",
+      "steps": ["Earth must block sunlight travelling towards the Moon."],
+      "visual": {
+        "groups": []
+      },
+      "family": "space-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-space-practice-3",
+      "version": 1,
+      "topic": "Orbits, eclipses and the solar system",
+      "type": "single-choice",
+      "prompt": "Which object supplies nearly all the daylight energy reaching Earth?",
+      "options": ["Sun", "Moon", "Venus"],
+      "answer": "Sun",
+      "steps": ["The Sun is the nearby star that supplies daylight."],
+      "visual": {
+        "groups": []
+      },
+      "family": "space-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-space-practice-4",
+      "version": 1,
+      "topic": "Orbits, eclipses and the solar system",
+      "type": "single-choice",
+      "prompt": "A planet orbits farther from the Sun than Neptune. Would it be one of the eight recognised planets?",
+      "options": [
+        "No, Neptune is the outermost of the eight",
+        "Yes, it must be Mercury",
+        "Yes, it must be Venus"
+      ],
+      "answer": "No, Neptune is the outermost of the eight",
+      "steps": [
+        "Neptune has the most distant orbit among the eight recognised planets."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "space-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-space-practice-5",
+      "version": 1,
+      "topic": "Orbits, eclipses and the solar system",
+      "type": "single-choice",
+      "prompt": "In the model, which object is in the middle?",
+      "options": ["Moon", "Earth", "Sun"],
+      "answer": "Moon",
+      "steps": [
+        "The labelled circles show the Moon between the Sun and Earth."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "space-practice-5",
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c5-science-space-practice.svg",
+        "alt": "Sun at left, Moon in centre and Earth at right along the same line. Sizes and distances are schematic."
+      }
+    },
+    {
+      "id": "c5-science-matter-practice-1",
+      "version": 1,
+      "topic": "Particles, mixtures and separation",
+      "type": "single-choice",
+      "prompt": "Why can a gas fill a much larger container?",
+      "options": [
+        "Its particles grow larger",
+        "It becomes a solid",
+        "Its particles spread through available space"
+      ],
+      "answer": "Its particles spread through available space",
+      "steps": ["Gas particles move freely between collisions."],
+      "visual": {
+        "groups": []
+      },
+      "family": "matter-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-matter-practice-2",
+      "version": 1,
+      "topic": "Particles, mixtures and separation",
+      "type": "single-choice",
+      "prompt": "Which method recovers both water and salt from a solution?",
+      "options": [
+        "Evaporate and collect condensed vapour",
+        "Use a coarse sieve",
+        "Shake and wait a minute"
+      ],
+      "answer": "Evaporate and collect condensed vapour",
+      "steps": [
+        "Salt remains while condensed water can be collected separately."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "matter-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-matter-practice-3",
+      "version": 1,
+      "topic": "Particles, mixtures and separation",
+      "type": "single-choice",
+      "prompt": "Which observation supports the claim that air occupies space?",
+      "options": [
+        "An inflated ball becomes fuller",
+        "A bell rings",
+        "A stone is hard"
+      ],
+      "answer": "An inflated ball becomes fuller",
+      "steps": ["Air added to the ball takes up space inside."],
+      "visual": {
+        "groups": []
+      },
+      "family": "matter-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-matter-practice-4",
+      "version": 1,
+      "topic": "Particles, mixtures and separation",
+      "type": "single-choice",
+      "prompt": "Which sample is a solution?",
+      "options": [
+        "Water with pebbles",
+        "Clear water with dissolved sugar",
+        "Dry sand mixed with gravel"
+      ],
+      "answer": "Clear water with dissolved sugar",
+      "steps": ["A dissolved substance spreads throughout a liquid."],
+      "visual": {
+        "groups": []
+      },
+      "family": "matter-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-matter-practice-5",
+      "version": 1,
+      "topic": "Particles, mixtures and separation",
+      "type": "single-choice",
+      "prompt": "Why can a sieve separate large beans from fine flour?",
+      "options": [
+        "One must be magnetic",
+        "The sizes differ",
+        "They have different odours"
+      ],
+      "answer": "The sizes differ",
+      "steps": ["The holes allow fine flour through and retain larger beans."],
+      "visual": {
+        "groups": []
+      },
+      "family": "matter-practice-5",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-machines-practice-1",
+      "version": 1,
+      "topic": "Simple machines and energy transfers",
+      "type": "single-choice",
+      "prompt": "A door is harder to push near its hinges. Which lever feature explains this?",
+      "options": [
+        "Short effort arm",
+        "Extra door mass",
+        "A different gravitational pull"
+      ],
+      "answer": "Short effort arm",
+      "steps": [
+        "A smaller distance from the pivot gives less turning effect for the same force."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "machines-practice-1",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-machines-practice-2",
+      "version": 1,
+      "topic": "Simple machines and energy transfers",
+      "type": "single-choice",
+      "prompt": "Which object is the pivot in a see-saw?",
+      "options": ["Painted seat", "Child at the end", "Central support"],
+      "answer": "Central support",
+      "steps": ["The plank rotates about the support."],
+      "visual": {
+        "groups": []
+      },
+      "family": "machines-practice-2",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-machines-practice-3",
+      "version": 1,
+      "topic": "Simple machines and energy transfers",
+      "type": "single-choice",
+      "prompt": "Which item is shaped like a wedge?",
+      "options": [
+        "A doorstop with a thin end and thick end",
+        "A round ball",
+        "A straight string"
+      ],
+      "answer": "A doorstop with a thin end and thick end",
+      "steps": ["A wedge has sloping faces that taper."],
+      "visual": {
+        "groups": []
+      },
+      "family": "machines-practice-3",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-machines-practice-4",
+      "version": 1,
+      "topic": "Simple machines and energy transfers",
+      "type": "single-choice",
+      "prompt": "Which feature makes a screw similar to a ramp?",
+      "options": [
+        "It is always wooden",
+        "Its thread spirals up a shaft",
+        "Its head has colour"
+      ],
+      "answer": "Its thread spirals up a shaft",
+      "steps": [
+        "A screw thread acts like an inclined plane wrapped around a cylinder."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "machines-practice-4",
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "c5-science-machines-practice-5",
+      "version": 1,
+      "topic": "Simple machines and energy transfers",
+      "type": "single-choice",
+      "prompt": "In which situation does a force do mechanical work on the load?",
+      "options": [
+        "A rope lifts a crate upwards",
+        "A child holds a bag motionless",
+        "A shelf holds a still box"
+      ],
+      "answer": "A rope lifts a crate upwards",
+      "steps": [
+        "Work is done when the applied force moves the load in its direction."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "family": "machines-practice-5",
+      "reviewStatus": "draft"
+    }
+  ]
+}
