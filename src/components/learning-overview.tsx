@@ -3,8 +3,10 @@ import { ArrowRight, BookOpen, Trophy } from "lucide-react";
 
 export function LearningOverview({
   standalone = false,
+  selectedClass,
 }: {
   standalone?: boolean;
+  selectedClass: number | null;
 }) {
   const Heading = standalone ? "h1" : "h2";
 
@@ -27,14 +29,18 @@ export function LearningOverview({
             Explore lessons <ArrowRight size={17} aria-hidden="true" />
           </Link>
         </div>
-        <div>
-          <Trophy aria-hidden="true" />
+        {(selectedClass === 4 || selectedClass === 5) && (
           <div>
-            <h3>Try sample tests</h3>
-            <p>Put your skills to the test when you feel ready.</p>
+            <Trophy aria-hidden="true" />
+            <div>
+              <h3>Try sample tests</h3>
+              <p>Work through a sample paper for your class.</p>
+            </div>
+            <Link className="dashboard-journey-action" href="/learn">
+              Find a paper <ArrowRight size={17} aria-hidden="true" />
+            </Link>
           </div>
-          <span>Coming soon</span>
-        </div>
+        )}
       </div>
     </section>
   );

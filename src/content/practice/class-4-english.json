@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "class": 4,
+  "subject": "english",
+  "questions": [
+    {
+      "id": "c4-english-practice-01",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Choose the usual pair. We ___ our homework after school.",
+      "options": ["do", "make", "build", "raise"],
+      "answer": "do",
+      "steps": ["Do homework is the usual expression."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-01"
+    },
+    {
+      "id": "c4-english-practice-02",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "The parcel was enormous. Which word means the opposite?",
+      "options": ["Vast", "Giant", "Tiny", "Huge"],
+      "answer": "Tiny",
+      "steps": ["Enormous means very large."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-02"
+    },
+    {
+      "id": "c4-english-practice-03",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Which is a proper noun in “Ritu visited the village”?",
+      "options": ["the", "Ritu", "visited", "village"],
+      "answer": "Ritu",
+      "steps": ["Ritu names a particular person."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-03"
+    },
+    {
+      "id": "c4-english-practice-04",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Which sentence uses an article correctly?",
+      "options": [
+        "I saw an tiger.",
+        "I saw a unicorn.",
+        "I saw an unicorn.",
+        "I saw a owl."
+      ],
+      "answer": "I saw a unicorn.",
+      "steps": ["Unicorn starts with a consonant sound like y."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-04"
+    },
+    {
+      "id": "c4-english-practice-05",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Choose the adverb. “The puppy barked loudly.”",
+      "options": ["puppy", "the", "barked", "loudly"],
+      "answer": "loudly",
+      "steps": ["Loudly tells how the puppy barked."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-05"
+    },
+    {
+      "id": "c4-english-practice-06",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "One cyclist ___ waiting beside the gate.",
+      "options": ["are", "am", "is", "were"],
+      "answer": "is",
+      "steps": ["One cyclist is a singular subject."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-06"
+    },
+    {
+      "id": "c4-english-practice-07",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Choose the joiner. The box looks small, ___ it is heavy.",
+      "options": ["while under", "but", "for inside", "beneath"],
+      "answer": "but",
+      "steps": ["But links two contrasting ideas."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-07"
+    },
+    {
+      "id": "c4-english-practice-08",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Which question is formed correctly?",
+      "options": [
+        "Leela does singing?",
+        "Does Leela sing?",
+        "Does Leela sings?",
+        "Do Leela sings?"
+      ],
+      "answer": "Does Leela sing?",
+      "steps": ["After does, use the base verb sing."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-08"
+    },
+    {
+      "id": "c4-english-practice-09",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "Read the club board. Which activity begins at 10:30?",
+      "options": ["Clay", "Chess", "Weaving", "Drama"],
+      "answer": "Weaving",
+      "steps": ["The row for weaving shows 10:30."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-09",
+      "image": {
+        "src": "/images/practice/english-4-club-board.svg",
+        "alt": "Club board. Clay · 09:45. Weaving · 10:30. Drama · 11:15"
+      }
+    },
+    {
+      "id": "c4-english-practice-10",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "“When it rained, Jo moved the open book indoors.” Why most likely?",
+      "options": [
+        "To make it heavier",
+        "To soak the pages",
+        "To keep its pages dry",
+        "To hide from a reader"
+      ],
+      "answer": "To keep its pages dry",
+      "steps": ["An open book can get wet outside."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-10"
+    },
+    {
+      "id": "c4-english-practice-11",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "Which sentence asks for permission?",
+      "options": [
+        "That chair fell.",
+        "May I use this chair?",
+        "The chair looks old.",
+        "This chair is wooden."
+      ],
+      "answer": "May I use this chair?",
+      "steps": ["May I asks whether an action is allowed."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-11"
+    },
+    {
+      "id": "c4-english-practice-12",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "“Thank you for carrying my bag.” Which reply fits?",
+      "options": [
+        "You're welcome.",
+        "Happy birthday!",
+        "Good luck in the race.",
+        "I'm called Ben."
+      ],
+      "answer": "You're welcome.",
+      "steps": ["You're welcome acknowledges thanks."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-12"
+    },
+    {
+      "id": "c4-english-practice-13",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Which item belongs with ladle and saucepan?",
+      "options": ["Colander", "Crayon", "Scarf", "Sandal"],
+      "answer": "Colander",
+      "steps": ["All three are kitchen tools."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-13"
+    },
+    {
+      "id": "c4-english-practice-14",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Choose the material usually worn around the neck in winter.",
+      "options": ["Sock", "Scarf", "Apron", "Glove"],
+      "answer": "Scarf",
+      "steps": ["A scarf wraps around the neck."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-14"
+    },
+    {
+      "id": "c4-english-practice-15",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "Which word describes someone who eagerly wants to learn more?",
+      "options": ["Furious", "Drowsy", "Lonely", "Curious"],
+      "answer": "Curious",
+      "steps": ["Curiosity is a wish to find out."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-15"
+    },
+    {
+      "id": "c4-english-practice-16",
+      "version": 1,
+      "topic": "Word partners and sound-alikes",
+      "type": "single-choice",
+      "prompt": "What do you call a young goat?",
+      "options": ["Foal", "Kid", "Cub", "Calf of a cow"],
+      "answer": "Kid",
+      "steps": ["A young goat is a kid."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-16"
+    },
+    {
+      "id": "c4-english-practice-17",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "In “These are mine”, which word shows ownership?",
+      "options": ["mine", "none", "are", "these"],
+      "answer": "mine",
+      "steps": ["Mine is a possessive pronoun."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-17"
+    },
+    {
+      "id": "c4-english-practice-18",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Replace the second Mira. “Mira looked at Mira in the mirror.”",
+      "options": ["ourselves", "herself", "himself", "themselves"],
+      "answer": "herself",
+      "steps": ["Herself refers back to Mira."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-18"
+    },
+    {
+      "id": "c4-english-practice-19",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Which pair changes the noun from one to many correctly?",
+      "options": [
+        "leaf → leaves",
+        "box → boxs",
+        "sheep → sheeps",
+        "man → mans"
+      ],
+      "answer": "leaf → leaves",
+      "steps": ["Leaf changes its ending to form leaves."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-19"
+    },
+    {
+      "id": "c4-english-practice-20",
+      "version": 1,
+      "topic": "Nouns, pronouns and articles",
+      "type": "single-choice",
+      "prompt": "Identify the thing that cannot usually be counted as individual pieces without a unit.",
+      "options": ["Rings", "Hats", "Pencils", "Milk"],
+      "answer": "Milk",
+      "steps": ["We measure milk in units such as litres."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-20"
+    },
+    {
+      "id": "c4-english-practice-21",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which word best completes “A whale ___ air”?",
+      "options": ["are breathing", "breathing", "breathes", "breathe"],
+      "answer": "breathes",
+      "steps": ["A whale is singular and takes breathes."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-21"
+    },
+    {
+      "id": "c4-english-practice-22",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which expression describes an ability?",
+      "options": ["must leave", "may I go?", "should rest", "can cycle"],
+      "answer": "can cycle",
+      "steps": ["Can cycle describes a skill."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-22"
+    },
+    {
+      "id": "c4-english-practice-23",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Fill in “This path is ___ than that one.”",
+      "options": ["narrower", "most narrowest", "narrowest", "narrowly"],
+      "answer": "narrower",
+      "steps": ["Than introduces a comparison between two paths."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-23"
+    },
+    {
+      "id": "c4-english-practice-24",
+      "version": 1,
+      "topic": "Verbs, describing words and time",
+      "type": "single-choice",
+      "prompt": "Which word tells when in “We will visit soon”?",
+      "options": ["will", "soon", "we", "visit"],
+      "answer": "soon",
+      "steps": ["Soon gives information about time."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-24"
+    },
+    {
+      "id": "c4-english-practice-25",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Which question asks about a reason?",
+      "options": [
+        "Why did you turn back?",
+        "Where is the rope?",
+        "Who is outside?",
+        "When does it open?"
+      ],
+      "answer": "Why did you turn back?",
+      "steps": ["Why asks for a reason."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-25"
+    },
+    {
+      "id": "c4-english-practice-26",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "We can paint ___ draw. Which word offers a choice?",
+      "options": ["or", "because", "yet beneath", "under"],
+      "answer": "or",
+      "steps": ["Or offers alternatives."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-26"
+    },
+    {
+      "id": "c4-english-practice-27",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Which word is made by rearranging all the letters in M L A P?",
+      "options": ["CLAMP", "PAL", "MAP", "LAMP"],
+      "answer": "LAMP",
+      "steps": ["Lamp uses all four letters once."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-27"
+    },
+    {
+      "id": "c4-english-practice-28",
+      "version": 1,
+      "topic": "Build, join and punctuate sentences",
+      "type": "single-choice",
+      "prompt": "Pick the sentence with a comma between list items.",
+      "options": [
+        "We, packed pens rulers and tape.",
+        "We packed pens, rulers and tape.",
+        "We packed pens rulers and, tape.",
+        "We packed, pens rulers and tape."
+      ],
+      "answer": "We packed pens, rulers and tape.",
+      "steps": ["A comma separates pens from rulers."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-28"
+    },
+    {
+      "id": "c4-english-practice-29",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "Read the sign. Which bench should a visitor choose for reading?",
+      "options": ["Red bench", "Blue bench", "Green bench", "Yellow bench"],
+      "answer": "Green bench",
+      "steps": ["The sign marks green for reading."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-29",
+      "image": {
+        "src": "/images/practice/english-4-garden-benches.svg",
+        "alt": "Garden benches. Yellow · sketching. Green · reading. Blue · picnics"
+      }
+    },
+    {
+      "id": "c4-english-practice-30",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "Read the invitation. Which item must guests bring themselves?",
+      "options": ["A mat", "A ball", "A biscuit", "A mug"],
+      "answer": "A mug",
+      "steps": ["The invitation asks guests to bring a mug."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-30",
+      "image": {
+        "src": "/images/practice/english-4-picnic-invitation.svg",
+        "alt": "Picnic invitation. Saturday · noon. We provide biscuits.. Please bring a mug."
+      }
+    },
+    {
+      "id": "c4-english-practice-31",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "“First fold the sheet. Next draw a line. Finally cut along it.” What happens second?",
+      "options": [
+        "Cut along the line",
+        "Fold the sheet",
+        "Throw the sheet away",
+        "Draw a line"
+      ],
+      "answer": "Draw a line",
+      "steps": ["Next gives the second instruction."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-31"
+    },
+    {
+      "id": "c4-english-practice-32",
+      "version": 1,
+      "topic": "Read a notice, picture or story",
+      "type": "single-choice",
+      "prompt": "“The little boat rocked. Nim held the rail tightly.” What most likely made Nim hold on?",
+      "options": [
+        "The boat was on a shelf.",
+        "Nim wanted to run.",
+        "The boat was moving unevenly.",
+        "The rail was a gift."
+      ],
+      "answer": "The boat was moving unevenly.",
+      "steps": ["Rocking can make someone steady themselves."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-32"
+    },
+    {
+      "id": "c4-english-practice-33",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "Which reply fits an introduction? “This is my cousin Rehan.”",
+      "options": [
+        "Nice to meet you, Rehan.",
+        "I am sorry for the delay.",
+        "That is too expensive.",
+        "You are welcome."
+      ],
+      "answer": "Nice to meet you, Rehan.",
+      "steps": ["The listener greets a new acquaintance."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-33"
+    },
+    {
+      "id": "c4-english-practice-34",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "A visitor asks where the stage is. Which reply gives directions?",
+      "options": [
+        "At six o’clock.",
+        "Yes, I can sing.",
+        "Go straight and turn left at the pond.",
+        "The show was exciting."
+      ],
+      "answer": "Go straight and turn left at the pond.",
+      "steps": ["The instruction explains how to get there."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-34"
+    },
+    {
+      "id": "c4-english-practice-35",
+      "version": 1,
+      "topic": "Invitations, introductions and requests",
+      "type": "single-choice",
+      "prompt": "Which sentence congratulates a teammate?",
+      "options": [
+        "May I leave early?",
+        "Never mind the rain.",
+        "Excuse me, where is it?",
+        "Well done on your first goal!"
+      ],
+      "answer": "Well done on your first goal!",
+      "steps": ["Well done praises the achievement."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-english-practice-35"
+    }
+  ]
+}

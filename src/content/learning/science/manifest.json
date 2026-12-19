@@ -571,5 +571,149 @@
     "emoji": "🌬️",
     "practiceTopics": [],
     "lesson": "c3-science-air.md"
+  },
+  {
+    "id": "c4-science-plant-life",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "How plants fit their habitats",
+    "emoji": "🌱",
+    "practiceTopics": ["How plants fit their habitats"],
+    "lesson": "c4-science-plant-life.md"
+  },
+  {
+    "id": "c4-science-animal-adaptations",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "Animal features and life cycles",
+    "emoji": "🐸",
+    "practiceTopics": ["Animal features and life cycles"],
+    "lesson": "c4-science-animal-adaptations.md"
+  },
+  {
+    "id": "c4-science-digestion",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "Food, teeth and digestion",
+    "emoji": "🦷",
+    "practiceTopics": ["Food, teeth and digestion"],
+    "lesson": "c4-science-digestion.md"
+  },
+  {
+    "id": "c4-science-clothing",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "Fibres, fabrics and weather",
+    "emoji": "🧶",
+    "practiceTopics": ["Fibres, fabrics and weather"],
+    "lesson": "c4-science-clothing.md"
+  },
+  {
+    "id": "c4-science-materials",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "Matter and mixtures",
+    "emoji": "🧊",
+    "practiceTopics": ["Matter and mixtures"],
+    "lesson": "c4-science-materials.md"
+  },
+  {
+    "id": "c4-science-forces",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "Forces, work and energy",
+    "emoji": "🛒",
+    "practiceTopics": ["Forces, work and energy"],
+    "lesson": "c4-science-forces.md"
+  },
+  {
+    "id": "c4-science-environment",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "Food chains and caring for habitats",
+    "emoji": "🌿",
+    "practiceTopics": ["Food chains and caring for habitats"],
+    "lesson": "c4-science-environment.md"
+  },
+  {
+    "id": "c4-science-earth-sky",
+    "classNumber": 4,
+    "subject": "science",
+    "title": "Earth, shadows and the Moon",
+    "emoji": "🌙",
+    "practiceTopics": ["Earth, shadows and the Moon"],
+    "lesson": "c4-science-earth-sky.md"
+  },
+  {
+    "id": "c5-science-plant-reproduction",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "How new plants grow",
+    "emoji": "🌱",
+    "practiceTopics": ["How new plants grow"],
+    "lesson": "c5-science-plant-reproduction.md"
+  },
+  {
+    "id": "c5-science-animal-survival",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "Food webs and animal survival",
+    "emoji": "🐾",
+    "practiceTopics": ["Food webs and animal survival"],
+    "lesson": "c5-science-animal-survival.md"
+  },
+  {
+    "id": "c5-science-body-health",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "Body systems working together",
+    "emoji": "🫀",
+    "practiceTopics": ["Body systems working together"],
+    "lesson": "c5-science-body-health.md"
+  },
+  {
+    "id": "c5-science-resources",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "Rocks, soil and natural resources",
+    "emoji": "🪨",
+    "practiceTopics": ["Rocks, soil and natural resources"],
+    "lesson": "c5-science-resources.md"
+  },
+  {
+    "id": "c5-science-environmental-change",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "Pollution, erosion and natural hazards",
+    "emoji": "🌧️",
+    "practiceTopics": ["Pollution, erosion and natural hazards"],
+    "lesson": "c5-science-environmental-change.md"
+  },
+  {
+    "id": "c5-science-space",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "Orbits, eclipses and the solar system",
+    "emoji": "🪐",
+    "practiceTopics": ["Orbits, eclipses and the solar system"],
+    "lesson": "c5-science-space.md"
+  },
+  {
+    "id": "c5-science-matter",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "Particles, mixtures and separation",
+    "emoji": "🧪",
+    "practiceTopics": ["Particles, mixtures and separation"],
+    "lesson": "c5-science-matter.md"
+  },
+  {
+    "id": "c5-science-machines",
+    "classNumber": 5,
+    "subject": "science",
+    "title": "Simple machines and energy transfers",
+    "emoji": "⚙️",
+    "practiceTopics": ["Simple machines and energy transfers"],
+    "lesson": "c5-science-machines.md"
   }
 ]

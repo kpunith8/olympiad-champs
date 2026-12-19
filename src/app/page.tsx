@@ -13,10 +13,12 @@ import {
 } from "lucide-react";
 import { PatternDemo } from "@/components/pattern-demo";
 import { AuthActions } from "@/components/auth-actions";
+import { practiceClasses, subjects } from "@/lib/practice-questions";
 import { getKindeServerSession } from "@kinde-oss/kinde-auth-nextjs/server";
 import { redirect } from "next/navigation";
 
 const classes = Array.from({ length: 10 }, (_, index) => index + 1);
+const practiceGrades = practiceClasses.map(Number);
 
 async function hasActiveSession() {
   const configured =
@@ -56,7 +58,7 @@ export default async function Home() {
             </summary>
             <div className="dropdown">
               {classes.map((item) =>
-                item <= 3 ? (
+                practiceGrades.includes(item) ? (
                   <Link href={`/learn?class=${item}`} key={item}>
                     Class {item}
                   </Link>
@@ -84,15 +86,24 @@ export default async function Home() {
               Practice <ChevronDown size={16} />
             </summary>
             <div className="dropdown">
-              <Link href="/practice/1">Class 1 Maths</Link>
-              <Link href="/practice/1?subject=science">Class 1 Science</Link>
-              <Link href="/practice/1?subject=english">Class 1 English</Link>
-              <Link href="/practice/2">Class 2 Maths</Link>
-              <Link href="/practice/2?subject=science">Class 2 Science</Link>
-              <Link href="/practice/2?subject=english">Class 2 English</Link>
-              <Link href="/practice/3">Class 3 Maths</Link>
-              <Link href="/practice/3?subject=science">Class 3 Science</Link>
-              <Link href="/practice/3?subject=english">Class 3 English</Link>
+              {practiceGrades.flatMap((grade) =>
+                subjects.map((subject) => {
+                  const label = subject[0].toUpperCase() + subject.slice(1);
+
+                  return (
+                    <Link
+                      key={`${grade}-${subject}`}
+                      href={
+                        subject === "maths"
+                          ? `/practice/${grade}`
+                          : `/practice/${grade}?subject=${subject}`
+                      }
+                    >
+                      Class {grade} {label}
+                    </Link>
+                  );
+                }),
+              )}
             </div>
           </details>
           <Link href="/learn">Learn</Link>
@@ -233,10 +244,11 @@ export default async function Home() {
           </div>
         </section>
         <section className="availability" id="availability">
-          <h2>More to explore, coming soon.</h2>
+          <h2>Practice by class</h2>
           <p>
-            Class 1 to 3 lessons and practice are available. Sample tests are
-            being built.
+            Guests can practise Maths, Science and English for Classes 1 to 5.
+            Sign in to save progress to your account. Explore printable sample
+            papers for Classes 4 and 5 in Learn.
           </p>
         </section>
       </main>

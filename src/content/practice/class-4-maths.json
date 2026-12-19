@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "class": 4,
+  "subject": "maths",
+  "questions": [
+    {
+      "id": "c4-maths-digits-practice-1",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "What is the value of the leftmost digit in 33,247?",
+      "options": ["29999", "30003", "30001", "30000"],
+      "answer": "30000",
+      "steps": ["Multiply the digit by its place value."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-practice-1"
+    },
+    {
+      "id": "c4-maths-digits-practice-2",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "What number is one more than 33,247?",
+      "options": ["33247", "33248", "33251", "33249"],
+      "answer": "33248",
+      "steps": ["Increase the ones digit by one."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-practice-2"
+    },
+    {
+      "id": "c4-maths-digits-practice-3",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "How many complete thousands fit in 33,247?",
+      "options": ["33", "36", "32", "34"],
+      "answer": "33",
+      "steps": ["Ignore the last three places to count whole thousands."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-practice-3"
+    },
+    {
+      "id": "c4-maths-digits-practice-4",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Round 33,247 to the nearest hundred.",
+      "options": ["33300", "33100", "33200", "33400"],
+      "answer": "33200",
+      "steps": [
+        "The last two digits are below 50, so round down to the lower hundred."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-practice-4"
+    },
+    {
+      "id": "c4-maths-digits-practice-5",
+      "version": 1,
+      "topic": "Number names and place value",
+      "type": "single-choice",
+      "prompt": "Increase the hundreds digit of 33,247 by two. What is the new number?",
+      "options": ["33447", "33450", "33446", "33448"],
+      "answer": "33447",
+      "steps": ["Two more hundreds add 200 to the number."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-digits-practice-5"
+    },
+    {
+      "id": "c4-maths-operations-practice-1",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "12 trays hold 12 buns each. How many buns are there?",
+      "options": ["144", "145", "147", "143"],
+      "answer": "144",
+      "steps": ["Multiply the tray count by twelve."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-practice-1"
+    },
+    {
+      "id": "c4-maths-operations-practice-2",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "108 cards go into 9 equal piles. How many are in each?",
+      "options": ["15", "12", "11", "13"],
+      "answer": "12",
+      "steps": ["Divide the total by nine."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-practice-2"
+    },
+    {
+      "id": "c4-maths-operations-practice-3",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Find the missing number in □ − 12 = 34.",
+      "options": ["47", "46", "49", "45"],
+      "answer": "46",
+      "steps": ["Add the amount subtracted back to 34."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-practice-3"
+    },
+    {
+      "id": "c4-maths-operations-practice-4",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "Work out 6 + 3 × 12.",
+      "options": ["41", "43", "45", "42"],
+      "answer": "42",
+      "steps": ["Multiply first, then add six."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-practice-4"
+    },
+    {
+      "id": "c4-maths-operations-practice-5",
+      "version": 1,
+      "topic": "Operations and missing numbers",
+      "type": "single-choice",
+      "prompt": "A shop packs 12 boxes of 16 clips and sells 23 clips. How many clips remain?",
+      "options": ["172", "168", "169", "170"],
+      "answer": "169",
+      "steps": ["Multiply the boxes by sixteen and subtract the clips sold."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-operations-practice-5"
+    },
+    {
+      "id": "c4-maths-fractions-practice-1",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Which fraction of this strip is shaded?",
+      "options": ["5/8", "4/8", "5/9", "6/8"],
+      "answer": "5/8",
+      "steps": ["Count the shaded cells over all eight equal cells."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-maths-fractions-practice.svg",
+        "alt": "A strip of eight equal cells with the first 5 shaded."
+      },
+      "family": "c4-maths-fractions-practice-1"
+    },
+    {
+      "id": "c4-maths-fractions-practice-2",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Find three quarters of 48 counters.",
+      "options": ["36", "35", "39", "37"],
+      "answer": "36",
+      "steps": ["One quarter is the total divided by four. Triple that share."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-practice-2"
+    },
+    {
+      "id": "c4-maths-fractions-practice-3",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "Fill the blank in 2/3 = □/36.",
+      "options": ["25", "23", "27", "24"],
+      "answer": "24",
+      "steps": [
+        "The denominator was multiplied by the same factor as the numerator."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-practice-3"
+    },
+    {
+      "id": "c4-maths-fractions-practice-4",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "You have 12 eighths of a bar. After using three eighths, how many eighths remain?",
+      "options": ["8", "9", "12", "10"],
+      "answer": "9",
+      "steps": ["Subtract the counts of equal parts."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-practice-4"
+    },
+    {
+      "id": "c4-maths-fractions-practice-5",
+      "version": 1,
+      "topic": "Fraction strips and sharing",
+      "type": "single-choice",
+      "prompt": "72 grapes are shared. One half go to Pia and one third to Ali. How many remain?",
+      "options": ["13", "15", "12", "11"],
+      "answer": "12",
+      "steps": ["Half and a third make five sixths. One sixth remains."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-fractions-practice-5"
+    },
+    {
+      "id": "c4-maths-measures-practice-1",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "Convert 12 m 23 cm to centimetres.",
+      "options": ["1224", "1226", "1222", "1223"],
+      "answer": "1223",
+      "steps": ["Multiply metres by 100, then add the extra centimetres."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-practice-1"
+    },
+    {
+      "id": "c4-maths-measures-practice-2",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A parcel weighs 12 kg 8 g. How many grams is that?",
+      "options": ["12007", "12009", "12011", "12008"],
+      "answer": "12008",
+      "steps": ["Each kilogram adds one thousand grams."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-practice-2"
+    },
+    {
+      "id": "c4-maths-measures-practice-3",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A full 12 L tank loses 450 mL. How many millilitres remain?",
+      "options": ["11551", "11549", "11550", "11553"],
+      "answer": "11550",
+      "steps": ["Convert litres to millilitres before subtracting."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-practice-3"
+    },
+    {
+      "id": "c4-maths-measures-practice-4",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "12 identical 250 mL cups are filled. How many millilitres are used?",
+      "options": ["3003", "2999", "3001", "3000"],
+      "answer": "3000",
+      "steps": ["Multiply the number of cups by 250."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-practice-4"
+    },
+    {
+      "id": "c4-maths-measures-practice-5",
+      "version": 1,
+      "topic": "Length, mass and capacity",
+      "type": "single-choice",
+      "prompt": "A 12 m ribbon is cut into 25 cm strips. How many complete strips fit?",
+      "options": ["48", "49", "51", "47"],
+      "answer": "48",
+      "steps": ["Four lengths of 25 cm fit in each metre."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-measures-practice-5"
+    },
+    {
+      "id": "c4-maths-time-money-practice-1",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "A ride begins at 10:48 and ends at 11:15. How many minutes pass?",
+      "options": ["27", "30", "28", "26"],
+      "answer": "27",
+      "steps": ["It takes 12 minutes to reach 11, then fifteen more."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-practice-1"
+    },
+    {
+      "id": "c4-maths-time-money-practice-2",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "Convert 12 hours and 12 minutes into minutes.",
+      "options": ["735", "733", "731", "732"],
+      "answer": "732",
+      "steps": ["Each hour contains sixty minutes."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-practice-2"
+    },
+    {
+      "id": "c4-maths-time-money-practice-3",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "Three notebooks cost ₹12 each. What is the bill in rupees?",
+      "options": ["35", "36", "39", "37"],
+      "answer": "36",
+      "steps": ["Multiply the unit price by three."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-practice-3"
+    },
+    {
+      "id": "c4-maths-time-money-practice-4",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "You pay ₹100 for two pens priced at ₹12 each. How many rupees come back?",
+      "options": ["76", "79", "77", "75"],
+      "answer": "76",
+      "steps": ["Subtract the combined price of the two pens from 100."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-practice-4"
+    },
+    {
+      "id": "c4-maths-time-money-practice-5",
+      "version": 1,
+      "topic": "Timetables and shopping",
+      "type": "single-choice",
+      "prompt": "12 tickets cost ₹144. What is the price of five tickets at the same rate?",
+      "options": ["61", "59", "60", "63"],
+      "answer": "60",
+      "steps": ["Divide to find ₹12 per ticket, then multiply by five."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-time-money-practice-5"
+    },
+    {
+      "id": "c4-maths-geometry-practice-1",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "What kind of angle measures 49°?",
+      "options": ["Straight", "Obtuse", "Acute", "Right"],
+      "answer": "Acute",
+      "steps": ["The angle is between zero and ninety degrees."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-practice-1"
+    },
+    {
+      "id": "c4-maths-geometry-practice-2",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "How many degrees are in 12 quarter turns altogether?",
+      "options": ["1080", "1083", "1081", "1079"],
+      "answer": "1080",
+      "steps": ["Each quarter turn contributes ninety degrees."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-practice-2"
+    },
+    {
+      "id": "c4-maths-geometry-practice-3",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "How many faces do 12 separate cubes have in total?",
+      "options": ["73", "72", "71", "75"],
+      "answer": "72",
+      "steps": ["Each cube has six faces."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-practice-3"
+    },
+    {
+      "id": "c4-maths-geometry-practice-4",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "12 square flags are drawn separately. Counting each flag in turn, how many symmetry lines are there altogether?",
+      "options": ["47", "51", "48", "49"],
+      "answer": "48",
+      "steps": [
+        "Each square has two diagonal and two other lines of symmetry."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-practice-4"
+    },
+    {
+      "id": "c4-maths-geometry-practice-5",
+      "version": 1,
+      "topic": "Angles, solids and symmetry",
+      "type": "single-choice",
+      "prompt": "A straight angle is split into 49° and a second angle. How large is the second angle?",
+      "options": ["131°", "134°", "130°", "132°"],
+      "answer": "131°",
+      "steps": ["Subtract the known angle from 180 degrees."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-geometry-practice-5"
+    },
+    {
+      "id": "c4-maths-boundary-practice-1",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "How many metres of fence surround the pictured plot?",
+      "options": ["41", "43", "39", "40"],
+      "answer": "40",
+      "steps": ["Add length and width and double the sum."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-maths-boundary-practice.svg",
+        "alt": "Rectangular plot labelled 15 metres by 5 metres. Diagram not to scale."
+      },
+      "family": "c4-maths-boundary-practice-1"
+    },
+    {
+      "id": "c4-maths-boundary-practice-2",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A square has sides of 12 cm. What is its perimeter in cm?",
+      "options": ["47", "48", "51", "49"],
+      "answer": "48",
+      "steps": ["Add all four equal sides."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-practice-2"
+    },
+    {
+      "id": "c4-maths-boundary-practice-3",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A grid has 5 rows and 15 columns of unit squares. How many squares cover it?",
+      "options": ["78", "74", "76", "75"],
+      "answer": "75",
+      "steps": ["Each row contains the same number of squares."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-practice-3"
+    },
+    {
+      "id": "c4-maths-boundary-practice-4",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A square has perimeter 56 m. What is its side length in metres?",
+      "options": ["15", "14", "13", "17"],
+      "answer": "14",
+      "steps": ["Divide the perimeter by four equal sides."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-practice-4"
+    },
+    {
+      "id": "c4-maths-boundary-practice-5",
+      "version": 1,
+      "topic": "Perimeter and grids",
+      "type": "single-choice",
+      "prompt": "A rectangle has perimeter 42 cm and width 5 cm. What is its length in cm?",
+      "options": ["17", "15", "19", "16"],
+      "answer": "16",
+      "steps": [
+        "Half the perimeter equals the sum of length and width. Subtract the width."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-boundary-practice-5"
+    },
+    {
+      "id": "c4-maths-data-practice-1",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "How many points did Red and Blue earn together in the chart?",
+      "options": ["30", "28", "26", "27"],
+      "answer": "27",
+      "steps": ["Read the two labelled bars and add their values."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "image": {
+        "src": "/images/practice/c4-maths-data-practice.svg",
+        "alt": "Team points: Red 12, Blue 15, Gold 10."
+      },
+      "family": "c4-maths-data-practice-1"
+    },
+    {
+      "id": "c4-maths-data-practice-2",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "A key gives 4 votes per symbol. How many votes do 12 symbols show?",
+      "options": ["51", "47", "48", "49"],
+      "answer": "48",
+      "steps": ["Use the value of one symbol times the symbol count."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-practice-2"
+    },
+    {
+      "id": "c4-maths-data-practice-3",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "Two stalls sell 24 and 13 hats. How many more does the first sell?",
+      "options": ["11", "14", "10", "12"],
+      "answer": "11",
+      "steps": ["Subtract the second count from the first."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-practice-3"
+    },
+    {
+      "id": "c4-maths-data-practice-4",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "36 books are split evenly among three shelves. What is the average number per shelf?",
+      "options": ["15", "12", "11", "13"],
+      "answer": "12",
+      "steps": ["Divide the total by the number of shelves."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-practice-4"
+    },
+    {
+      "id": "c4-maths-data-practice-5",
+      "version": 1,
+      "topic": "Graphs and data puzzles",
+      "type": "single-choice",
+      "prompt": "A survey has 60 replies. If 12 choose red and 24 choose blue, how many choose another colour?",
+      "options": ["23", "24", "25", "27"],
+      "answer": "24",
+      "steps": ["Subtract both named groups from the total."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c4-maths-data-practice-5"
+    }
+  ]
+}

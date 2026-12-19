@@ -43,7 +43,7 @@ export default async function SettingsPage({
             change it any time.
           </p>
           <p className="settings-availability">
-            Lessons and practice are available for Classes 1 to 3. Classes 4 to
+            Lessons and practice are available for Classes 1 to 5. Classes 6 to
             10 are coming soon; you can still select them.
           </p>
           {unavailable ? (

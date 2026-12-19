@@ -107,3 +107,24 @@ test("landing class and subject menus open the selected learning content", async
     page.getByRole("heading", { name: /class 1 · science/i }),
   ).toBeVisible();
 });
+
+test("guest practice menu offers every available class and subject", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByText("Practice", { exact: true }).click();
+  await expect(page.locator('a[href^="/practice/"]')).toHaveCount(15);
+
+  for (const grade of [1, 2, 3, 4, 5]) {
+    for (const subject of ["Maths", "Science", "English"]) {
+      await expect(
+        page.getByRole("link", {
+          name: `Class ${grade} ${subject}`,
+          exact: true,
+        }),
+      ).toBeVisible();
+    }
+  }
+
+  await expect(page.getByText(/Guests can practise Maths/)).toBeVisible();
+});

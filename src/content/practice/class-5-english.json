@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "class": 5,
+  "subject": "english",
+  "questions": [
+    {
+      "id": "c5-english-practice-01",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "“Look up the word in a dictionary.” What does look up mean?",
+      "options": [
+        "Search for information",
+        "Hide the book",
+        "Stare at the ceiling",
+        "Look away"
+      ],
+      "answer": "Search for information",
+      "steps": ["The dictionary clue tells us this is a search."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-01"
+    },
+    {
+      "id": "c5-english-practice-02",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "Which spelling fits “The ___ sailed into the harbour”?",
+      "options": ["crewe", "crew", "krew", "crou"],
+      "answer": "crew",
+      "steps": ["Crew is the standard spelling for a group working aboard."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-02"
+    },
+    {
+      "id": "c5-english-practice-03",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which is the plural of shelf?",
+      "options": ["Shelves", "Shelfes", "Shelvis", "Shelfs"],
+      "answer": "Shelves",
+      "steps": ["The f changes to v before es."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-03"
+    },
+    {
+      "id": "c5-english-practice-04",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which word can name a brother or a sister?",
+      "options": ["Sibling", "Uncle", "Niece", "Nephew"],
+      "answer": "Sibling",
+      "steps": ["Sibling leaves the person's gender open."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-04"
+    },
+    {
+      "id": "c5-english-practice-05",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "When the bell rang, we ___ our mural. Pick the ongoing past form.",
+      "options": ["paint", "have painted", "will paint", "were painting"],
+      "answer": "were painting",
+      "steps": ["Were painting places the action in progress then."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-05"
+    },
+    {
+      "id": "c5-english-practice-06",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Choose the passive version of “Nila opens the shutters each day.”",
+      "options": [
+        "The shutters were opened yesterday.",
+        "Nila is opening the shutters now.",
+        "The shutters are opened by Nila each day.",
+        "The shutters open Nila each day."
+      ],
+      "answer": "The shutters are opened by Nila each day.",
+      "steps": ["Are opened keeps the daily present action."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-06"
+    },
+    {
+      "id": "c5-english-practice-07",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Yesterday Jay said, “I lost my ticket.” Pick a faithful report.",
+      "options": [
+        "Jay said that he found my ticket.",
+        "Jay said that he had lost his ticket.",
+        "Jay said that I lost my ticket.",
+        "Jay said his ticket was cheap."
+      ],
+      "answer": "Jay said that he had lost his ticket.",
+      "steps": ["He and his refer back to Jay and the loss stays in the past."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-07"
+    },
+    {
+      "id": "c5-english-practice-08",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Choose the punctuated quotation.",
+      "options": [
+        "“Wait here,” said Uma.",
+        "Wait here, “said Uma.”",
+        "“Wait here, said Uma.",
+        "Wait “here said” Uma."
+      ],
+      "answer": "“Wait here,” said Uma.",
+      "steps": ["Only the spoken words are inside the quotation marks."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-08"
+    },
+    {
+      "id": "c5-english-practice-09",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "Read the ferry board. Which crossing can you take on Monday at 11:00?",
+      "options": [
+        "Both crossings",
+        "Oak pier",
+        "Neither crossing",
+        "Lake pier"
+      ],
+      "answer": "Lake pier",
+      "steps": [
+        "The Lake pier row includes Monday. The other runs only on weekends."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-09",
+      "image": {
+        "src": "/images/practice/english-5-ferry-board.svg",
+        "alt": "Ferry board. Lake pier · 11:00 daily. Oak pier · 11:00 weekends"
+      }
+    },
+    {
+      "id": "c5-english-practice-10",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“Asha checked the bare seed tray every morning. On Friday she spotted green.” Which inference fits?",
+      "options": [
+        "Asha forgot about the tray.",
+        "Some seeds had begun to grow.",
+        "Every seed became a tree.",
+        "The tray was never watered."
+      ],
+      "answer": "Some seeds had begun to grow.",
+      "steps": ["Green after a bare tray suggests a seedling."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-10"
+    },
+    {
+      "id": "c5-english-practice-11",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which closing politely asks for a reply?",
+      "options": [
+        "Hello again!",
+        "I would be grateful for your response.",
+        "Signed, yesterday.",
+        "You must answer this second!"
+      ],
+      "answer": "I would be grateful for your response.",
+      "steps": ["The first sentence clearly and courteously asks for a reply."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-11"
+    },
+    {
+      "id": "c5-english-practice-12",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which line fits a short informal message to a close friend?",
+      "options": [
+        "To the Chair of the Committee,",
+        "Dear Sir or Madam,",
+        "I hereby submit my application.",
+        "Hi Raj, fancy a game after school?"
+      ],
+      "answer": "Hi Raj, fancy a game after school?",
+      "steps": ["The friendly greeting and casual invitation suit a friend."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-12"
+    },
+    {
+      "id": "c5-english-practice-13",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "Choose the right pair. “Please ___ a deep breath before the race.”",
+      "options": ["get up", "make into", "hold on to taking", "take"],
+      "answer": "take",
+      "steps": ["Take a breath is a usual word pairing."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-13"
+    },
+    {
+      "id": "c5-english-practice-14",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "Which word names a detailed plan of places to visit on a journey?",
+      "options": ["Itinerary", "Ingredient", "Appetite", "Invoice"],
+      "answer": "Itinerary",
+      "steps": ["An itinerary lists the stages of a trip."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-14"
+    },
+    {
+      "id": "c5-english-practice-15",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "Which word describes someone relieved after hearing reassuring news?",
+      "options": ["Furious", "Startled awake", "Reassured", "Bewildered"],
+      "answer": "Reassured",
+      "steps": ["Reassured means less worried."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-15"
+    },
+    {
+      "id": "c5-english-practice-16",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "Which is spelled correctly for the place where a new paragraph starts farther in?",
+      "options": ["Indent", "Inddente", "Indantte", "Endentt"],
+      "answer": "Indent",
+      "steps": ["Indent is the standard spelling."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-16"
+    },
+    {
+      "id": "c5-english-practice-17",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which word is an abstract noun?",
+      "options": ["Kettle", "Pebble", "Patience", "Brush"],
+      "answer": "Patience",
+      "steps": ["Patience names a quality you cannot hold."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-17"
+    },
+    {
+      "id": "c5-english-practice-18",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Choose the correct demonstrative for nearby plural items. “___ ribbons beside me are silk.”",
+      "options": ["This", "Those across the road", "That", "These"],
+      "answer": "These",
+      "steps": ["These points to multiple nearby items."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-18"
+    },
+    {
+      "id": "c5-english-practice-19",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which adjective shows the highest degree? “Of all five paths, this is the ___.”",
+      "options": ["steeply", "steepest", "steeper", "steepness"],
+      "answer": "steepest",
+      "steps": ["Steepest compares one path with all the others."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-19"
+    },
+    {
+      "id": "c5-english-practice-20",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which pronoun fits “The box belongs to us. It is ___”?",
+      "options": ["we", "our", "ours", "us"],
+      "answer": "ours",
+      "steps": ["Ours can stand alone to show ownership."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-20"
+    },
+    {
+      "id": "c5-english-practice-21",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "By this time yesterday we ___ the match. Choose the past perfect form.",
+      "options": ["are finishing", "had finished", "will finish", "finish"],
+      "answer": "had finished",
+      "steps": ["Had plus the past participle forms the past perfect."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-21"
+    },
+    {
+      "id": "c5-english-practice-22",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Which sentence predicts a future event?",
+      "options": [
+        "The train stopped here.",
+        "The train has left.",
+        "The train was early.",
+        "The train will arrive soon."
+      ],
+      "answer": "The train will arrive soon.",
+      "steps": ["Will arrive refers to the future."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-22"
+    },
+    {
+      "id": "c5-english-practice-23",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Which word is the helping verb in “The lamps were fixed”?",
+      "options": ["were", "fixed", "lamps", "the"],
+      "answer": "were",
+      "steps": ["Were helps form the past passive."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-23"
+    },
+    {
+      "id": "c5-english-practice-24",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "“Two charts were drawn.” What information is missing?",
+      "options": [
+        "How many charts",
+        "What was drawn",
+        "Who drew them",
+        "Whether drawing happened"
+      ],
+      "answer": "Who drew them",
+      "steps": ["The passive sentence omits the doer."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-24"
+    },
+    {
+      "id": "c5-english-practice-25",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Which punctuation mark separates a speaker's exact words from the tag in “I agree,” she said?",
+      "options": ["Comma", "Question mark", "Colon", "Apostrophe"],
+      "answer": "Comma",
+      "steps": ["The comma comes before the closing quotation mark."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-25"
+    },
+    {
+      "id": "c5-english-practice-26",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "“What a surprise!” Which expression matches the punctuation?",
+      "options": [
+        "A strong reaction",
+        "A quiet instruction only",
+        "A plain timetable entry",
+        "A request for directions"
+      ],
+      "answer": "A strong reaction",
+      "steps": ["An exclamation mark signals emphasis."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-26"
+    },
+    {
+      "id": "c5-english-practice-27",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Which sentence correctly places an apostrophe for bags belonging to several pupils?",
+      "options": [
+        "The pupils bags' are here.",
+        "The pupil's bags are here.",
+        "The pupil's bag's are here.",
+        "The pupils' bags are here."
+      ],
+      "answer": "The pupils' bags are here.",
+      "steps": [
+        "Plural pupils already ends in s, so add an apostrophe after it."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-27"
+    },
+    {
+      "id": "c5-english-practice-28",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Arrange “before lunch / the captain / spoke” as a statement starting with the subject.",
+      "options": [
+        "Spoke the before captain lunch.",
+        "Before spoke lunch the captain.",
+        "The captain spoke before lunch.",
+        "Lunch before the spoke captain."
+      ],
+      "answer": "The captain spoke before lunch.",
+      "steps": ["The subject is followed by spoke and the time phrase."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-28"
+    },
+    {
+      "id": "c5-english-practice-29",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "Read the parcel label. Who should receive the box?",
+      "options": ["School library", "West depot", "City press", "Hill station"],
+      "answer": "School library",
+      "steps": ["The To field identifies the receiver."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-29",
+      "image": {
+        "src": "/images/practice/english-5-parcel-label.svg",
+        "alt": "Parcel label. From: City press. Via: West depot. To: School library"
+      }
+    },
+    {
+      "id": "c5-english-practice-30",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "Read the workshop flyer. Which learner qualifies for the afternoon session?",
+      "options": [
+        "A beginner aged eight",
+        "An expert aged eight",
+        "A beginner aged eleven",
+        "An expert aged eleven"
+      ],
+      "answer": "A beginner aged eleven",
+      "steps": ["Both the age and experience rules must match."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-30",
+      "image": {
+        "src": "/images/practice/english-5-afternoon-workshop.svg",
+        "alt": "Afternoon workshop. For beginners. Ages 10 to 12. Starts at 14:30"
+      }
+    },
+    {
+      "id": "c5-english-practice-31",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“A survey of 12 pupils found nine preferred reading outside.” Which claim is supported?",
+      "options": [
+        "All pupils everywhere prefer reading outside.",
+        "Most of those surveyed preferred reading outside.",
+        "All twelve chose outside.",
+        "Three pupils never read."
+      ],
+      "answer": "Most of those surveyed preferred reading outside.",
+      "steps": [
+        "Nine is more than half of twelve, and the survey concerns only this group."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-31"
+    },
+    {
+      "id": "c5-english-practice-32",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“Before posting the letter, Mir checked the address twice.” Which trait does this action suggest?",
+      "options": [
+        "Carelessness",
+        "Carefulness",
+        "Anger at the writer",
+        "Impatience with reading"
+      ],
+      "answer": "Carefulness",
+      "steps": ["Checking twice helps prevent mistakes."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-32"
+    },
+    {
+      "id": "c5-english-practice-33",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which revision makes a vague reminder specific?",
+      "options": [
+        "Remember it, please.",
+        "Please bring your library card to Room 6 by noon.",
+        "Bring the thing soon.",
+        "It goes there then."
+      ],
+      "answer": "Please bring your library card to Room 6 by noon.",
+      "steps": ["The item, place and time are all clear."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-33"
+    },
+    {
+      "id": "c5-english-practice-34",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which preposition fits “The tunnel passes ___ the hill, from one side to the other”?",
+      "options": ["beside", "through", "above", "around only"],
+      "answer": "through",
+      "steps": ["Through describes movement inside and out the other side."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-34"
+    },
+    {
+      "id": "c5-english-practice-35",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which reply asks for clarification politely?",
+      "options": [
+        "Could you tell me which entrance you mean?",
+        "I refuse to listen.",
+        "You don't know anything.",
+        "Goodbye forever."
+      ],
+      "answer": "Could you tell me which entrance you mean?",
+      "steps": ["The question asks the speaker to specify the entrance."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-practice-35"
+    }
+  ]
+}

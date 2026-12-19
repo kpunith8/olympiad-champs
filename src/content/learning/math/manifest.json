@@ -491,5 +491,167 @@
     "emoji": "📊",
     "practiceTopics": [],
     "lesson": "c3-maths-charts.md"
+  },
+  {
+    "id": "c4-maths-digits",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Number names and place value",
+    "practiceTopics": ["Number names and place value"],
+    "lesson": "c4-maths-digits.md",
+    "emoji": "🔢"
+  },
+  {
+    "id": "c4-maths-operations",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Operations and missing numbers",
+    "practiceTopics": ["Operations and missing numbers"],
+    "lesson": "c4-maths-operations.md",
+    "emoji": "🧮"
+  },
+  {
+    "id": "c4-maths-fractions",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Fraction strips and sharing",
+    "practiceTopics": ["Fraction strips and sharing"],
+    "lesson": "c4-maths-fractions.md",
+    "emoji": "🍫"
+  },
+  {
+    "id": "c4-maths-measures",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Length, mass and capacity",
+    "practiceTopics": ["Length, mass and capacity"],
+    "lesson": "c4-maths-measures.md",
+    "emoji": "⚖️"
+  },
+  {
+    "id": "c4-maths-time-money",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Timetables and shopping",
+    "practiceTopics": ["Timetables and shopping"],
+    "lesson": "c4-maths-time-money.md",
+    "emoji": "🚆"
+  },
+  {
+    "id": "c4-maths-geometry",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Angles, solids and symmetry",
+    "practiceTopics": ["Angles, solids and symmetry"],
+    "lesson": "c4-maths-geometry.md",
+    "emoji": "📐"
+  },
+  {
+    "id": "c4-maths-boundary",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Perimeter and grids",
+    "practiceTopics": ["Perimeter and grids"],
+    "lesson": "c4-maths-boundary.md",
+    "emoji": "📏"
+  },
+  {
+    "id": "c4-maths-data",
+    "classNumber": 4,
+    "subject": "maths",
+    "title": "Graphs and data puzzles",
+    "practiceTopics": ["Graphs and data puzzles"],
+    "lesson": "c4-maths-data.md",
+    "emoji": "📊"
+  },
+  {
+    "id": "c5-maths-digits",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Number names and place value",
+    "practiceTopics": ["Number names and place value"],
+    "lesson": "c5-maths-digits.md",
+    "emoji": "🔢"
+  },
+  {
+    "id": "c5-maths-operations",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Operations and missing numbers",
+    "practiceTopics": ["Operations and missing numbers"],
+    "lesson": "c5-maths-operations.md",
+    "emoji": "🧮"
+  },
+  {
+    "id": "c5-maths-fractions",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Fraction strips and sharing",
+    "practiceTopics": ["Fraction strips and sharing"],
+    "lesson": "c5-maths-fractions.md",
+    "emoji": "🍫"
+  },
+  {
+    "id": "c5-maths-measures",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Length, mass and capacity",
+    "practiceTopics": ["Length, mass and capacity"],
+    "lesson": "c5-maths-measures.md",
+    "emoji": "⚖️"
+  },
+  {
+    "id": "c5-maths-time-money",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Timetables and shopping",
+    "practiceTopics": ["Timetables and shopping"],
+    "lesson": "c5-maths-time-money.md",
+    "emoji": "🚆"
+  },
+  {
+    "id": "c5-maths-geometry",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Angles, solids and symmetry",
+    "practiceTopics": ["Angles, solids and symmetry"],
+    "lesson": "c5-maths-geometry.md",
+    "emoji": "📐"
+  },
+  {
+    "id": "c5-maths-boundary",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Perimeter and grids",
+    "practiceTopics": ["Perimeter and grids"],
+    "lesson": "c5-maths-boundary.md",
+    "emoji": "📏"
+  },
+  {
+    "id": "c5-maths-data",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Graphs and data puzzles",
+    "practiceTopics": ["Graphs and data puzzles"],
+    "lesson": "c5-maths-data.md",
+    "emoji": "📊"
+  },
+  {
+    "id": "c5-maths-decimals",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Decimals and temperature changes",
+    "practiceTopics": ["Decimals and temperature changes"],
+    "lesson": "c5-maths-decimals.md",
+    "emoji": "🌡️"
+  },
+  {
+    "id": "c5-maths-factors",
+    "classNumber": 5,
+    "subject": "maths",
+    "title": "Factors, multiples and common cycles",
+    "practiceTopics": ["Factors, multiples and common cycles"],
+    "lesson": "c5-maths-factors.md",
+    "emoji": "🔁"
   }
 ]

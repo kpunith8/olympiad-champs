@@ -32,7 +32,13 @@ export const subjects = ["maths", "science", "english"] as const;
 
 export type Subject = (typeof subjects)[number];
 
-export type PracticeClass = "1" | "2" | "3";
+export const practiceClasses = ["1", "2", "3", "4", "5"] as const;
+
+export type PracticeClass = (typeof practiceClasses)[number];
+
+export function isPracticeClass(value: string): value is PracticeClass {
+  return (practiceClasses as readonly string[]).includes(value);
+}
 
 const questionLoaders: Record<
   PracticeClass,
@@ -52,6 +58,16 @@ const questionLoaders: Record<
     maths: () => import("@/content/practice/class-3-maths.json"),
     science: () => import("@/content/practice/class-3-science.json"),
     english: () => import("@/content/practice/class-3-english.json"),
+  },
+  "4": {
+    maths: () => import("@/content/practice/class-4-maths.json"),
+    science: () => import("@/content/practice/class-4-science.json"),
+    english: () => import("@/content/practice/class-4-english.json"),
+  },
+  "5": {
+    maths: () => import("@/content/practice/class-5-maths.json"),
+    science: () => import("@/content/practice/class-5-science.json"),
+    english: () => import("@/content/practice/class-5-english.json"),
   },
 };
 

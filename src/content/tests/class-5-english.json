@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "class": 5,
+  "subject": "english",
+  "questions": [
+    {
+      "id": "c5-english-tests-01",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "“Please turn down the radio.” What is the request?",
+      "options": [
+        "Buy a new radio",
+        "Lower the volume",
+        "Carry it downstairs",
+        "Close the window"
+      ],
+      "answer": "Lower the volume",
+      "steps": ["Turn down can describe reducing the volume."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-01",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-02",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "Which sentence uses an idiom to mean a task was easy?",
+      "options": [
+        "The cake had icing.",
+        "The puzzle showed a cake.",
+        "The puzzle was a piece of cake.",
+        "The cake was in a tin."
+      ],
+      "answer": "The puzzle was a piece of cake.",
+      "steps": ["A piece of cake can mean an easy task."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-02",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-03",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "The audience clapped enthusiastically. Which word is an adverb?",
+      "options": ["clapped", "audience", "the", "enthusiastically"],
+      "answer": "enthusiastically",
+      "steps": ["It tells how the audience clapped."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-03",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-04",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Complete “___ carrying their bags.”",
+      "options": ["Their", "There", "Theirs", "They're"],
+      "answer": "They're",
+      "steps": ["They're expands to they are."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-04",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-05",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "The dancers ___ rehearsed three times so far.",
+      "options": ["has", "are have", "have", "did were"],
+      "answer": "have",
+      "steps": ["Have rehearsed connects the count to now."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-05",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-06",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Which passive sentence keeps both doer and time in “Ravi packed the bags”?",
+      "options": [
+        "The bags are packed by Ravi.",
+        "The bags were packed by Ravi.",
+        "Ravi was packed by the bags.",
+        "The bags will be packed by Ravi."
+      ],
+      "answer": "The bags were packed by Ravi.",
+      "steps": ["Were packed keeps past time and Ravi remains the doer."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-06",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-07",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Nita said on Friday, “I will start tomorrow.” Choose the report on Sunday.",
+      "options": [
+        "Nita said she would start on Saturday.",
+        "Nita said she would stop on Friday.",
+        "Nita said I would start on Sunday.",
+        "Nita said she started on Thursday."
+      ],
+      "answer": "Nita said she would start on Saturday.",
+      "steps": ["Saturday followed Friday and she refers to Nita."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-07",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-08",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Choose the best report of “Is the gate shut?”",
+      "options": [
+        "He said the gate was shut.",
+        "He asked the gate shut was whether.",
+        "He said to shut the gate.",
+        "He asked whether the gate was shut."
+      ],
+      "answer": "He asked whether the gate was shut.",
+      "steps": ["Whether introduces a yes-or-no question."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-08",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-09",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "Read the tour board. Which tour could a visitor join on Sunday at 14:00?",
+      "options": ["Neither tour", "Both tours", "Garden tour", "Pottery tour"],
+      "answer": "Pottery tour",
+      "steps": ["Only the pottery tour lists Sunday at that time."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-09",
+      "section": "English Language",
+      "image": {
+        "src": "/images/practice/english-5-tour-board.svg",
+        "alt": "Tour board. Garden tour · 14:00 Saturday. Pottery tour · 14:00 Sunday"
+      }
+    },
+    {
+      "id": "c5-english-tests-10",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“Flood delays workers. New hall opening moved from May to July.” Which headline keeps the facts?",
+      "options": [
+        "Flood delays hall opening",
+        "Workers cancel hall forever",
+        "Flood destroys hall",
+        "Hall opens in May"
+      ],
+      "answer": "Flood delays hall opening",
+      "steps": ["The opening was delayed, with a later date supplied."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-10",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-11",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which message includes both reason and request?",
+      "options": [
+        "Can you see the playground?",
+        "The hall has doors.",
+        "May we borrow the hall because the playground is wet?",
+        "Yes, the playground is wet."
+      ],
+      "answer": "May we borrow the hall because the playground is wet?",
+      "steps": ["It asks for the hall and explains why."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-11",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-12",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Choose the right pair. “Meet ___ noon ___ Saturday.”",
+      "options": ["on, at", "in, under", "at, on", "under, in"],
+      "answer": "at, on",
+      "steps": ["Use at with a time and on with a day."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-12",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-13",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "The patient began to recover. Which word is closest to recover here?",
+      "options": ["Improve", "Whisper", "Travel", "Complain"],
+      "answer": "Improve",
+      "steps": ["A recovering patient is getting better."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-13",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-14",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "Pick the word for instructions for making a dish.",
+      "options": ["Reserve", "Recipe", "Receipt", "Report"],
+      "answer": "Recipe",
+      "steps": ["A recipe gives ingredients and cooking instructions."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-14",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-15",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Fill the possessive pronoun. “This bicycle belongs to Meena. It is ___.”",
+      "options": ["her's", "she", "herself", "hers"],
+      "answer": "hers",
+      "steps": ["Hers shows ownership and needs no apostrophe."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-15",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-16",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which word is a collective noun in “The flock rose above the hill”?",
+      "options": ["hill", "rose", "above", "flock"],
+      "answer": "flock",
+      "steps": ["Flock names a group of birds."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-16",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-17",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Choose the future form of “They gave a talk.”",
+      "options": [
+        "They were giving a talk.",
+        "They have given a talk.",
+        "They will give a talk.",
+        "They give a talk."
+      ],
+      "answer": "They will give a talk.",
+      "steps": ["Will give places the action in the future."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-17",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-18",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Which past participle fits “The new song was ___ by the choir”?",
+      "options": ["sings", "sing", "sang", "sung"],
+      "answer": "sung",
+      "steps": ["Was sung is the past passive form."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-18",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-19",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "What does “we've” expand to?",
+      "options": ["we will", "we have", "we were", "we are"],
+      "answer": "we have",
+      "steps": ["The contraction drops the ha in have."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-19",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-20",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Which punctuation mark ends “Could you pass the lantern”?",
+      "options": ["Apostrophe", "Colon", "Question mark", "Comma"],
+      "answer": "Question mark",
+      "steps": ["The direct request is phrased as a question."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-20",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-21",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“Museum entry ends thirty minutes before the 17:00 closing.” What is the latest entry time?",
+      "options": ["17:30", "15:30", "17:00", "16:30"],
+      "answer": "16:30",
+      "steps": ["Half an hour before 17:00 is 16:30."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-21",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-22",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“The editor thanked the volunteers for checking every label.” Why did the editor thank them?",
+      "options": [
+        "For printing books",
+        "For checking labels",
+        "For selling tickets",
+        "For painting walls"
+      ],
+      "answer": "For checking labels",
+      "steps": ["The phrase after for gives the reason."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-22",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-23",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "“Dear Dr Ali, ... Yours sincerely, Tara.” Who is the sender?",
+      "options": ["Tara", "Both people", "The postman", "Dr Ali"],
+      "answer": "Tara",
+      "steps": ["The name after the close is the sender."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-23",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-24",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which phrase is a polite way of asking for permission in a letter?",
+      "options": [
+        "We have seen everything.",
+        "May our group visit on Tuesday?",
+        "Our group is already there.",
+        "You must let us in."
+      ],
+      "answer": "May our group visit on Tuesday?",
+      "steps": ["May our group asks permission while giving a day."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-24",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-25",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which sentence uses a comparative adjective correctly?",
+      "options": [
+        "This rope is strength than that one.",
+        "This rope is more strongest.",
+        "This rope is stronger than that one.",
+        "This rope is strongliest."
+      ],
+      "answer": "This rope is stronger than that one.",
+      "steps": ["Stronger compares the two ropes."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-25",
+      "section": "English Language"
+    },
+    {
+      "id": "c5-english-tests-26",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "“The hikers ran out of water halfway.” Which replacement keeps the meaning?",
+      "options": [
+        "The hikers ran faster in water.",
+        "The hikers used all their water halfway.",
+        "The hikers found extra water.",
+        "The hikers ran beside the water."
+      ],
+      "answer": "The hikers used all their water halfway.",
+      "steps": ["Run out of means have none left."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-26",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-27",
+      "version": 1,
+      "topic": "Word classes, agreement and reference",
+      "type": "single-choice",
+      "prompt": "Which edit clears up who won? “Sam told Uday that he won,” where Uday won.",
+      "options": [
+        "Sam told him that he won.",
+        "Sam told Uday, “You won.”",
+        "Sam told Uday, “I won.”",
+        "He told Sam he won."
+      ],
+      "answer": "Sam told Uday, “You won.”",
+      "steps": ["Sam addresses Uday directly with you."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-27",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-28",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Change “Leela is cleaning the jars” to passive while keeping the ongoing action.",
+      "options": [
+        "The jars are being cleaned by Leela.",
+        "The jars were cleaned by Leela.",
+        "The jars have cleaned Leela.",
+        "The jars will be cleaned by Leela."
+      ],
+      "answer": "The jars are being cleaned by Leela.",
+      "steps": [
+        "Are being cleaned matches the present continuous and plural jars."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-28",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-29",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "Sita asks me on Wednesday, “Will you visit tomorrow?” Which report on Friday keeps the listener and day correct?",
+      "options": [
+        "Sita asked if I visited on Wednesday.",
+        "Sita asked whether I would visit on Thursday.",
+        "Sita asked whether she would visit on Friday.",
+        "Sita told me to visit on Tuesday."
+      ],
+      "answer": "Sita asked whether I would visit on Thursday.",
+      "steps": ["You refers to me and Thursday followed Wednesday."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-29",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-30",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“Eighteen children registered; two stayed home and one unregistered child joined.” How many attended?",
+      "options": ["17", "16", "15", "19"],
+      "answer": "17",
+      "steps": ["Start with 18, subtract 2 and add 1."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-30",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-31",
+      "version": 1,
+      "topic": "Formal messages and everyday expressions",
+      "type": "single-choice",
+      "prompt": "Which note politely requests a date change and supplies a reason?",
+      "options": [
+        "The bus comes.",
+        "Friday is a day.",
+        "Could we meet on Friday instead? Our bus arrives a day late.",
+        "Change everything now."
+      ],
+      "answer": "Could we meet on Friday instead? Our bus arrives a day late.",
+      "steps": ["The request proposes Friday and explains the delay."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-31",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-32",
+      "version": 1,
+      "topic": "Tenses, active and passive voice",
+      "type": "single-choice",
+      "prompt": "Which sentence correctly reports a completed action with a present result?",
+      "options": [
+        "The gate closing yesterday open.",
+        "The gate have close and we wait.",
+        "The gate has closed, so we need another route.",
+        "The gate is closes, so we wait."
+      ],
+      "answer": "The gate has closed, so we need another route.",
+      "steps": [
+        "Has closed uses the present perfect and the blocked route is a present result."
+      ],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-32",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-33",
+      "version": 1,
+      "topic": "Idioms, phrasal verbs and precise vocabulary",
+      "type": "single-choice",
+      "prompt": "“Despite the noise, Neel kept his cool.” What did Neel do?",
+      "options": [
+        "Found some ice",
+        "Turned off a heater",
+        "Made a louder noise",
+        "Stayed calm"
+      ],
+      "answer": "Stayed calm",
+      "steps": ["Despite the noise suggests calm behaviour under pressure."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-33",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-34",
+      "version": 1,
+      "topic": "Headlines, timetables and evidence",
+      "type": "single-choice",
+      "prompt": "“Each guest may borrow a helmet. Riders must wear one.” What follows for a rider bringing their own helmet?",
+      "options": [
+        "Guests may never borrow helmets.",
+        "They can use their own helmet.",
+        "They can ride bareheaded.",
+        "They must borrow a second helmet."
+      ],
+      "answer": "They can use their own helmet.",
+      "steps": ["Borrowing is optional while wearing a helmet is required."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-34",
+      "section": "Achievers"
+    },
+    {
+      "id": "c5-english-tests-35",
+      "version": 1,
+      "topic": "Reported speech and sentence editing",
+      "type": "single-choice",
+      "prompt": "“Please remind me to post this,” Ina said to Dev. Which report keeps the roles correct?",
+      "options": [
+        "Dev asked Ina to remind him to post it.",
+        "Dev promised that Ina had posted it.",
+        "Ina asked Dev to remind her to post it.",
+        "Ina reminded Dev that he had posted it."
+      ],
+      "answer": "Ina asked Dev to remind her to post it.",
+      "steps": ["Ina made the request and Dev was asked to give the reminder."],
+      "visual": {
+        "groups": []
+      },
+      "reviewStatus": "draft",
+      "family": "c5-english-tests-35",
+      "section": "Achievers"
+    }
+  ]
+}

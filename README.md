@@ -2,7 +2,7 @@
 
 A planned learning platform for children in India preparing for Olympiad exams in Classes 1–10. Learners choose Maths, Science or English, then learn concepts, practise worked questions and take sample tests. Progress should persist across visits and devices.
 
-**Status:** Next.js foundation, landing page and draft practice previews for Classes 1–3 in Maths, Science and English. A practice session selects up to 35 questions from its chosen bank. Kinde authentication, a class setting and saved answer checks require configuration and the prepared database migration; they have not yet been integration tested with real services. Questions require educator review before publication. Full learning, tests and deployment are not implemented. Learning is intended to be free; premium practice and tests are under consideration.
+**Status:** Next.js foundation, landing page and draft practice previews for Classes 1–5 in Maths, Science and English. A practice session selects up to 35 questions from its chosen bank. Kinde authentication, a class setting and saved answer checks require configuration and the prepared database migration; they have not yet been integration tested with real services. Questions require educator review before publication. Full learning, tests and deployment are not implemented. Learning is intended to be free; premium practice and tests are under consideration.
 
 **Stack:** Next.js App Router, React and TypeScript, with Kinde and Neon PostgreSQL integration scaffolding. Vercel deployment is planned.
 

@@ -5366,5 +5366,2163 @@
       "explanation": "78 and 21 make 99, leaving one bead for the other gases.",
       "difficulty": "hard"
     }
+  ],
+  "c4-maths-digits": [
+    {
+      "id": "c4-maths-digits-q1",
+      "question": "What is the value of the leftmost digit in 23,247?",
+      "options": ["20001", "20003", "19999", "20000"],
+      "answer": "20000",
+      "explanation": "Multiply the digit by its place value.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-digits-q2",
+      "question": "What number is one more than 23,247?",
+      "options": ["23249", "23248", "23251", "23247"],
+      "answer": "23248",
+      "explanation": "Increase the ones digit by one.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-digits-q3",
+      "question": "How many complete thousands fit in 23,247?",
+      "options": ["26", "24", "23", "22"],
+      "answer": "23",
+      "explanation": "Ignore the last three places to count whole thousands.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-digits-q4",
+      "question": "Round 23,247 to the nearest hundred.",
+      "options": ["23100", "23300", "23400", "23200"],
+      "answer": "23200",
+      "explanation": "The last two digits are below 50, so round down to the lower hundred.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-digits-q5",
+      "question": "Increase the hundreds digit of 23,247 by two. What is the new number?",
+      "options": ["23447", "23448", "23450", "23446"],
+      "answer": "23447",
+      "explanation": "Two more hundreds add 200 to the number.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-maths-operations": [
+    {
+      "id": "c4-maths-operations-q1",
+      "question": "8 trays hold 12 buns each. How many buns are there?",
+      "options": ["97", "95", "96", "99"],
+      "answer": "96",
+      "explanation": "Multiply the tray count by twelve.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-operations-q2",
+      "question": "72 cards go into 9 equal piles. How many are in each?",
+      "options": ["8", "7", "11", "9"],
+      "answer": "8",
+      "explanation": "Divide the total by nine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-operations-q3",
+      "question": "Find the missing number in □ − 8 = 34.",
+      "options": ["41", "42", "43", "45"],
+      "answer": "42",
+      "explanation": "Add the amount subtracted back to 34.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-operations-q4",
+      "question": "Work out 6 + 3 × 8.",
+      "options": ["31", "33", "30", "29"],
+      "answer": "30",
+      "explanation": "Multiply first, then add six.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-operations-q5",
+      "question": "A shop packs 8 boxes of 16 clips and sells 23 clips. How many clips remain?",
+      "options": ["104", "106", "105", "108"],
+      "answer": "105",
+      "explanation": "Multiply the boxes by sixteen and subtract the clips sold.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-maths-fractions": [
+    {
+      "id": "c4-maths-fractions-q1",
+      "question": "A strip of eight equal cells with the first 4 shaded. Which fraction of this strip is shaded?",
+      "options": ["4/8", "3/8", "4/9", "5/8"],
+      "answer": "4/8",
+      "explanation": "Count the shaded cells over all eight equal cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-fractions-q2",
+      "question": "Find three quarters of 32 counters.",
+      "options": ["27", "24", "25", "23"],
+      "answer": "24",
+      "explanation": "One quarter is the total divided by four. Triple that share.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-fractions-q3",
+      "question": "Fill the blank in 2/3 = □/24.",
+      "options": ["19", "15", "16", "17"],
+      "answer": "16",
+      "explanation": "The denominator was multiplied by the same factor as the numerator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-fractions-q4",
+      "question": "You have 8 eighths of a bar. After using three eighths, how many eighths remain?",
+      "options": ["8", "5", "6", "4"],
+      "answer": "5",
+      "explanation": "Subtract the counts of equal parts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-fractions-q5",
+      "question": "48 grapes are shared. One half go to Pia and one third to Ali. How many remain?",
+      "options": ["9", "7", "8", "11"],
+      "answer": "8",
+      "explanation": "Half and a third make five sixths. One sixth remains.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-maths-measures": [
+    {
+      "id": "c4-maths-measures-q1",
+      "question": "Convert 8 m 23 cm to centimetres.",
+      "options": ["823", "822", "824", "826"],
+      "answer": "823",
+      "explanation": "Multiply metres by 100, then add the extra centimetres.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-measures-q2",
+      "question": "A parcel weighs 8 kg 8 g. How many grams is that?",
+      "options": ["8009", "8011", "8008", "8007"],
+      "answer": "8008",
+      "explanation": "Each kilogram adds one thousand grams.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-measures-q3",
+      "question": "A full 8 L tank loses 450 mL. How many millilitres remain?",
+      "options": ["7549", "7550", "7551", "7553"],
+      "answer": "7550",
+      "explanation": "Convert litres to millilitres before subtracting.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-measures-q4",
+      "question": "8 identical 250 mL cups are filled. How many millilitres are used?",
+      "options": ["2003", "1999", "2000", "2001"],
+      "answer": "2000",
+      "explanation": "Multiply the number of cups by 250.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-measures-q5",
+      "question": "A 8 m ribbon is cut into 25 cm strips. How many complete strips fit?",
+      "options": ["33", "31", "35", "32"],
+      "answer": "32",
+      "explanation": "Four lengths of 25 cm fit in each metre.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-maths-time-money": [
+    {
+      "id": "c4-maths-time-money-q1",
+      "question": "A ride begins at 10:52 and ends at 11:15. How many minutes pass?",
+      "options": ["24", "26", "22", "23"],
+      "answer": "23",
+      "explanation": "It takes 8 minutes to reach 11, then fifteen more.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-time-money-q2",
+      "question": "Convert 8 hours and 12 minutes into minutes.",
+      "options": ["492", "491", "495", "493"],
+      "answer": "492",
+      "explanation": "Each hour contains sixty minutes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-time-money-q3",
+      "question": "Three notebooks cost ₹8 each. What is the bill in rupees?",
+      "options": ["24", "27", "25", "23"],
+      "answer": "24",
+      "explanation": "Multiply the unit price by three.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-time-money-q4",
+      "question": "You pay ₹100 for two pens priced at ₹8 each. How many rupees come back?",
+      "options": ["87", "83", "84", "85"],
+      "answer": "84",
+      "explanation": "Subtract the combined price of the two pens from 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-time-money-q5",
+      "question": "8 tickets cost ₹96. What is the price of five tickets at the same rate?",
+      "options": ["60", "61", "63", "59"],
+      "answer": "60",
+      "explanation": "Divide to find ₹12 per ticket, then multiply by five.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-maths-geometry": [
+    {
+      "id": "c4-maths-geometry-q1",
+      "question": "What kind of angle measures 39°?",
+      "options": ["Straight", "Right", "Acute", "Obtuse"],
+      "answer": "Acute",
+      "explanation": "The angle is between zero and ninety degrees.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-geometry-q2",
+      "question": "How many degrees are in 8 quarter turns altogether?",
+      "options": ["723", "719", "720", "721"],
+      "answer": "720",
+      "explanation": "Each quarter turn contributes ninety degrees.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-geometry-q3",
+      "question": "How many faces do 8 separate cubes have in total?",
+      "options": ["51", "47", "48", "49"],
+      "answer": "48",
+      "explanation": "Each cube has six faces.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-geometry-q4",
+      "question": "8 square flags are drawn separately. Counting each flag in turn, how many symmetry lines are there altogether?",
+      "options": ["31", "35", "32", "33"],
+      "answer": "32",
+      "explanation": "Each square has two diagonal and two other lines of symmetry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-geometry-q5",
+      "question": "A straight angle is split into 39° and a second angle. How large is the second angle?",
+      "options": ["140°", "144°", "141°", "142°"],
+      "answer": "141°",
+      "explanation": "Subtract the known angle from 180 degrees.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-maths-boundary": [
+    {
+      "id": "c4-maths-boundary-q1",
+      "question": "Rectangular plot labelled 11 metres by 4 metres. Diagram not to scale. How many metres of fence surround the plot?",
+      "options": ["31", "33", "29", "30"],
+      "answer": "30",
+      "explanation": "Add length and width and double the sum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-boundary-q2",
+      "question": "A square has sides of 8 cm. What is its perimeter in cm?",
+      "options": ["33", "35", "31", "32"],
+      "answer": "32",
+      "explanation": "Add all four equal sides.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-boundary-q3",
+      "question": "A grid has 4 rows and 11 columns of unit squares. How many squares cover it?",
+      "options": ["47", "44", "45", "43"],
+      "answer": "44",
+      "explanation": "Each row contains the same number of squares.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-boundary-q4",
+      "question": "A square has perimeter 40 m. What is its side length in metres?",
+      "options": ["9", "11", "13", "10"],
+      "answer": "10",
+      "explanation": "Divide the perimeter by four equal sides.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-boundary-q5",
+      "question": "A rectangle has perimeter 32 cm and width 4 cm. What is its length in cm?",
+      "options": ["12", "13", "11", "15"],
+      "answer": "12",
+      "explanation": "Half the perimeter equals the sum of length and width. Subtract the width.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-maths-data": [
+    {
+      "id": "c4-maths-data-q1",
+      "question": "Team points: Red 8, Blue 11, Gold 6. How many points did Red and Blue earn together in all?",
+      "options": ["22", "20", "18", "19"],
+      "answer": "19",
+      "explanation": "Read the two labelled bars and add their values.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-data-q2",
+      "question": "A key gives 4 votes per symbol. How many votes do 8 symbols show?",
+      "options": ["31", "35", "32", "33"],
+      "answer": "32",
+      "explanation": "Use the value of one symbol times the symbol count.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-maths-data-q3",
+      "question": "Two stalls sell 16 and 9 hats. How many more does the first sell?",
+      "options": ["6", "10", "7", "8"],
+      "answer": "7",
+      "explanation": "Subtract the second count from the first.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-data-q4",
+      "question": "24 books are split evenly among three shelves. What is the average number per shelf?",
+      "options": ["8", "9", "7", "11"],
+      "answer": "8",
+      "explanation": "Divide the total by the number of shelves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-maths-data-q5",
+      "question": "A survey has 40 replies. If 8 choose red and 16 choose blue, how many choose another colour?",
+      "options": ["15", "17", "16", "19"],
+      "answer": "16",
+      "explanation": "Subtract both named groups from the total.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-digits": [
+    {
+      "id": "c5-maths-digits-q1",
+      "question": "What is the value of the leftmost digit in 2,00,03,257?",
+      "options": ["20000001", "20000000", "19999999", "20000003"],
+      "answer": "20000000",
+      "explanation": "Multiply the digit by its place value.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-digits-q2",
+      "question": "What number is one more than 2,00,03,257?",
+      "options": ["20003261", "20003258", "20003257", "20003259"],
+      "answer": "20003258",
+      "explanation": "Increase the ones digit by one.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-digits-q3",
+      "question": "How many complete thousands fit in 2,00,03,257?",
+      "options": ["20002", "20003", "20006", "20004"],
+      "answer": "20003",
+      "explanation": "Ignore the last three places to count whole thousands.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-digits-q4",
+      "question": "Round 2,00,03,257 to the nearest hundred.",
+      "options": ["20003200", "20003400", "20003500", "20003300"],
+      "answer": "20003300",
+      "explanation": "The last two digits are below 50, so round down to the lower hundred.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-digits-q5",
+      "question": "Increase the hundreds digit of 2,00,03,257 by two. What is the new number?",
+      "options": ["20003456", "20003457", "20003460", "20003458"],
+      "answer": "20003457",
+      "explanation": "Two more hundreds add 200 to the number.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-operations": [
+    {
+      "id": "c5-maths-operations-q1",
+      "question": "9 trays hold 12 buns each. How many buns are there?",
+      "options": ["108", "107", "109", "111"],
+      "answer": "108",
+      "explanation": "Multiply the tray count by twelve.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-operations-q2",
+      "question": "81 cards go into 9 equal piles. How many are in each?",
+      "options": ["9", "8", "10", "12"],
+      "answer": "9",
+      "explanation": "Divide the total by nine.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-operations-q3",
+      "question": "Find the missing number in □ − 9 = 34.",
+      "options": ["43", "46", "42", "44"],
+      "answer": "43",
+      "explanation": "Add the amount subtracted back to 34.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-operations-q4",
+      "question": "Work out 6 + 3 × 9.",
+      "options": ["34", "32", "33", "36"],
+      "answer": "33",
+      "explanation": "Multiply first, then add six.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-operations-q5",
+      "question": "A shop packs 9 boxes of 16 clips and sells 23 clips. How many clips remain?",
+      "options": ["121", "122", "124", "120"],
+      "answer": "121",
+      "explanation": "Multiply the boxes by sixteen and subtract the clips sold.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-fractions": [
+    {
+      "id": "c5-maths-fractions-q1",
+      "question": "A strip of eight equal cells with the first 5 shaded. Which fraction of this strip is shaded?",
+      "options": ["5/8", "4/8", "5/9", "6/8"],
+      "answer": "5/8",
+      "explanation": "Count the shaded cells over all eight equal cells.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-fractions-q2",
+      "question": "Find three quarters of 36 counters.",
+      "options": ["26", "30", "27", "28"],
+      "answer": "27",
+      "explanation": "One quarter is the total divided by four. Triple that share.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-fractions-q3",
+      "question": "Fill the blank in 2/3 = □/27.",
+      "options": ["21", "18", "19", "17"],
+      "answer": "18",
+      "explanation": "The denominator was multiplied by the same factor as the numerator.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-fractions-q4",
+      "question": "You have 9 eighths of a bar. After using three eighths, how many eighths remain?",
+      "options": ["6", "9", "5", "7"],
+      "answer": "6",
+      "explanation": "Subtract the counts of equal parts.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-fractions-q5",
+      "question": "54 grapes are shared. One half go to Pia and one third to Ali. How many remain?",
+      "options": ["12", "10", "9", "8"],
+      "answer": "9",
+      "explanation": "Half and a third make five sixths. One sixth remains.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-measures": [
+    {
+      "id": "c5-maths-measures-q1",
+      "question": "Convert 9 m 23 cm to centimetres.",
+      "options": ["926", "924", "922", "923"],
+      "answer": "923",
+      "explanation": "Multiply metres by 100, then add the extra centimetres.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-measures-q2",
+      "question": "A parcel weighs 9 kg 8 g. How many grams is that?",
+      "options": ["9009", "9008", "9007", "9011"],
+      "answer": "9008",
+      "explanation": "Each kilogram adds one thousand grams.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-measures-q3",
+      "question": "A full 9 L tank loses 450 mL. How many millilitres remain?",
+      "options": ["8551", "8550", "8549", "8553"],
+      "answer": "8550",
+      "explanation": "Convert litres to millilitres before subtracting.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-measures-q4",
+      "question": "9 identical 250 mL cups are filled. How many millilitres are used?",
+      "options": ["2251", "2250", "2249", "2253"],
+      "answer": "2250",
+      "explanation": "Multiply the number of cups by 250.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-measures-q5",
+      "question": "A 9 m ribbon is cut into 25 cm strips. How many complete strips fit?",
+      "options": ["36", "37", "35", "39"],
+      "answer": "36",
+      "explanation": "Four lengths of 25 cm fit in each metre.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-time-money": [
+    {
+      "id": "c5-maths-time-money-q1",
+      "question": "A ride begins at 10:51 and ends at 11:15. How many minutes pass?",
+      "options": ["23", "27", "24", "25"],
+      "answer": "24",
+      "explanation": "It takes 9 minutes to reach 11, then fifteen more.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-time-money-q2",
+      "question": "Convert 9 hours and 12 minutes into minutes.",
+      "options": ["553", "552", "551", "555"],
+      "answer": "552",
+      "explanation": "Each hour contains sixty minutes.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-time-money-q3",
+      "question": "Three notebooks cost ₹9 each. What is the bill in rupees?",
+      "options": ["28", "27", "30", "26"],
+      "answer": "27",
+      "explanation": "Multiply the unit price by three.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-time-money-q4",
+      "question": "You pay ₹100 for two pens priced at ₹9 each. How many rupees come back?",
+      "options": ["82", "85", "83", "81"],
+      "answer": "82",
+      "explanation": "Subtract the combined price of the two pens from 100.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-time-money-q5",
+      "question": "9 tickets cost ₹108. What is the price of five tickets at the same rate?",
+      "options": ["63", "61", "59", "60"],
+      "answer": "60",
+      "explanation": "Divide to find ₹12 per ticket, then multiply by five.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-geometry": [
+    {
+      "id": "c5-maths-geometry-q1",
+      "question": "What kind of angle measures 40°?",
+      "options": ["Obtuse", "Acute", "Straight", "Right"],
+      "answer": "Acute",
+      "explanation": "The angle is between zero and ninety degrees.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-geometry-q2",
+      "question": "How many degrees are in 9 quarter turns altogether?",
+      "options": ["811", "809", "813", "810"],
+      "answer": "810",
+      "explanation": "Each quarter turn contributes ninety degrees.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-geometry-q3",
+      "question": "How many faces do 9 separate cubes have in total?",
+      "options": ["54", "53", "57", "55"],
+      "answer": "54",
+      "explanation": "Each cube has six faces.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-geometry-q4",
+      "question": "9 square flags are drawn separately. Counting each flag in turn, how many symmetry lines are there altogether?",
+      "options": ["35", "37", "36", "39"],
+      "answer": "36",
+      "explanation": "Each square has two diagonal and two other lines of symmetry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-geometry-q5",
+      "question": "A straight angle is split into 40° and a second angle. How large is the second angle?",
+      "options": ["141°", "140°", "139°", "143°"],
+      "answer": "140°",
+      "explanation": "Subtract the known angle from 180 degrees.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-boundary": [
+    {
+      "id": "c5-maths-boundary-q1",
+      "question": "Rectangular plot labelled 12 metres by 5 metres. Diagram not to scale. How many metres of fence surround the plot?",
+      "options": ["35", "37", "33", "34"],
+      "answer": "34",
+      "explanation": "Add length and width and double the sum.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-boundary-q2",
+      "question": "A square has sides of 9 cm. What is its perimeter in cm?",
+      "options": ["37", "36", "39", "35"],
+      "answer": "36",
+      "explanation": "Add all four equal sides.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-boundary-q3",
+      "question": "A grid has 5 rows and 12 columns of unit squares. How many squares cover it?",
+      "options": ["63", "61", "59", "60"],
+      "answer": "60",
+      "explanation": "Each row contains the same number of squares.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-boundary-q4",
+      "question": "A square has perimeter 44 m. What is its side length in metres?",
+      "options": ["14", "10", "12", "11"],
+      "answer": "11",
+      "explanation": "Divide the perimeter by four equal sides.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-boundary-q5",
+      "question": "A rectangle has perimeter 36 cm and width 5 cm. What is its length in cm?",
+      "options": ["13", "14", "16", "12"],
+      "answer": "13",
+      "explanation": "Half the perimeter equals the sum of length and width. Subtract the width.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-data": [
+    {
+      "id": "c5-maths-data-q1",
+      "question": "Team points: Red 9, Blue 12, Gold 7. How many points did Red and Blue earn together in all?",
+      "options": ["24", "22", "20", "21"],
+      "answer": "21",
+      "explanation": "Read the two labelled bars and add their values.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-data-q2",
+      "question": "A key gives 4 votes per symbol. How many votes do 9 symbols show?",
+      "options": ["35", "39", "37", "36"],
+      "answer": "36",
+      "explanation": "Use the value of one symbol times the symbol count.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-data-q3",
+      "question": "Two stalls sell 18 and 10 hats. How many more does the first sell?",
+      "options": ["9", "11", "8", "7"],
+      "answer": "8",
+      "explanation": "Subtract the second count from the first.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-data-q4",
+      "question": "27 books are split evenly among three shelves. What is the average number per shelf?",
+      "options": ["9", "10", "8", "12"],
+      "answer": "9",
+      "explanation": "Divide the total by the number of shelves.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-data-q5",
+      "question": "A survey has 45 replies. If 9 choose red and 18 choose blue, how many choose another colour?",
+      "options": ["18", "21", "17", "19"],
+      "answer": "18",
+      "explanation": "Subtract both named groups from the total.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-decimals": [
+    {
+      "id": "c5-maths-decimals-q1",
+      "question": "How many hundredths make 0.09?",
+      "options": ["12", "10", "8", "9"],
+      "answer": "9",
+      "explanation": "Multiply the decimal by one hundred.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-decimals-q2",
+      "question": "Write 93/100 as a decimal.",
+      "options": ["9.3", "0.093", "93", "0.93"],
+      "answer": "0.93",
+      "explanation": "Two digits go after the point for hundredths.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-decimals-q3",
+      "question": "A thermometer rises from 9.5°C to 13.5°C. What is the rise?",
+      "options": ["7°C", "3°C", "4°C", "5°C"],
+      "answer": "4°C",
+      "explanation": "Subtract the starting reading from the ending reading.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-decimals-q4",
+      "question": "Two bottles hold 9.25 L and 1.75 L. How many full litres is that altogether?",
+      "options": ["14", "10", "12", "11"],
+      "answer": "11",
+      "explanation": "The fractional parts make one whole litre.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-decimals-q5",
+      "question": "A track is 9.4 km long. After walking 2.4 km, how many kilometres remain?",
+      "options": ["8", "6", "7", "10"],
+      "answer": "7",
+      "explanation": "Subtract the matching tenths and then the whole kilometres.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-maths-factors": [
+    {
+      "id": "c5-maths-factors-q1",
+      "question": "Which is a factor of 28?",
+      "options": ["7", "6", "8", "9"],
+      "answer": "7",
+      "explanation": "Four times seven is 28.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-factors-q2",
+      "question": "Which is a positive multiple of 9?",
+      "options": ["45.5", "51", "54", "64"],
+      "answer": "54",
+      "explanation": "Nine times six is 54.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-maths-factors-q3",
+      "question": "Which number has exactly two positive factors?",
+      "options": ["1", "15", "13", "12"],
+      "answer": "13",
+      "explanation": "Only one and thirteen divide thirteen exactly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-factors-q4",
+      "question": "Which is the largest whole number that divides both 30 and 42?",
+      "options": ["7", "12", "6", "3"],
+      "answer": "6",
+      "explanation": "Both are multiples of six. Their remaining factors five and seven have no common factor above one.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-maths-factors-q5",
+      "question": "Two beacons flash together, then repeat every 6 and 8 seconds. When do both next flash together?",
+      "options": ["24 seconds", "18 seconds", "48 seconds", "14 seconds"],
+      "answer": "24 seconds",
+      "explanation": "Count multiples of eight until one is divisible by six.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-english-words": [
+    {
+      "id": "c4-english-words-q1",
+      "question": "Which word pairs with rain to describe a downpour?",
+      "options": ["Wide", "Tall", "Heavy", "Long"],
+      "answer": "Heavy",
+      "explanation": "Heavy rain means a lot of rain falls.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-words-q2",
+      "question": "I can ___ a drum across the field.",
+      "options": ["here", "hear", "hare", "hair"],
+      "answer": "hear",
+      "explanation": "Hear describes listening.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-words-q3",
+      "question": "Which word means nearly the same as tiny?",
+      "options": ["Small", "Loud", "Early", "Huge"],
+      "answer": "Small",
+      "explanation": "Tiny describes a very small size.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-words-q4",
+      "question": "Which word has a silent first letter?",
+      "options": ["Keep", "Kind", "Knee", "King"],
+      "answer": "Knee",
+      "explanation": "The k in knee is silent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-words-q5",
+      "question": "Which phrase fits a pupil promising to return a book?",
+      "options": [
+        "Make a promise",
+        "Do a promise",
+        "Bake a promise",
+        "Grow a promise"
+      ],
+      "answer": "Make a promise",
+      "explanation": "Make pairs with promise.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-english-nouns": [
+    {
+      "id": "c4-english-nouns-q1",
+      "question": "Which noun names a particular person?",
+      "options": ["pupil", "friend", "Meera", "teacher"],
+      "answer": "Meera",
+      "explanation": "A personal name is a proper noun.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-nouns-q2",
+      "question": "Which plural noun completes the notice? “All ___ must return their library cards on Friday.”",
+      "options": ["childs", "childrens", "childes", "children"],
+      "answer": "children",
+      "explanation": "All refers to the whole group. The plural of child is children.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-nouns-q3",
+      "question": "Which pronoun replaces “the players” as the subject?",
+      "options": ["It", "She", "He", "They"],
+      "answer": "They",
+      "explanation": "They can stand for several people.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-nouns-q4",
+      "question": "We waited for ___ hour.",
+      "options": ["two", "many", "an", "a"],
+      "answer": "an",
+      "explanation": "The h in hour is silent.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-nouns-q5",
+      "question": "I found a shell. ___ shell had a pink stripe.",
+      "options": ["An", "The", "Many", "Some"],
+      "answer": "The",
+      "explanation": "The listener now knows which shell.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-english-verbs": [
+    {
+      "id": "c4-english-verbs-q1",
+      "question": "Yesterday I ___ a note to school.",
+      "options": ["brought", "bringing", "brings", "bring"],
+      "answer": "brought",
+      "explanation": "Brought is the past of bring.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-verbs-q2",
+      "question": "Which word tells how in “The snail moved slowly”?",
+      "options": ["moved", "the", "slowly", "snail"],
+      "answer": "slowly",
+      "explanation": "Slowly describes the movement.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-verbs-q3",
+      "question": "The twins ___ skating right now.",
+      "options": ["was", "is", "are", "am"],
+      "answer": "are",
+      "explanation": "Twins is plural.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-verbs-q4",
+      "question": "Choose the adjective in “A smooth stone rolled.”",
+      "options": ["rolled", "stone", "a", "smooth"],
+      "answer": "smooth",
+      "explanation": "Smooth describes stone.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-verbs-q5",
+      "question": "Which sentence places the trip in the past?",
+      "options": [
+        "We will go by bus.",
+        "We went by bus.",
+        "We go by bus.",
+        "We are going by bus."
+      ],
+      "answer": "We went by bus.",
+      "explanation": "Went is the past form of go.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-english-sentences": [
+    {
+      "id": "c4-english-sentences-q1",
+      "question": "Which word explains a reason?",
+      "options": ["but", "or", "beneath", "because"],
+      "answer": "because",
+      "explanation": "Because introduces the reason.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-sentences-q2",
+      "question": "Which contraction means cannot?",
+      "options": ["won't", "can't", "don't", "isn't"],
+      "answer": "can't",
+      "explanation": "Can't is short for cannot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-sentences-q3",
+      "question": "Which mark ends a direct question?",
+      "options": ["Apostrophe", "Full stop", "Comma", "Question mark"],
+      "answer": "Question mark",
+      "explanation": "A question mark ends a direct question.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-sentences-q4",
+      "question": "The ball rolled beneath the bench. Where did it go?",
+      "options": [
+        "Inside the ball",
+        "Above the roof",
+        "Over the bench",
+        "Under the bench"
+      ],
+      "answer": "Under the bench",
+      "explanation": "Beneath means under.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-sentences-q5",
+      "question": "Arrange “the / rings / bell” as a statement.",
+      "options": [
+        "The rings bell.",
+        "The bell rings.",
+        "Bell the rings.",
+        "Rings the bell the."
+      ],
+      "answer": "The bell rings.",
+      "explanation": "The bell is the subject and rings is its verb.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-english-reading": [
+    {
+      "id": "c4-english-reading-q1",
+      "question": "“Bring a bottle for the walk.” What must each walker bring?",
+      "options": ["A bottle", "A spoon", "An umbrella", "A map"],
+      "answer": "A bottle",
+      "explanation": "The instruction names a bottle.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-reading-q2",
+      "question": "“Meet by the blue gate at four.” Which detail gives the place?",
+      "options": ["Four", "Meet", "Blue gate", "At"],
+      "answer": "Blue gate",
+      "explanation": "The gate identifies the meeting place.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-reading-q3",
+      "question": "“Painting moves from Room 2 to Room 6.” Where is painting now?",
+      "options": ["Room 2", "Room 6", "Both rooms", "Outside"],
+      "answer": "Room 6",
+      "explanation": "The word to introduces the new location.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-reading-q4",
+      "question": "Ira opened her card and beamed. Which feeling does beamed suggest?",
+      "options": ["Boredom", "Fear", "Anger", "Delight"],
+      "answer": "Delight",
+      "explanation": "Beamed means smiled brightly.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-reading-q5",
+      "question": "“Doors open at 9. Play starts at 10.” What happens first?",
+      "options": [
+        "The play finishes",
+        "Doors open",
+        "Play starts",
+        "Both happen together"
+      ],
+      "answer": "Doors open",
+      "explanation": "Nine comes before ten.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-english-dialogue": [
+    {
+      "id": "c4-english-dialogue-q1",
+      "question": "Which reply introduces a new pupil?",
+      "options": [
+        "Please shut the door.",
+        "See you tomorrow.",
+        "Hello, my name is Tara.",
+        "Thank you for lunch."
+      ],
+      "answer": "Hello, my name is Tara.",
+      "explanation": "Tara tells the listener her name.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-dialogue-q2",
+      "question": "Which line asks for a pencil politely?",
+      "options": [
+        "That pencil is mine now.",
+        "You draw well.",
+        "Could I borrow a pencil, please?",
+        "What a bright pencil!"
+      ],
+      "answer": "Could I borrow a pencil, please?",
+      "explanation": "Could I borrow and please make a request.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-english-dialogue-q3",
+      "question": "Which detail gives the place in an invitation?",
+      "options": ["At four", "Next week", "At the town hall", "On Monday"],
+      "answer": "At the town hall",
+      "explanation": "The hall names a location.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-dialogue-q4",
+      "question": "You stepped on someone's drawing. Which reply offers repair?",
+      "options": [
+        "Nice shoes!",
+        "That is a pencil.",
+        "I'm sorry. Can I help redraw it?",
+        "When is lunch?"
+      ],
+      "answer": "I'm sorry. Can I help redraw it?",
+      "explanation": "The speaker apologises and offers help.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-english-dialogue-q5",
+      "question": "Which reply accepts a party invitation?",
+      "options": [
+        "I can't attend.",
+        "Where is my coat?",
+        "Perhaps another day.",
+        "Thank you, I'd love to come."
+      ],
+      "answer": "Thank you, I'd love to come.",
+      "explanation": "The speaker agrees to attend.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-english-vocabulary": [
+    {
+      "id": "c5-english-vocabulary-q1",
+      "question": "Which word names a bus ticket price?",
+      "options": ["Fare", "Fear", "Fair", "Fire"],
+      "answer": "Fare",
+      "explanation": "Fare means the price of travel.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-vocabulary-q2",
+      "question": "The team was on cloud nine after winning. How did they feel?",
+      "options": ["Angry", "Lost", "Sleepy", "Delighted"],
+      "answer": "Delighted",
+      "explanation": "On cloud nine describes happiness.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-vocabulary-q3",
+      "question": "We put off the match until Friday. What happened?",
+      "options": [
+        "It was shortened.",
+        "It was postponed.",
+        "It started early.",
+        "It was cancelled forever."
+      ],
+      "answer": "It was postponed.",
+      "explanation": "Until Friday gives the new date.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-vocabulary-q4",
+      "question": "Which word means the opposite of scarce?",
+      "options": ["Rare", "Few", "Plentiful", "Limited"],
+      "answer": "Plentiful",
+      "explanation": "Scarce means in short supply.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-vocabulary-q5",
+      "question": "Which sentence uses fair to mean just?",
+      "options": [
+        "The fare was low.",
+        "She packed her fare.",
+        "Everyone got a fair turn.",
+        "We went to the fair."
+      ],
+      "answer": "Everyone got a fair turn.",
+      "explanation": "A fair turn gives everyone a reasonable chance.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-english-grammar": [
+    {
+      "id": "c5-english-grammar-q1",
+      "question": "Which word names a group of sailors?",
+      "options": ["Oar", "Deck", "Crew", "Mast"],
+      "answer": "Crew",
+      "explanation": "Crew names the people working aboard.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-grammar-q2",
+      "question": "Both teams ___ ready for the match.",
+      "options": ["is", "are", "was", "am"],
+      "answer": "are",
+      "explanation": "Both teams is plural.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-grammar-q3",
+      "question": "Choose the word showing ownership. “The players packed ___ boots.”",
+      "options": ["they're", "there", "their", "them"],
+      "answer": "their",
+      "explanation": "Their tells whose boots.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-grammar-q4",
+      "question": "Which version clearly says Lina helped?",
+      "options": [
+        "Asha thanked her because she helped.",
+        "She thanked Lina because she helped.",
+        "She thanked her because she helped.",
+        "Asha thanked Lina because Lina had helped."
+      ],
+      "answer": "Asha thanked Lina because Lina had helped.",
+      "explanation": "Repeating Lina leaves the helper clear.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-grammar-q5",
+      "question": "Which word describes how in “Our guests chatted happily”?",
+      "options": ["happily", "guests", "chatted", "our"],
+      "answer": "happily",
+      "explanation": "Happily describes the manner of chatting.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-english-voices": [
+    {
+      "id": "c5-english-voices-q1",
+      "question": "Which sentence uses passive voice?",
+      "options": [
+        "Rani repairs drums.",
+        "The drum was repaired by Rani.",
+        "Rani will repair it.",
+        "Rani repaired the drum."
+      ],
+      "answer": "The drum was repaired by Rani.",
+      "explanation": "The drum receives the action.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-voices-q2",
+      "question": "They ___ finished their posters already.",
+      "options": ["has", "was", "is", "have"],
+      "answer": "have",
+      "explanation": "They takes have in the present perfect.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-voices-q3",
+      "question": "Which form shows a past action in progress?",
+      "options": ["has read", "reads", "will read", "was reading"],
+      "answer": "was reading",
+      "explanation": "Was reading shows an ongoing action in the past.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-voices-q4",
+      "question": "Change “The artist carved two birds” into passive voice.",
+      "options": [
+        "Two birds carved the artist.",
+        "The artist was carving two birds.",
+        "Two birds were carved by the artist.",
+        "Two birds are carving."
+      ],
+      "answer": "Two birds were carved by the artist.",
+      "explanation": "The birds receive the action and were keeps past tense.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-voices-q5",
+      "question": "Choose the active version of “The cup was lifted by Neel.”",
+      "options": [
+        "Neel lifted the cup.",
+        "The cup lifted Neel.",
+        "Neel lifts the cup.",
+        "Neel will lift the cup."
+      ],
+      "answer": "Neel lifted the cup.",
+      "explanation": "Neel did the lifting in the past.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-english-speech": [
+    {
+      "id": "c5-english-speech-q1",
+      "question": "Which sentence quotes exact words?",
+      "options": [
+        "Tia enjoyed swimming.",
+        "Tia asked about the pool.",
+        "Tia said that she could swim.",
+        "Tia said, “I can swim.”"
+      ],
+      "answer": "Tia said, “I can swim.”",
+      "explanation": "Quotation marks enclose Tia's words.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-speech-q2",
+      "question": "Mohan said yesterday, “I am ready.” Who does I refer to?",
+      "options": ["Nobody", "Every listener", "The reader", "Mohan"],
+      "answer": "Mohan",
+      "explanation": "I stands for the person speaking.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-speech-q3",
+      "question": "Which reports “Please close the door,” said Pia to me?",
+      "options": [
+        "Pia asked where the door was.",
+        "Pia closed it yesterday.",
+        "Pia said the door had vanished.",
+        "Pia asked me to close the door."
+      ],
+      "answer": "Pia asked me to close the door.",
+      "explanation": "Asked me to reports her request.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-speech-q4",
+      "question": "On Monday Ali said, “I'll return tomorrow.” Which day did he mean?",
+      "options": ["Tuesday", "Wednesday", "Monday", "Sunday"],
+      "answer": "Tuesday",
+      "explanation": "Tomorrow was the day after Monday.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-speech-q5",
+      "question": "Choose the reported question with statement word order.",
+      "options": [
+        "She asked did where the bell.",
+        "She asked where was the bell.",
+        "She asked where the bell was.",
+        "She asked was where bell."
+      ],
+      "answer": "She asked where the bell was.",
+      "explanation": "Where is followed by the subject then the verb.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-english-reading": [
+    {
+      "id": "c5-english-reading-q1",
+      "question": "“Volunteers planted 20 trees on Sunday.” Which detail tells when?",
+      "options": ["On Sunday", "Volunteers", "Twenty", "Trees"],
+      "answer": "On Sunday",
+      "explanation": "Sunday identifies the day.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-reading-q2",
+      "question": "Which is a prediction?",
+      "options": [
+        "Eight players attended.",
+        "The whistle blew at four.",
+        "The team may win tomorrow.",
+        "The score was two goals."
+      ],
+      "answer": "The team may win tomorrow.",
+      "explanation": "May win describes a possible future.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-reading-q3",
+      "question": "The 9:00 bus runs daily except Friday. When does it skip the trip?",
+      "options": ["Monday", "Tuesday", "Sunday", "Friday"],
+      "answer": "Friday",
+      "explanation": "Except excludes Friday.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-reading-q4",
+      "question": "Which headline best matches a report about a new village library opening?",
+      "options": [
+        "Teams draw match",
+        "Village opens library",
+        "River rises again",
+        "School closes gate"
+      ],
+      "answer": "Village opens library",
+      "explanation": "Both the place and main event match.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-reading-q5",
+      "question": "“Could you send us the missing map?” Why did the writer write?",
+      "options": [
+        "To announce a race",
+        "To request an item",
+        "To invite a guest",
+        "To describe the weather"
+      ],
+      "answer": "To request an item",
+      "explanation": "The question politely asks for the map.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-english-messages": [
+    {
+      "id": "c5-english-messages-q1",
+      "question": "Which greeting best suits a formal letter to a named teacher?",
+      "options": ["Hiya pal!", "Yo!", "Dear Ms Roy,", "Hey buddy!"],
+      "answer": "Dear Ms Roy,",
+      "explanation": "A title and surname suit a formal request.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-messages-q2",
+      "question": "Choose the correct preposition. “Please reply ___ Monday.”",
+      "options": ["inside", "at", "on", "under"],
+      "answer": "on",
+      "explanation": "Use on with a named day.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-english-messages-q3",
+      "question": "Which subject best describes a request to use the hall for a concert?",
+      "options": [
+        "Just asking",
+        "Hello there",
+        "Things",
+        "Request to use hall for concert"
+      ],
+      "answer": "Request to use hall for concert",
+      "explanation": "The subject gives the action and purpose.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-messages-q4",
+      "question": "___ the hall was small, everyone found a seat.",
+      "options": ["Although", "Across", "During", "Under"],
+      "answer": "Although",
+      "explanation": "Although links a contrast.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-english-messages-q5",
+      "question": "Pick the correct article. “Please send ___ invitation.”",
+      "options": ["an", "two", "a", "many"],
+      "answer": "an",
+      "explanation": "Invitation starts with a vowel sound.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-plant-life": [
+    {
+      "id": "c4-science-plant-life-quiz-1",
+      "question": "Which part takes water from soil?",
+      "options": ["Petals", "Roots", "Fruit"],
+      "answer": "Roots",
+      "explanation": "Roots absorb water from the soil.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-plant-life-quiz-2",
+      "question": "Which gas does a leaf use to make sugars?",
+      "options": ["Oxygen only", "Carbon dioxide", "Helium"],
+      "answer": "Carbon dioxide",
+      "explanation": "Green parts use carbon dioxide during photosynthesis.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-plant-life-quiz-3",
+      "question": "Which feature helps a lotus catch light at a pond surface?",
+      "options": ["Broad floating leaves", "A woody trunk", "Long spines"],
+      "answer": "Broad floating leaves",
+      "explanation": "The flat leaves spread out on the water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-plant-life-quiz-4",
+      "question": "A cactus survives a dry spell. Where is much of its water stored?",
+      "options": ["Dry spines", "Thick stem", "Flower tips"],
+      "answer": "Thick stem",
+      "explanation": "Its fleshy stem stores water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-plant-life-quiz-5",
+      "question": "Which pair makes a fair test of light?",
+      "options": [
+        "Same water and soil, different light",
+        "Different seeds and pots",
+        "Different water and soil"
+      ],
+      "answer": "Same water and soil, different light",
+      "explanation": "Changing one condition makes comparison easier.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-animal-adaptations": [
+    {
+      "id": "c4-science-animal-adaptations-quiz-1",
+      "question": "Which organ takes oxygen from water in a fish?",
+      "options": ["Gills", "Feathers", "Beak"],
+      "answer": "Gills",
+      "explanation": "Water passes over the gills.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-animal-adaptations-quiz-2",
+      "question": "Which stage follows a caterpillar?",
+      "options": ["Adult frog", "Pupa", "Egg"],
+      "answer": "Pupa",
+      "explanation": "The larva develops inside a pupa before adulthood.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-animal-adaptations-quiz-3",
+      "question": "Which feature pushes water as a duck paddles?",
+      "options": ["Webbed feet", "Wing colour", "Beak tip"],
+      "answer": "Webbed feet",
+      "explanation": "Webbing makes each foot a broader paddle.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-animal-adaptations-quiz-4",
+      "question": "A brown insect rests on brown bark. What may help it go unseen?",
+      "options": ["Migration", "Metamorphosis", "Camouflage"],
+      "answer": "Camouflage",
+      "explanation": "Similar colours can make its outline hard to spot.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-animal-adaptations-quiz-5",
+      "question": "A tadpole and fish both have gills. Which clue suggests the tadpole is changing into a frog?",
+      "options": ["It needs oxygen", "Legs begin to grow", "It moves in water"],
+      "answer": "Legs begin to grow",
+      "explanation": "Growing legs are a visible stage in a frog’s life cycle.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-digestion": [
+    {
+      "id": "c4-science-digestion-quiz-1",
+      "question": "Which teeth grind a roti into small pieces?",
+      "options": ["Incisors", "Molars", "Canines"],
+      "answer": "Molars",
+      "explanation": "Molars have broad chewing surfaces.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-digestion-quiz-2",
+      "question": "Where does a bite go immediately after the food pipe?",
+      "options": ["Stomach", "Mouth", "Small intestine"],
+      "answer": "Stomach",
+      "explanation": "The food pipe carries food to the stomach.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-digestion-quiz-3",
+      "question": "Most digested nutrients enter the blood from which organ?",
+      "options": ["Tongue", "Food pipe", "Small intestine"],
+      "answer": "Small intestine",
+      "explanation": "The lining of the small intestine absorbs nutrients.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-digestion-quiz-4",
+      "question": "Which food adds a good source of protein to rice?",
+      "options": ["Dal", "Cooking oil", "Sugar"],
+      "answer": "Dal",
+      "explanation": "Pulses supply protein for growth and repair.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-digestion-quiz-5",
+      "question": "Why does chewing help digestion?",
+      "options": [
+        "It replaces the stomach",
+        "Smaller pieces expose more surface",
+        "Teeth absorb all nutrients"
+      ],
+      "answer": "Smaller pieces expose more surface",
+      "explanation": "Digestive juices can reach more of the food.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-clothing": [
+    {
+      "id": "c4-science-clothing-quiz-1",
+      "question": "Which fibre grows around a seed?",
+      "options": ["Cotton", "Silk", "Wool"],
+      "answer": "Cotton",
+      "explanation": "Cotton fibres surround the plant’s seeds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-clothing-quiz-2",
+      "question": "Which process twists fibres into yarn?",
+      "options": ["Washing", "Dyeing", "Spinning"],
+      "answer": "Spinning",
+      "explanation": "Spinning joins and twists fibres.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-clothing-quiz-3",
+      "question": "What slows heat loss inside a woollen layer?",
+      "options": ["Water dripping through", "Trapped air", "Shiny colour"],
+      "answer": "Trapped air",
+      "explanation": "Still air slows the transfer of heat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-clothing-quiz-4",
+      "question": "Which material property is helpful for a towel?",
+      "options": ["Absorbency", "Brittleness", "Transparency"],
+      "answer": "Absorbency",
+      "explanation": "A towel takes in water.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-clothing-quiz-5",
+      "question": "Which test compares absorption most fairly?",
+      "options": [
+        "Different sizes and equal drops",
+        "Equal cloth sizes and equal drops",
+        "Equal cloth sizes and unequal drops"
+      ],
+      "answer": "Equal cloth sizes and equal drops",
+      "explanation": "Keeping size and water amount fixed lets the fabric vary.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-materials": [
+    {
+      "id": "c4-science-materials-quiz-1",
+      "question": "Which sample spreads to fill a closed jar?",
+      "options": ["Air", "Pebble", "Ice cube"],
+      "answer": "Air",
+      "explanation": "A gas spreads through the available space.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-materials-quiz-2",
+      "question": "Water turns into ice. What is the change called?",
+      "options": ["Condensation", "Freezing", "Melting"],
+      "answer": "Freezing",
+      "explanation": "Liquid water becomes solid.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-materials-quiz-3",
+      "question": "Which material will ordinary filter paper trap from muddy water?",
+      "options": ["Water molecules", "Large soil particles", "Dissolved salt"],
+      "answer": "Large soil particles",
+      "explanation": "Particles larger than the holes stay behind.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-materials-quiz-4",
+      "question": "Why does salt remain when salt water dries?",
+      "options": [
+        "Water evaporates",
+        "Salt freezes first",
+        "Salt changes into water"
+      ],
+      "answer": "Water evaporates",
+      "explanation": "The water leaves as vapour while salt stays.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-materials-quiz-5",
+      "question": "A metal lid over warm water gathers drops. Which change formed them?",
+      "options": ["Freezing", "Condensation", "Melting"],
+      "answer": "Condensation",
+      "explanation": "Water vapour cools into liquid.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-forces": [
+    {
+      "id": "c4-science-forces-quiz-1",
+      "question": "Which force pulls a dropped chalk stick towards the ground?",
+      "options": ["Magnetism", "Gravity", "Muscle force"],
+      "answer": "Gravity",
+      "explanation": "Gravity pulls objects towards Earth.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-forces-quiz-2",
+      "question": "What does friction oppose when a box slides?",
+      "options": ["The room’s light", "Sliding motion", "The box’s colour"],
+      "answer": "Sliding motion",
+      "explanation": "Friction resists relative motion between surfaces.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-forces-quiz-3",
+      "question": "Which object stores energy because it is stretched?",
+      "options": ["Loose paper", "Still water glass", "Rubber band"],
+      "answer": "Rubber band",
+      "explanation": "Stretching an elastic band stores energy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-forces-quiz-4",
+      "question": "Which push does mechanical work on a crate?",
+      "options": [
+        "A push against an unmoving crate",
+        "A push that moves it forwards",
+        "Two pushes with no movement"
+      ],
+      "answer": "A push that moves it forwards",
+      "explanation": "The crate moves in the direction of the applied force.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-forces-quiz-5",
+      "question": "Why can a gentle ramp need a smaller push to reach the same shelf?",
+      "options": [
+        "Gravity disappears",
+        "The load travels farther",
+        "The load loses mass"
+      ],
+      "answer": "The load travels farther",
+      "explanation": "Raising the load over a longer distance can reduce the force.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-environment": [
+    {
+      "id": "c4-science-environment-quiz-1",
+      "question": "Which is the producer in a grassland chain?",
+      "options": ["Grass", "Frog", "Grasshopper"],
+      "answer": "Grass",
+      "explanation": "A green plant makes food using light.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-environment-quiz-2",
+      "question": "In leaf → caterpillar, what does the arrow mean?",
+      "options": [
+        "They weigh the same",
+        "Energy passes to the caterpillar",
+        "The leaf eats the caterpillar"
+      ],
+      "answer": "Energy passes to the caterpillar",
+      "explanation": "The eater receives energy from its food.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-environment-quiz-3",
+      "question": "Which organisms help break down dead leaves?",
+      "options": ["Fungi", "Butterflies only", "Deer only"],
+      "answer": "Fungi",
+      "explanation": "Fungi are decomposers.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-environment-quiz-4",
+      "question": "Turning a used jar into a pencil holder is which action?",
+      "options": ["Mining", "Reuse", "Burning"],
+      "answer": "Reuse",
+      "explanation": "The jar is used again without making new glass.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-environment-quiz-5",
+      "question": "If grasshoppers disappear, which animal loses a direct food source in grass → grasshopper → frog?",
+      "options": ["Grass", "Sun", "Frog"],
+      "answer": "Frog",
+      "explanation": "The frog eats the grasshopper directly.",
+      "difficulty": "hard"
+    }
+  ],
+  "c4-science-earth-sky": [
+    {
+      "id": "c4-science-earth-sky-quiz-1",
+      "question": "What lights the Moon’s bright face?",
+      "options": ["Sunlight", "Light made by Moon rocks", "Streetlights"],
+      "answer": "Sunlight",
+      "explanation": "The Moon reflects sunlight.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-earth-sky-quiz-2",
+      "question": "Which motion takes close to one day?",
+      "options": [
+        "Moon circling Earth",
+        "Earth spinning once",
+        "Earth circling the Sun"
+      ],
+      "answer": "Earth spinning once",
+      "explanation": "One rotation takes about 24 hours.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c4-science-earth-sky-quiz-3",
+      "question": "What makes the shadow of a book?",
+      "options": [
+        "Book makes darkness flow",
+        "Book blocks light",
+        "Air stops moving"
+      ],
+      "answer": "Book blocks light",
+      "explanation": "An opaque object prevents light reaching the surface behind it.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-earth-sky-quiz-4",
+      "question": "Which object orbits Earth naturally?",
+      "options": ["Moon", "Mars", "Sun"],
+      "answer": "Moon",
+      "explanation": "The Moon is Earth’s natural satellite.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c4-science-earth-sky-quiz-5",
+      "question": "Why does a place move from daylight into night?",
+      "options": [
+        "The Sun stops shining",
+        "Earth turns",
+        "The Moon covers Earth every night"
+      ],
+      "answer": "Earth turns",
+      "explanation": "Earth’s rotation carries the place away from the sunlit side.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-plant-reproduction": [
+    {
+      "id": "c5-science-plant-reproduction-quiz-1",
+      "question": "Which flower part receives pollen?",
+      "options": ["Root tip", "Stigma", "Petal edge"],
+      "answer": "Stigma",
+      "explanation": "Pollen lands on the stigma.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-plant-reproduction-quiz-2",
+      "question": "Which flower structures develop into seeds after fertilisation?",
+      "options": ["Ovules", "Petals", "Sepals"],
+      "answer": "Ovules",
+      "explanation": "Fertilised ovules develop into seeds.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-plant-reproduction-quiz-3",
+      "question": "Which condition helps a bean seed begin growing?",
+      "options": ["No oxygen", "Suitable warmth", "Deep frost"],
+      "answer": "Suitable warmth",
+      "explanation": "Germination needs suitable warmth, moisture and oxygen.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-plant-reproduction-quiz-4",
+      "question": "What usually appears first as a bean germinates?",
+      "options": ["Flower", "Fruit", "Young root"],
+      "answer": "Young root",
+      "explanation": "The young root emerges and anchors the seedling.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-plant-reproduction-quiz-5",
+      "question": "A burr sticks to a sock. Which dispersal method does this model?",
+      "options": [
+        "Carrying on animal fur",
+        "Explosive splitting",
+        "Floating on water"
+      ],
+      "answer": "Carrying on animal fur",
+      "explanation": "Hooks catch on passing surfaces.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-animal-survival": [
+    {
+      "id": "c5-science-animal-survival-quiz-1",
+      "question": "Which word fits an animal that eats both seeds and insects?",
+      "options": ["Herbivore only", "Producer", "Omnivore"],
+      "answer": "Omnivore",
+      "explanation": "It eats plant and animal foods.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-animal-survival-quiz-2",
+      "question": "Why must a dolphin surface?",
+      "options": [
+        "To collect soil",
+        "To fill its gills",
+        "To breathe with lungs"
+      ],
+      "answer": "To breathe with lungs",
+      "explanation": "A dolphin breathes air.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-animal-survival-quiz-3",
+      "question": "Which action is migration?",
+      "options": [
+        "A flock travels seasonally to another region",
+        "A butterfly emerges from its pupa",
+        "A bird hops to a feeder"
+      ],
+      "answer": "A flock travels seasonally to another region",
+      "explanation": "Migration involves a regular journey between regions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-animal-survival-quiz-4",
+      "question": "What happens to activity during hibernation?",
+      "options": [
+        "It drops greatly",
+        "It stays at sprint level",
+        "It constantly increases"
+      ],
+      "answer": "It drops greatly",
+      "explanation": "Reduced activity conserves energy.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-animal-survival-quiz-5",
+      "question": "Grass → mouse → owl joins seeds → mouse → owl. Which consumer directly eats both plant foods here?",
+      "options": ["Grass", "Owl", "Mouse"],
+      "answer": "Mouse",
+      "explanation": "Both arrows point from plant food to the mouse.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-body-health": [
+    {
+      "id": "c5-science-body-health-quiz-1",
+      "question": "Which structure protects the brain?",
+      "options": ["Rib cage", "Skull", "Kneecap"],
+      "answer": "Skull",
+      "explanation": "The skull encloses the brain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-body-health-quiz-2",
+      "question": "Where does oxygen move from air into the blood?",
+      "options": ["Bones", "Stomach lining", "Air sacs in lungs"],
+      "answer": "Air sacs in lungs",
+      "explanation": "Gas exchange takes place across the thin walls near air sacs.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-body-health-quiz-3",
+      "question": "Which organ pumps blood to muscles?",
+      "options": ["Spinal cord", "Lungs", "Heart"],
+      "answer": "Heart",
+      "explanation": "The heart pushes blood through blood vessels.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-body-health-quiz-4",
+      "question": "What allows two bones to move relative to each other?",
+      "options": ["Taste bud", "Air sac", "Joint"],
+      "answer": "Joint",
+      "explanation": "A movable joint connects bones and permits movement.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-body-health-quiz-5",
+      "question": "Why do breathing and pulse often rise during running?",
+      "options": [
+        "All joints close",
+        "Bones stop supporting weight",
+        "Muscles need more oxygen"
+      ],
+      "answer": "Muscles need more oxygen",
+      "explanation": "More oxygen enters the lungs and is carried in the blood.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-resources": [
+    {
+      "id": "c5-science-resources-quiz-1",
+      "question": "Which change is weathering?",
+      "options": [
+        "Wind carries loose sand away",
+        "A rock cracks into fragments",
+        "A stream deposits silt"
+      ],
+      "answer": "A rock cracks into fragments",
+      "explanation": "Weathering breaks rock down in place.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-resources-quiz-2",
+      "question": "What supplies humus to soil?",
+      "options": [
+        "Decaying plant and animal remains",
+        "Solid metal tools",
+        "Plastic sheets"
+      ],
+      "answer": "Decaying plant and animal remains",
+      "explanation": "Organic remains break down to form humus.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-resources-quiz-3",
+      "question": "Which soil often lets water pass fastest?",
+      "options": ["Heavy clay", "Solid rock without cracks", "Sandy soil"],
+      "answer": "Sandy soil",
+      "explanation": "Larger gaps between sand grains allow quick drainage.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-resources-quiz-4",
+      "question": "Which energy source can be renewed naturally on a human timescale?",
+      "options": ["Coal", "Petroleum", "Wind"],
+      "answer": "Wind",
+      "explanation": "Movement of air is renewed naturally.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-resources-quiz-5",
+      "question": "Clay and sand receive equal water. More drains from sand. Which inference fits?",
+      "options": [
+        "The sand sample retained less water",
+        "Clay has no spaces",
+        "The sand created water"
+      ],
+      "answer": "The sand sample retained less water",
+      "explanation": "With equal inputs, greater drainage means less water remains.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-environmental-change": [
+    {
+      "id": "c5-science-environmental-change-quiz-1",
+      "question": "Which change is soil erosion?",
+      "options": [
+        "A rock cracks but stays in place",
+        "Rain carries soil down a slope",
+        "A seed forms a root"
+      ],
+      "answer": "Rain carries soil down a slope",
+      "explanation": "Erosion moves material to another place.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-environmental-change-quiz-2",
+      "question": "What can happen when a drain fills with litter?",
+      "options": [
+        "Rainfall stops",
+        "Water becomes pure",
+        "Water flow is blocked"
+      ],
+      "answer": "Water flow is blocked",
+      "explanation": "Litter can obstruct the drain.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-environmental-change-quiz-3",
+      "question": "Which event is a flood?",
+      "options": [
+        "River water spreads over normally dry fields",
+        "A pond stays within its banks",
+        "A tree sheds leaves"
+      ],
+      "answer": "River water spreads over normally dry fields",
+      "explanation": "Floodwater covers land that is usually dry.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-environmental-change-quiz-4",
+      "question": "What is a drought?",
+      "options": [
+        "A sudden ground shake",
+        "A prolonged shortage of water",
+        "One cloudy morning"
+      ],
+      "answer": "A prolonged shortage of water",
+      "explanation": "Drought lasts over time and causes water shortages.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-environmental-change-quiz-5",
+      "question": "Why can vegetation reduce erosion?",
+      "options": [
+        "Roots help bind soil particles",
+        "Roots remove all water",
+        "Leaves stop Earth rotating"
+      ],
+      "answer": "Roots help bind soil particles",
+      "explanation": "Roots hold soil, reducing how much washes away.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-space": [
+    {
+      "id": "c5-science-space-quiz-1",
+      "question": "Which planet is a rocky inner planet?",
+      "options": ["Mars", "Neptune", "Saturn"],
+      "answer": "Mars",
+      "explanation": "Mars orbits inside the outer giant planets.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-space-quiz-2",
+      "question": "What lies between the Sun and Moon during a lunar eclipse?",
+      "options": ["Earth", "Jupiter", "Mercury"],
+      "answer": "Earth",
+      "explanation": "Earth casts its shadow onto the Moon.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-space-quiz-3",
+      "question": "Which planet is a gas giant?",
+      "options": ["Mercury", "Saturn", "Venus"],
+      "answer": "Saturn",
+      "explanation": "Saturn and Jupiter are gas giants.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-space-quiz-4",
+      "question": "Why are eclipses less frequent than Moon phases?",
+      "options": [
+        "The Moon’s orbit is tilted",
+        "The Moon produces light sometimes",
+        "Earth stops rotating"
+      ],
+      "answer": "The Moon’s orbit is tilted",
+      "explanation": "The bodies rarely line up closely enough.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-space-quiz-5",
+      "question": "A shadow falls from the Moon onto part of Earth. What event is possible there?",
+      "options": ["Solar eclipse", "Lunar eclipse", "Annual revolution"],
+      "answer": "Solar eclipse",
+      "explanation": "The Moon blocks some sunlight from reaching that part of Earth.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-matter": [
+    {
+      "id": "c5-science-matter-quiz-1",
+      "question": "Which particle model best represents a liquid?",
+      "options": [
+        "Close particles sliding past each other",
+        "Widely separated stationary particles",
+        "Particles locked into rows"
+      ],
+      "answer": "Close particles sliding past each other",
+      "explanation": "A liquid flows while its particles remain near one another.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-matter-quiz-2",
+      "question": "Which material passes through ordinary filter paper when dissolved in water?",
+      "options": ["Coarse sand", "Salt", "Large pebbles"],
+      "answer": "Salt",
+      "explanation": "Dissolved salt travels with water through the pores.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-matter-quiz-3",
+      "question": "Which change forms a new substance?",
+      "options": ["Ice melting", "Iron rusting", "Water freezing"],
+      "answer": "Iron rusting",
+      "explanation": "Rust has different properties from iron.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-matter-quiz-4",
+      "question": "Which step changes water vapour back into liquid?",
+      "options": [
+        "Crushing it",
+        "Cooling to condense it",
+        "Filtering through paper"
+      ],
+      "answer": "Cooling to condense it",
+      "explanation": "Cooling vapour can form liquid droplets.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-matter-quiz-5",
+      "question": "A solution dries and leaves crystals. Which material left as vapour in a salt-water mixture?",
+      "options": ["Filter paper", "Salt", "Water"],
+      "answer": "Water",
+      "explanation": "Water evaporated while salt remained.",
+      "difficulty": "hard"
+    }
+  ],
+  "c5-science-machines": [
+    {
+      "id": "c5-science-machines-quiz-1",
+      "question": "Where does a lever turn?",
+      "options": ["Load label", "Fulcrum", "Rope end only"],
+      "answer": "Fulcrum",
+      "explanation": "The fulcrum is the pivot.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-machines-quiz-2",
+      "question": "What is the main benefit of one fixed pulley with an ideal rope?",
+      "options": [
+        "Changes pull direction",
+        "Removes the load’s weight",
+        "Multiplies energy"
+      ],
+      "answer": "Changes pull direction",
+      "explanation": "Pulling down can lift a load up.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "c5-science-machines-quiz-3",
+      "question": "Which force can warm surfaces as they rub?",
+      "options": ["Buoyancy", "Friction", "Gravity alone"],
+      "answer": "Friction",
+      "explanation": "Friction transfers some energy to heat.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-machines-quiz-4",
+      "question": "Which sequence describes a battery-powered fan?",
+      "options": [
+        "Motion → sunlight → chemical",
+        "Heat → gravity → sound only",
+        "Chemical → electrical → motion"
+      ],
+      "answer": "Chemical → electrical → motion",
+      "explanation": "The battery supplies electrical energy to the motor.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "c5-science-machines-quiz-5",
+      "question": "An ideal ramp requires a smaller force for the same lift. What increases?",
+      "options": [
+        "Load mass",
+        "Final height by definition",
+        "Distance along the ramp"
+      ],
+      "answer": "Distance along the ramp",
+      "explanation": "A longer path trades distance for force.",
+      "difficulty": "hard"
+    }
   ]
 }
