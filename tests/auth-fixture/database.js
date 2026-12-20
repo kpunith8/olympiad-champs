@@ -63,6 +63,13 @@ export function neon() {
         },
       ];
 
+    if (query.includes("practice_checks")) {
+      if (query.includes("INSERT INTO practice_checks"))
+        return [{ id: values[0] }];
+
+      return [];
+    }
+
     return [];
   };
 }

@@ -28,11 +28,12 @@ test("guests can learn, finish five questions and revisit their completion", asy
     await expect(page.getByText(/the answer is/i)).toBeVisible();
     if (index < 4)
       await expect(
-        page.getByRole("button", { name: "Next question →" }),
+        page.getByRole("button", { name: "Next", exact: true }),
       ).toBeVisible();
     await page
       .getByRole("button", {
-        name: index === 4 ? "Finish topic" : /Next question/,
+        name: index === 4 ? "Finish topic" : "Next",
+        exact: true,
       })
       .click();
   }
@@ -66,6 +67,35 @@ test("an invalid class in the address falls back to class 1", async ({
   ).toBeVisible();
 });
 
+test("guest learning is limited to classes 1 and 2", async ({ page }) => {
+  await page.goto("/learn");
+  const classNav = page.getByRole("navigation", { name: "Choose class" });
+
+  await expect(classNav.getByRole("link")).toHaveCount(2);
+  await expect(
+    classNav.getByRole("link", { name: "Class 1", exact: true }),
+  ).toBeVisible();
+  await expect(
+    classNav.getByRole("link", { name: "Class 2", exact: true }),
+  ).toBeVisible();
+  await expect(
+    classNav.getByRole("link", { name: "Class 3", exact: true }),
+  ).toHaveCount(0);
+
+  await page.goto("/learn?class=5&subject=maths");
+  await expect(
+    page.getByRole("heading", { name: "Class 1 · Maths" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Open sample paper" }),
+  ).toHaveCount(0);
+
+  await page.goto("/learn/c3-english-homophones");
+  await expect(page).toHaveURL(/\/learn$/);
+  await page.goto("/learn/papers/4/maths");
+  await expect(page).toHaveURL(/\/learn$/);
+});
+
 test("guest progress is separated by class", async ({ page }) => {
   await page.goto("/learn?class=1&subject=maths");
   await page.evaluate(() =>
@@ -96,7 +126,8 @@ test("unavailable browser storage shows a retryable error", async ({
     await page.getByRole("button", { name: "Show answer" }).click();
     await page
       .getByRole("button", {
-        name: index === 4 ? "Finish topic" : /Next question/,
+        name: index === 4 ? "Finish topic" : "Next",
+        exact: true,
       })
       .click();
   }
@@ -150,7 +181,7 @@ test("an interrupted quiz can be resumed in the same browser tab", async ({
   await page.goto("/learn/c1-maths-numbers");
   await page.getByRole("button", { name: /take a quiz/i }).click();
   await page.getByRole("button", { name: "Show answer" }).click();
-  await page.getByRole("button", { name: /next question/i }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   await page.getByRole("radio").first().check();
   await page.reload();
   await expect(
@@ -178,7 +209,7 @@ test("quiz feedback survives reload and a completed quiz can be repeated", async
   );
 
   for (let i = 0; i < 4; i++) {
-    await page.getByRole("button", { name: /next question/i }).click();
+    await page.getByRole("button", { name: "Next", exact: true }).click();
     await page.getByRole("button", { name: "Show answer" }).click();
   }
 
@@ -228,7 +259,8 @@ test("completion explains when the tab draft could not be cleared", async ({
     await page.getByRole("button", { name: "Show answer" }).click();
     await page
       .getByRole("button", {
-        name: i === 4 ? "Finish topic" : /next question/i,
+        name: i === 4 ? "Finish topic" : "Next",
+        exact: true,
       })
       .click();
   }
@@ -254,13 +286,12 @@ test("lesson ideas remain visible and readable on a narrow screen", async ({
   ).toBe(true);
 });
 
-test("students can open new class-specific lessons and start their quizzes", async ({
+test("guests can open class 1 and 2 lessons and start their quizzes", async ({
   page,
 }) => {
   for (const [grade, subject, slug, title] of [
     [1, "maths", "jumps", "Addition on a number line"],
     [2, "science", "rocks", "Rocks and their mineral clues"],
-    [3, "english", "homophones", "Homophones in context"],
   ] as const) {
     await page.goto(`/learn?class=${grade}&subject=${subject}`);
     await page.getByRole("link", { name: new RegExp(title) }).click();
@@ -271,26 +302,15 @@ test("students can open new class-specific lessons and start their quizzes", asy
   }
 });
 
-test("upper-primary learners can open a sample paper, lesson and practice session", async ({
+test("sample papers require a signed-in learner in that class", async ({
   page,
 }) => {
-  for (const [grade, subject] of [
-    [4, "maths"],
-    [5, "science"],
-  ] as const) {
-    await page.goto(`/learn?class=${grade}&subject=${subject}`);
-    await page.getByRole("link", { name: "Open sample paper" }).click();
-    await expect(
-      page.getByRole("heading", { name: /sample paper/i }),
-    ).toBeVisible();
-    await expect(page.locator(".paper-questions > li").first()).toBeVisible();
-    await expect(page.locator(".paper-questions img").first()).toBeAttached();
-    await page.getByRole("link", { name: /All topics/ }).click();
-    await page.locator(".learn-topic-card").first().click();
-    await page.getByRole("button", { name: /Take a quiz/i }).click();
-    await expect(page.getByText("Question 1 of 5")).toBeVisible();
-    await page.goto(`/practice/${grade}?subject=${subject}`);
-    await page.getByRole("button", { name: "Start practice" }).click();
-    await expect(page.getByRole("radio").first()).toBeVisible();
-  }
+  await page.goto("/learn/papers/5/science");
+  await expect(page).toHaveURL(/\/learn$/);
+  await expect(
+    page.getByRole("heading", { name: "Class 1 · Maths" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Open sample paper" }),
+  ).toHaveCount(0);
 });

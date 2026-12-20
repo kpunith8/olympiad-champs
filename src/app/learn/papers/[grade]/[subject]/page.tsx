@@ -41,7 +41,7 @@ export default async function SamplePaper({
 
   const viewer = await learningViewer();
 
-  if (viewer.signedIn && viewer.selectedClass !== Number(grade))
+  if (!viewer.signedIn || viewer.selectedClass !== Number(grade))
     redirect("/learn");
 
   const questions = await loadSamplePaper(grade, subject);

@@ -1,19 +1,9 @@
 import Link from "next/link";
 import { LogoutLink } from "@kinde-oss/kinde-auth-nextjs/components";
 import { Trophy } from "lucide-react";
+import { DashboardNav, type DashboardNavKey } from "@/components/dashboard-nav";
 
-const links = [
-  { label: "Dashboard", href: "/dashboard", key: "dashboard" },
-  { label: "Practice", href: "/dashboard/practice", key: "practice" },
-  { label: "Learning & tests", href: "/learn", key: "learning" },
-  { label: "Settings", href: "/settings", key: "settings" },
-] as const;
-
-export function DashboardHeader({
-  active,
-}: {
-  active: (typeof links)[number]["key"];
-}) {
+export function DashboardHeader({ active }: { active: DashboardNavKey }) {
   return (
     <header className="dashboard-header">
       <Link
@@ -28,17 +18,7 @@ export function DashboardHeader({
           Champs
         </span>
       </Link>
-      <nav aria-label="Dashboard navigation">
-        {links.map((link) => (
-          <Link
-            key={link.key}
-            href={link.href}
-            aria-current={active === link.key ? "page" : undefined}
-          >
-            {link.label}
-          </Link>
-        ))}
-      </nav>
+      <DashboardNav active={active} />
       <LogoutLink className="dashboard-logout">Log Out</LogoutLink>
     </header>
   );

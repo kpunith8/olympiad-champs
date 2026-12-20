@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { LearningTopics } from "@/components/learning-topics";
+import { isGuestLearningClass } from "@/lib/learning-config";
 import { topics } from "@/lib/learning-content";
 import { isPaperClass } from "@/lib/sample-papers";
 import { getClass } from "@/server/learning/profile";
@@ -10,6 +11,7 @@ import "./learning.css";
 const classes = [...new Set(topics.map((topic) => topic.classNumber))].sort(
   (a, b) => a - b,
 );
+const guestClasses = classes.filter(isGuestLearningClass);
 const subjects = ["maths", "science", "english"];
 
 export const dynamic = "force-dynamic";
@@ -22,7 +24,7 @@ export default async function LearnPage({
   const query = await searchParams;
   const identity = await learningIdentity();
   const requestedClass = Number(query.class);
-  const guestClass = classes.includes(requestedClass) ? requestedClass : 1;
+  const guestClass = isGuestLearningClass(requestedClass) ? requestedClass : 1;
   const selectedSubject = subjects.includes(query.subject || "")
     ? query.subject!
     : "maths";
@@ -64,7 +66,7 @@ export default async function LearnPage({
           <div className="learn-filters" aria-label="Choose learning content">
             {!identity.signedIn && (
               <nav aria-label="Choose class">
-                {classes.map((n) => (
+                {guestClasses.map((n) => (
                   <Link
                     key={n}
                     aria-current={selectedClass === n ? "page" : undefined}

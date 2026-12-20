@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useEffect, useRef, useState, useTransition } from "react";
 import type { QuizQuestion } from "@/lib/learning-content";
 import { saveGuestCompletion } from "@/lib/learning-storage";
@@ -177,11 +178,8 @@ export function LearningQuiz({
           passing score.
         </p>
         <button type="button" className="dashboard-primary" onClick={beginQuiz}>
-          {done
-            ? "Try quiz again →"
-            : hasDraft
-              ? "Resume quiz →"
-              : "Take a quiz →"}
+          {done ? "Try quiz again" : hasDraft ? "Resume quiz" : "Take a quiz"}
+          <ArrowRight size={18} aria-hidden="true" />
         </button>
         <p>Your place is kept in this browser tab when possible.</p>
         {storageUnavailable && (
@@ -207,6 +205,7 @@ export function LearningQuiz({
           </p>
         )}
         <Link href={backHref} className="dashboard-primary">
+          <ArrowLeft size={18} aria-hidden="true" />
           All topics
         </Link>
       </section>
@@ -344,11 +343,16 @@ export function LearningQuiz({
             disabled={pending}
             onClick={next}
           >
-            {pending
-              ? "Saving…"
-              : index === questions.length - 1
-                ? "Finish topic"
-                : "Next question →"}
+            {pending ? (
+              "Saving…"
+            ) : index === questions.length - 1 ? (
+              "Finish topic"
+            ) : (
+              <>
+                Next
+                <ArrowRight size={18} aria-hidden="true" />
+              </>
+            )}
           </button>
         </div>
       )}

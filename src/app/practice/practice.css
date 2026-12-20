@@ -8,28 +8,97 @@
 .practice-header {
   max-width: 1200px;
   margin: auto;
-  min-height: 76px;
+  min-height: 64px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 4px 16px;
+  padding: 10px 0;
   border-bottom: 2px solid var(--ink);
   font-weight: 800;
 }
 
 .practice-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
   color: var(--ink);
   text-decoration: none;
 }
 
 .practice-header > span {
-  font-size: 14px;
+  font-size: 13px;
 }
 
 .practice-intro,
 .practice-workspace {
   max-width: 1100px;
   margin: 0 auto;
+}
+
+.practice-gate {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: clamp(48px, 8vw, 96px) 0 40px;
+}
+
+.practice-gate-card {
+  padding: clamp(24px, 5vw, 40px);
+  background: #fffaf2;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+}
+
+.practice-gate-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.practice-gate h1 {
+  max-width: 560px;
+  margin: 10px 0 14px;
+  font-size: clamp(32px, 6vw, 48px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+
+.practice-gate-card > p:not(.practice-kicker):not(.practice-gate-note) {
+  max-width: 46ch;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.practice-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.practice-gate-actions .login-button,
+.practice-gate-actions .start-button {
+  min-height: 48px;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.practice-gate-note {
+  margin: 20px 0 0;
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .practice-intro {
@@ -103,7 +172,9 @@
 
 .practice-primary:disabled,
 .practice-secondary:disabled {
-  opacity: 0.48;
+  background: #ece3d4;
+  border-color: #d3c7b4;
+  color: #665f55;
   cursor: not-allowed;
 }
 
@@ -395,7 +466,7 @@
 
 .practice-navigation {
   display: flex;
-  justify-content: flex-start;
+  justify-content: space-between;
   gap: 12px;
   margin-top: 32px;
 }
@@ -405,14 +476,7 @@
   font-size: 14px;
 }
 
-@media (max-width: 700px) {
-  .practice-header {
-    align-items: flex-start;
-    flex-direction: column;
-    justify-content: center;
-    padding: 12px 0;
-  }
-
+@media (max-width: 880px) {
   .practice-card {
     grid-template-columns: 1fr;
   }
@@ -421,9 +485,32 @@
     border-left: 0;
     border-top: 1px solid #e2d5bb;
   }
+}
+
+@media (max-width: 700px) {
+  .practice-intro {
+    padding: 28px 0 40px;
+  }
+
+  .practice-workspace {
+    padding-top: 22px;
+  }
+
+  .practice-actions > button {
+    flex: 1 1 136px;
+    padding-inline: 12px;
+    font-size: 15px;
+  }
+
+  .practice-options label {
+    flex: 1 1 calc(50% - 5px);
+  }
 
   .practice-navigation {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 24px;
   }
 }
 

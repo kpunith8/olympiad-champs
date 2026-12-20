@@ -7,7 +7,7 @@ export async function saveClass(formData: FormData) {
   const owner = await subject();
   const value = formData.get("class");
 
-  if (typeof value !== "string" || !/^(?:[1-9]|10)$/.test(value))
+  if (typeof value !== "string" || !/^[1-5]$/.test(value))
     redirect("/settings?error=invalid");
 
   try {

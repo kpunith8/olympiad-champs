@@ -4,7 +4,7 @@ import * as Select from "@radix-ui/react-select";
 import { Check, ChevronDown, ChevronUp } from "lucide-react";
 import "./choice-select.css";
 
-type Choice = { value: string; label: string };
+type Choice = { value: string; label: string; disabled?: boolean };
 
 export function ChoiceSelect({
   id,
@@ -55,6 +55,7 @@ export function ChoiceSelect({
                 className="choice-select-item"
                 key={option.value}
                 value={option.value}
+                disabled={option.disabled}
               >
                 <Select.ItemText>{option.label}</Select.ItemText>
                 <Select.ItemIndicator className="choice-select-check">

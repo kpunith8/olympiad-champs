@@ -1,11 +1,9 @@
 import Image from "next/image";
-import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
   Brain,
   Calculator,
-  ChevronDown,
   FlaskConical,
   Lightbulb,
   Target,
@@ -13,12 +11,9 @@ import {
 } from "lucide-react";
 import { PatternDemo } from "@/components/pattern-demo";
 import { AuthActions } from "@/components/auth-actions";
-import { practiceClasses, subjects } from "@/lib/practice-questions";
+import { SiteHeader } from "@/components/site-header";
 import { getKindeServerSession } from "@kinde-oss/kinde-auth-nextjs/server";
 import { redirect } from "next/navigation";
-
-const classes = Array.from({ length: 10 }, (_, index) => index + 1);
-const practiceGrades = practiceClasses.map(Number);
 
 async function hasActiveSession() {
   const configured =
@@ -42,77 +37,7 @@ export default async function Home() {
 
   return (
     <>
-      <header className="site-header">
-        <a className="brand" href="#top" aria-label="Olympiad Champs home">
-          <Trophy className="brand-mark" aria-hidden="true" />
-          <span>
-            Olympiad
-            <br />
-            Champs
-          </span>
-        </a>
-        <nav aria-label="Main navigation">
-          <details className="nav-menu">
-            <summary>
-              Classes <ChevronDown size={16} />
-            </summary>
-            <div className="dropdown">
-              {classes.map((item) =>
-                practiceGrades.includes(item) ? (
-                  <Link href={`/learn?class=${item}`} key={item}>
-                    Class {item}
-                  </Link>
-                ) : (
-                  <a href="#availability" key={item}>
-                    Class {item} · coming soon
-                  </a>
-                ),
-              )}
-            </div>
-          </details>
-          <details className="nav-menu">
-            <summary>
-              Subjects <ChevronDown size={16} />
-            </summary>
-            <div className="dropdown">
-              <Link href="/learn?subject=maths">Maths</Link>
-              <Link href="/learn?subject=science">Science</Link>
-              <Link href="/learn?subject=english">English</Link>
-            </div>
-          </details>
-          <a href="#how-it-works">How It Works</a>
-          <details className="nav-menu">
-            <summary>
-              Practice <ChevronDown size={16} />
-            </summary>
-            <div className="dropdown">
-              {practiceGrades.flatMap((grade) =>
-                subjects.map((subject) => {
-                  const label = subject[0].toUpperCase() + subject.slice(1);
-
-                  return (
-                    <Link
-                      key={`${grade}-${subject}`}
-                      href={
-                        subject === "maths"
-                          ? `/practice/${grade}`
-                          : `/practice/${grade}?subject=${subject}`
-                      }
-                    >
-                      Class {grade} {label}
-                    </Link>
-                  );
-                }),
-              )}
-            </div>
-          </details>
-          <Link href="/learn">Learn</Link>
-          <a href="#for-families">For Parents</a>
-        </nav>
-        <div className="header-actions">
-          <AuthActions />
-        </div>
-      </header>
+      <SiteHeader authActions={<AuthActions />} />
       <main id="top" className="landing-page">
         <section className="hero" aria-labelledby="hero-heading">
           <div className="hero-copy">
@@ -246,9 +171,10 @@ export default async function Home() {
         <section className="availability" id="availability">
           <h2>Practice by class</h2>
           <p>
-            Guests can practise Maths, Science and English for Classes 1 to 5.
-            Sign in to save progress to your account. Explore printable sample
-            papers for Classes 4 and 5 in Learn.
+            Guests can explore lessons and practise Maths, Science and English
+            for Classes 1 and 2. Sign in and choose your class in settings to
+            unlock Classes 3 to 5, including printable sample papers for Classes
+            4 and 5 in Learn.
           </p>
         </section>
       </main>

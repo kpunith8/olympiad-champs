@@ -28,17 +28,26 @@ export type PracticeQuestion = {
   };
 };
 
-export const subjects = ["maths", "science", "english"] as const;
+import {
+  guestPracticeClasses,
+  isGuestPracticeClass,
+  isPracticeClass,
+  practiceClasses,
+  subjects,
+  type GuestPracticeClass,
+  type PracticeClass,
+  type Subject,
+} from "./practice-config";
 
-export type Subject = (typeof subjects)[number];
+export {
+  guestPracticeClasses,
+  isGuestPracticeClass,
+  isPracticeClass,
+  practiceClasses,
+  subjects,
+};
 
-export const practiceClasses = ["1", "2", "3", "4", "5"] as const;
-
-export type PracticeClass = (typeof practiceClasses)[number];
-
-export function isPracticeClass(value: string): value is PracticeClass {
-  return (practiceClasses as readonly string[]).includes(value);
-}
+export type { GuestPracticeClass, PracticeClass, Subject };
 
 const questionLoaders: Record<
   PracticeClass,
