@@ -46,10 +46,10 @@ test("class 1 practice offers feedback and a worked example", async ({
     "Question 1 of 2",
   );
   await expect(
-    page.getByRole("button", { name: "Next question" }),
+    page.getByRole("button", { name: "Next", exact: true }),
   ).toBeDisabled();
   await expect(
-    page.getByRole("button", { name: "Next question" }),
+    page.getByRole("button", { name: "Next", exact: true }),
   ).not.toContainText("2 of 2");
   await page.getByRole("radio", { name: "12", exact: true }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
@@ -62,7 +62,7 @@ test("class 1 practice offers feedback and a worked example", async ({
     page.getByRole("radio", { name: "12", exact: true }).locator(".."),
   ).toHaveClass(/incorrect/);
   await expect(
-    page.getByRole("button", { name: "Next question" }),
+    page.getByRole("button", { name: "Next", exact: true }),
   ).toBeEnabled();
   await expect(page.getByText("8 + 2 = 10")).not.toBeVisible();
   await expect(page.locator(".practice-confetti")).toHaveCount(0);
@@ -77,7 +77,7 @@ test("class 1 practice offers feedback and a worked example", async ({
     "aria-hidden",
     "true",
   );
-  await page.getByRole("button", { name: "Next question" }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   await expect(page.getByText(/4, 6, 8, 10/)).toBeVisible();
 });
 
@@ -91,7 +91,7 @@ test("class 2 has its own worked maths examples on mobile", async ({
   await page.getByRole("radio", { name: "72", exact: true }).check();
   await page.getByRole("button", { name: "Check answer" }).click();
   await expect(page.getByText("60 + 12 = 72")).toBeVisible();
-  await page.getByRole("button", { name: "Next question" }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   await expect(page.getByText(/3 hundreds, 4 tens and 6 ones/i)).toBeVisible();
   expect(
     await page.evaluate(
@@ -124,58 +124,21 @@ test("science and English previews select the right class and subject", async ({
   await expect(page.getByText(/She.*replace Asha/)).toBeVisible();
 });
 
-test("figure sequence answers have visible shapes and accessible descriptions", async ({
-  page,
-}) => {
-  await page.goto("/practice/3?subject=science");
-  await restoreQuestions(page, 3, "science", ["c3-science-visual-sequence-01"]);
-  await page.getByRole("button", { name: "Start practice" }).click();
-  await expect(
-    page.getByRole("img", { name: /filled circle.*outline circle/i }),
-  ).toBeVisible();
-  await page.getByRole("radio", { name: /C.*filled circle/i }).check();
-  await page.getByRole("button", { name: "Check answer" }).click();
-  await expect(page.getByText(/next figure is a filled circle/i)).toBeVisible();
-});
-
-test("a new session displays a visible picture with an accessible description", async ({
-  page,
-}) => {
-  await page.goto("/practice/3");
-  await page.getByRole("button", { name: "Start practice" }).click();
-  const picture = page.locator(".practice-question img");
-
-  await expect(picture).toBeVisible();
-  await expect(picture).toHaveAttribute("alt", /.+/);
-  expect(
-    await picture.evaluate((image: HTMLImageElement) => image.naturalWidth),
-  ).toBeGreaterThan(0);
-});
-
-test("Class 3 displays an accessible clock and its worked answer", async ({
-  page,
-}) => {
-  await page.goto("/practice/3");
-  await page.evaluate(() => {
-    sessionStorage.setItem(
-      "practice-draft:v1:guest:3:maths",
-      JSON.stringify({
-        version: 1,
-        order: [{ id: "c3-maths-clock-01", version: 1 }],
-        index: 0,
-        responses: {},
-        sessionId: "",
-        pending: null,
+test("guest practice is limited to classes 1 and 2", async ({ page }) => {
+  for (const grade of [3, 4, 5]) {
+    await page.goto(`/practice/${grade}`);
+    await expect(
+      page.getByRole("heading", {
+        name: `Class ${grade} practice is for signed-in learners`,
       }),
-    );
-  });
-  await page.getByRole("button", { name: "Start practice" }).click();
-  await expect(
-    page.getByRole("img", { name: /short hand is just past 8/i }),
-  ).toBeVisible();
-  await page.getByRole("radio", { name: "8:15" }).check();
-  await page.getByRole("button", { name: "Check answer" }).click();
-  await expect(page.getByText(/15 minutes past the hour/)).toBeVisible();
+    ).toBeVisible();
+    await expect(
+      page.getByRole("button", { name: "Start practice" }),
+    ).toHaveCount(0);
+  }
+
+  await expect(page.getByRole("link", { name: "Log In" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Sign Up" })).toBeVisible();
 });
 
 test("solution unlocks navigation and the last question must be opened before finishing", async ({
@@ -186,7 +149,8 @@ test("solution unlocks navigation and the last question must be opened before fi
 
   for (let i = 1; i <= 35; i++) {
     const next = page.getByRole("button", {
-      name: i === 35 ? "Finish practice" : "Next question",
+      name: i === 35 ? "Finish practice" : "Next",
+      exact: true,
     });
 
     await expect(next).toBeDisabled();
@@ -211,7 +175,7 @@ test("Class 2 visual analogy has accessible choices and a worked solution", asyn
 
   for (let i = 0; i < 2; i++) {
     await page.getByRole("button", { name: "Show solution" }).click();
-    await page.getByRole("button", { name: "Next question" }).click();
+    await page.getByRole("button", { name: "Next", exact: true }).click();
   }
 
   await expect(
@@ -229,8 +193,8 @@ test("Class 2 visual analogy has accessible choices and a worked solution", asyn
       () => document.documentElement.scrollWidth <= innerWidth,
     ),
   ).toBe(true);
-  await page.getByRole("button", { name: "Previous question" }).click();
-  await page.getByRole("button", { name: "Next question" }).click();
+  await page.getByRole("button", { name: "Previous", exact: true }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   await expect(page.getByRole("status")).toContainText("That’s right");
 });
 
@@ -263,7 +227,7 @@ test("each session shuffles its order while keeping the visual example near the 
       }),
     );
     await page.getByRole("button", { name: "Show solution" }).click();
-    await page.getByRole("button", { name: "Next question" }).click();
+    await page.getByRole("button", { name: "Next", exact: true }).click();
 
     if (
       !(await page
@@ -271,7 +235,7 @@ test("each session shuffles its order while keeping the visual example near the 
         .isVisible())
     ) {
       await page.getByRole("button", { name: "Show solution" }).click();
-      await page.getByRole("button", { name: "Next question" }).click();
+      await page.getByRole("button", { name: "Next", exact: true }).click();
     }
 
     await expect(
@@ -290,7 +254,7 @@ test("an interrupted preview resumes its question and checked answer in the same
   await page.goto("/practice/1");
   await page.getByRole("button", { name: "Start practice" }).click();
   await page.getByRole("button", { name: "Show solution" }).click();
-  await page.getByRole("button", { name: "Next question" }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   const prompt = await page.locator("#question-title").innerText();
 
   await page.getByRole("radio").first().check();

@@ -35,6 +35,10 @@ test("visitors can explore the sample and navigate the page", async ({
   await expect(
     page.getByRole("link", { name: "Class 2", exact: true }),
   ).toBeVisible();
+  await expect(page.locator('a[href="/learn?class=3"]')).toHaveCount(0);
+  await expect(
+    page.getByRole("link", { name: "For Parents", exact: true }),
+  ).toHaveCount(0);
 });
 
 test("the sample remains usable on a narrow screen", async ({ page }) => {
@@ -108,14 +112,45 @@ test("landing class and subject menus open the selected learning content", async
   ).toBeVisible();
 });
 
-test("guest practice menu offers every available class and subject", async ({
+test("mobile landing navigation opens from a sticky menu button", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+
+  await expect(
+    page.getByRole("navigation", { name: "Main navigation" }),
+  ).toBeHidden();
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await expect(page.getByRole("button", { name: "Close menu" })).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "For Parents", exact: true }),
+  ).toHaveCount(0);
+
+  await page.getByRole("button", { name: "Subjects" }).click();
+  await page.getByRole("link", { name: "Science", exact: true }).click();
+  await expect(page).toHaveURL(/\/learn\?subject=science/);
+
+  await page.goto("/");
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await page.evaluate(() => window.scrollTo(0, 500));
+  expect(
+    await page
+      .locator(".site-header")
+      .evaluate((element) => Math.round(element.getBoundingClientRect().top)),
+  ).toBe(0);
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("button", { name: "Open menu" })).toBeVisible();
+});
+
+test("guest practice menu offers only class 1 and 2 subjects", async ({
   page,
 }) => {
   await page.goto("/");
   await page.getByText("Practice", { exact: true }).click();
-  await expect(page.locator('a[href^="/practice/"]')).toHaveCount(15);
+  await expect(page.locator('a[href^="/practice/"]')).toHaveCount(6);
 
-  for (const grade of [1, 2, 3, 4, 5]) {
+  for (const grade of [1, 2]) {
     for (const subject of ["Maths", "Science", "English"]) {
       await expect(
         page.getByRole("link", {
@@ -126,5 +161,11 @@ test("guest practice menu offers every available class and subject", async ({
     }
   }
 
-  await expect(page.getByText(/Guests can practise Maths/)).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Class 3 Maths", exact: true }),
+  ).toHaveCount(0);
+  await expect(page.getByText("Sign in to unlock Classes 3–5.")).toBeVisible();
+  await expect(
+    page.getByText(/Guests can explore lessons and practise Maths/),
+  ).toBeVisible();
 });

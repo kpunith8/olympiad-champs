@@ -5,8 +5,8 @@
 .dashboard-header {
   display: flex;
   align-items: center;
-  gap: 32px;
-  padding: 18px max(4%, calc((100% - 1180px) / 2));
+  gap: 24px;
+  padding: 14px max(4%, calc((100% - 1180px) / 2));
   background: #fffdf7;
   border-bottom: 1px solid #09268d33;
 }
@@ -15,6 +15,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  flex: none;
   font-size: 20px;
   font-weight: 900;
   line-height: 0.9;
@@ -29,38 +30,51 @@
 
 .dashboard-header nav {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 24px;
+  gap: 4px;
   margin-left: auto;
   font-weight: 700;
   font-size: 15px;
 }
 
 .dashboard-header nav a {
-  padding: 10px 0;
-}
-
-.dashboard-header nav a[aria-current] {
-  text-decoration: underline;
-  text-decoration-color: var(--pink);
-  text-decoration-thickness: 3px;
-  text-underline-offset: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .dashboard-header nav a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  background: #fff0c5;
+}
+
+.dashboard-header nav a[aria-current] {
+  background: var(--yellow);
+  color: var(--ink);
+  font-weight: 800;
 }
 
 .dashboard-logout {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
   border: 2px solid var(--ink);
-  border-radius: 14px;
-  padding: 10px 17px;
+  border-radius: 999px;
+  padding: 8px 16px;
   min-height: 44px;
   font-size: 14px;
   font-weight: 800;
   white-space: nowrap;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .dashboard-logout:hover {
@@ -310,26 +324,66 @@
   box-shadow: 0 4px 14px #09268d25;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 860px) {
   .dashboard-header {
     flex-wrap: wrap;
-    gap: 14px;
-    padding: 16px 20px;
-  }
-
-  .dashboard-header nav {
-    order: 3;
-    width: 100%;
-    gap: 20px;
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    white-space: nowrap;
+    gap: 10px 16px;
+    padding: 12px max(4%, 16px);
   }
 
   .dashboard-logout {
     margin-left: auto;
   }
 
+  .dashboard-header nav {
+    order: 3;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    width: 100%;
+    margin-left: 0;
+    padding: 4px;
+    background: #f4e8d6;
+    border-radius: 999px;
+  }
+
+  .dashboard-header nav a {
+    padding: 8px 6px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-header {
+    gap: 8px;
+    padding: 10px 16px 8px;
+  }
+
+  .dashboard-header nav {
+    display: flex;
+    gap: 2px;
+    width: calc(100% + 32px);
+    margin-inline: -16px;
+    padding: 4px 16px 6px;
+    overflow-x: auto;
+    background: transparent;
+    border-radius: 0;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .dashboard-header nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .dashboard-header nav a {
+    flex: none;
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 760px) {
   .dashboard-main {
     padding: 26px 20px 56px;
   }
@@ -365,7 +419,26 @@
   }
 
   .dashboard-journey-list > div {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px 14px;
+    align-items: center;
+  }
+
+  .dashboard-journey-list > div > svg {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .dashboard-journey-list > div > div {
+    grid-column: 2;
+    min-width: 0;
+  }
+
+  .dashboard-journey-action {
+    grid-column: 2;
+    justify-self: start;
+    margin-left: 0;
   }
 }
 
@@ -385,7 +458,11 @@
 }
 
 .settings-panel h1 {
-  font-size: 32px;
+  font-size: clamp(28px, 5vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-transform: none;
   margin: 0 0 12px;
 }
 
@@ -514,7 +591,30 @@
 
 @media (max-width: 500px) {
   .activity-heading {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 12px;
+  }
+
+  .activity-heading > div {
+    display: contents;
+  }
+
+  .activity-heading h3 {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .activity-heading .activity-total {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    align-self: start;
+  }
+
+  .activity-heading p {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
 
   .dashboard-activity .activity-week {

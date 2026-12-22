@@ -47,6 +47,44 @@ test("guests stay on the landing page with sign-in and sign-up", async ({
   await expect(page).toHaveURL("http://127.0.0.1:3101/");
   await expect(page.getByRole("link", { name: "Log In" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Sign Up" })).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "For Parents", exact: true }),
+  ).toHaveCount(0);
+});
+
+test("settings offers classes 1 to 5 and disables classes 6 to 10", async ({
+  page,
+  context,
+}) => {
+  await context.addCookies([
+    {
+      name: "fixture-session",
+      value: "signed-in",
+      url: "http://127.0.0.1:3101",
+    },
+  ]);
+  await goto(page, "/settings");
+  await expect(
+    page.getByText(
+      "Lessons, practice and sample papers are available for Classes 1 to 5. Classes 6 to 10 are coming soon.",
+    ),
+  ).toBeVisible();
+  await page.getByRole("combobox", { name: "Your class" }).click();
+
+  for (const grade of [1, 2, 3, 4, 5]) {
+    await expect(
+      page.getByRole("option", { name: `Class ${grade}`, exact: true }),
+    ).not.toHaveAttribute("aria-disabled", "true");
+  }
+
+  for (const grade of [6, 7, 8, 9, 10]) {
+    await expect(
+      page.getByRole("option", {
+        name: `Class ${grade} · coming soon`,
+        exact: true,
+      }),
+    ).toHaveAttribute("aria-disabled", "true");
+  }
 });
 
 test("logout from settings returns to the landing page", async ({

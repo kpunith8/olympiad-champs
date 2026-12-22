@@ -13,7 +13,7 @@ async function showAllAnswers(page: Page) {
   for (let i = 0; i < 5; i++) {
     await page.getByRole("button", { name: "Show answer" }).click();
     if (i < 4)
-      await page.getByRole("button", { name: /Next question/ }).click();
+      await page.getByRole("button", { name: "Next", exact: true }).click();
   }
 }
 
@@ -122,7 +122,7 @@ test("quiz drafts stay separate for each signed-in learner in one tab", async ({
   await goto(page, "/learn/c1-maths-numbers");
   await page.getByRole("button", { name: /take a quiz/i }).click();
   await page.getByRole("button", { name: "Show answer" }).click();
-  await page.getByRole("button", { name: /next question/i }).click();
+  await page.getByRole("button", { name: "Next", exact: true }).click();
   await cookie(context, "fixture-owner", "draft-owner-b");
   await goto(page, "/learn/c1-maths-numbers");
   await page.getByRole("button", { name: /take a quiz/i }).click();
@@ -137,17 +137,22 @@ test("quiz drafts stay separate for each signed-in learner in one tab", async ({
   ).toBeVisible();
 });
 
-test("learning shows a loading shell while authentication is slow", async ({
+test("slow authentication keeps the signed-in navigation visible without a guest header flash", async ({
   page,
   context,
 }) => {
-  await goto(page, "/learn");
   await cookie(context, "fixture-session", "signed-in");
+  await goto(page, "/dashboard");
   await cookie(context, "fixture-auth-delay", "yes");
-  await goto(page, "/learn", { waitUntil: "commit" });
-  await expect(page.getByText("Loading…", { exact: true })).toBeVisible({
-    timeout: 4000,
-  });
+  await page
+    .getByRole("navigation", { name: "Dashboard navigation" })
+    .getByRole("link", { name: "Learning & tests" })
+    .click();
+  await page.waitForTimeout(500);
+  await expect(
+    page.getByRole("navigation", { name: "Dashboard navigation" }),
+  ).toBeVisible();
+  await expect(page.locator(".learn-guest-header")).toHaveCount(0);
   await expect(
     page.getByRole("heading", { name: "Let’s learn something new" }),
   ).toBeVisible({ timeout: 15000 });
@@ -197,4 +202,23 @@ test("sample papers follow the signed-in learner’s selected class", async ({
   await expect(
     page.getByRole("heading", { name: "Class 5 · Maths sample paper" }),
   ).toBeVisible();
+});
+
+test("signed-in learners can open lessons for their selected upper-primary class", async ({
+  page,
+  context,
+}) => {
+  await cookie(context, "fixture-session", "signed-in");
+  await cookie(context, "fixture-owner", `lesson-${Date.now()}`);
+  await cookie(context, "fixture-class", "3");
+  await goto(page, "/learn?class=3&subject=english");
+  await expect(
+    page.getByRole("heading", { name: "Class 3 · English" }),
+  ).toBeVisible();
+  await page.getByRole("link", { name: /homophones in context/i }).click();
+  await expect(
+    page.getByRole("heading", { name: "Homophones in context" }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: /take a quiz/i }).click();
+  await expect(page.getByText("Question 1 of 5")).toBeVisible();
 });

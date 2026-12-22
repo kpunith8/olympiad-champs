@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { Confetti } from "@/components/confetti";
 import { saveCheck } from "@/app/practice/actions";
 import type { PracticeQuestion } from "@/lib/practice-questions";
@@ -450,7 +451,7 @@ export function PracticeSession({
           onClick={startSession}
           disabled={!!recovery}
         >
-          Start practice <span aria-hidden="true">→</span>
+          Start practice <ArrowRight size={18} aria-hidden="true" />
         </button>
       </section>
     );
@@ -478,7 +479,7 @@ export function PracticeSession({
                 className="practice-learn-link"
                 href={`/learn/${topicLessons[question.topic]}`}
               >
-                Learn this topic →
+                Learn this topic <ArrowRight size={16} aria-hidden="true" />
               </Link>
             )}
           </div>
@@ -731,7 +732,8 @@ export function PracticeSession({
             setIndex(index - 1);
           }}
         >
-          ← Previous question
+          <ArrowLeft size={18} aria-hidden="true" />
+          Previous
         </button>
         {index < orderedQuestions.length - 1 ? (
           <button
@@ -743,7 +745,8 @@ export function PracticeSession({
               setIndex(index + 1);
             }}
           >
-            Next question →
+            Next
+            <ArrowRight size={18} aria-hidden="true" />
           </button>
         ) : (
           <button
@@ -759,7 +762,8 @@ export function PracticeSession({
               setFinished(true);
             }}
           >
-            Finish practice →
+            Finish practice
+            <ArrowRight size={18} aria-hidden="true" />
           </button>
         )}
       </div>

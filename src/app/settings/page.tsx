@@ -43,8 +43,8 @@ export default async function SettingsPage({
             change it any time.
           </p>
           <p className="settings-availability">
-            Lessons and practice are available for Classes 1 to 5. Classes 6 to
-            10 are coming soon; you can still select them.
+            Lessons, practice and sample papers are available for Classes 1 to
+            5. Classes 6 to 10 are coming soon.
           </p>
           {unavailable ? (
             <p role="alert">
@@ -58,17 +58,29 @@ export default async function SettingsPage({
                 name="class"
                 label="Your class"
                 placeholder="Select your class"
-                defaultValue={selectedClass?.toString()}
-                options={Array.from({ length: 10 }, (_, i) => ({
-                  value: String(i + 1),
-                  label: `Class ${i + 1}`,
-                }))}
+                defaultValue={
+                  selectedClass && selectedClass <= 5
+                    ? selectedClass.toString()
+                    : undefined
+                }
+                options={Array.from({ length: 10 }, (_, i) => {
+                  const grade = i + 1;
+                  const disabled = grade > 5;
+
+                  return {
+                    value: String(grade),
+                    label: disabled
+                      ? `Class ${grade} · coming soon`
+                      : `Class ${grade}`,
+                    disabled,
+                  };
+                })}
                 required
               />
               {error && (
                 <p role="alert">
                   {error === "invalid"
-                    ? "Please choose a class from 1 to 10."
+                    ? "Please choose a class from 1 to 5."
                     : "We couldn’t save your class. Please try again."}
                 </p>
               )}

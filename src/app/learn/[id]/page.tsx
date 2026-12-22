@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import "katex/dist/katex.min.css";
 import { LearningDiagram } from "@/components/learning-diagram";
 import { LearningExperience } from "@/components/learning-experience";
 import { splitLessonFact, splitLessonReading } from "@/lib/learning-lesson";
+import { isGuestLearningClass } from "@/lib/learning-config";
 import { findTopic } from "@/lib/learning-content";
 import { quizBank } from "@/lib/learning-quizzes";
 import { readLesson } from "@/server/learning/lesson-file";
@@ -45,6 +47,8 @@ export default async function LessonPage({
 
   if (viewer.signedIn && viewer.selectedClass !== topic.classNumber)
     redirect("/learn");
+  if (!viewer.signedIn && !isGuestLearningClass(topic.classNumber))
+    redirect("/learn");
   const { lessonBody, fact } = splitLessonFact(await lessonPromise);
   const { opening, more } = splitLessonReading(lessonBody);
   const back = `/learn?class=${topic.classNumber}&subject=${topic.subject}`;
@@ -52,7 +56,8 @@ export default async function LessonPage({
   return (
     <main className="learn-main">
       <Link className="learn-back" href={back}>
-        ← All topics
+        <ArrowLeft size={18} aria-hidden="true" />
+        All topics
       </Link>
       <p className="learn-context">
         Class {topic.classNumber} · {topic.subject}
